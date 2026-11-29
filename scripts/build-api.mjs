@@ -110,6 +110,7 @@ const silkEquipment = withWikiLocations(silksongItems, "silksong");
 const silkEntries = withCollectibleLocations([...silksongCollectibles, ...silksongExtraCollectibles]);
 const hollowAreas = await load("areas.js", "hollowAreas");
 const silksongAreas = await load("areas.js", "silksongAreas");
+const areaArtwork = JSON.parse(readFileSync(join(root, "src/data/area-artwork.json"), "utf8"));
 const areaEntries = (entries) => {
   const ids = new Set();
   const names = new Set(entries.map(entry => entry.name));
@@ -119,7 +120,23 @@ const areaEntries = (entries) => {
       throw new Error(`Unknown parent area: ${entry.parentArea}`);
     }
     ids.add(entry.id);
-    return { ...entry, ...(assetPath ? { iconUrl: iconApi.asset(assetPath) } : {}) };
+    const fallback = iconApi.asset(entry.game === "hollow"
+      ? "assets/hollow/CityOfTears.png"
+      : "assets/hollow/silksong/MossGrotto.png");
+    const file = areaArtwork[entry.id];
+    const wikiFilename = file && encodeURIComponent(file.replace(/ /g, "_"));
+    const artwork = assetPath ? iconApi.asset(assetPath)
+      : file ? "https://hollowknight.wiki/w/Special:Redirect/file/" + wikiFilename
+      : fallback;
+    return {
+      ...entry,
+      iconUrl: artwork,
+      imageUrl: artwork,
+      iconFallbackUrl: fallback,
+      artworkStatus: assetPath || file ? "specific" : "placeholder",
+      artworkSource: assetPath ? entry.wikiUrl : file
+        ? "https://hollowknight.wiki/w/File:" + wikiFilename : null,
+    };
   });
 };
 const categoryEndpoints = {
