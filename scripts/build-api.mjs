@@ -201,7 +201,7 @@ const rawCatalog = buildDraftCatalog(catalogSources).map(card => {
   const art = gachaArtwork[card.id];
   if (!art?.file || !/^https:\/\//.test(art.url) || art.status !== "specific-reference") return card;
   return { ...card, imageUrl: art.url, artworkStatus: art.status,
-    artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_")),
+    artworkSource: art.source || ("https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_"))),
     artworkArticle: art.source || null };
 });
 // Validate the shared configuration and keep the draft separate from the release pool.
