@@ -185,7 +185,7 @@ for (const game of ["hollow", "silksong"]) {
 const mediaByIdentity = new Map(mediaCards.map(c => [c.game + ":" + c.category + ":" + c.name, c]));
 const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
 const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
-const catalog = buildDraftCatalog(catalogSources).map(card => {
+const rawCatalog = buildDraftCatalog(catalogSources).map(card => {
   const media = mediaByIdentity.get(card.game + ":" + card.category + ":" + card.name);
   if (media) {
     const { album, composer, trackNumber, durationSeconds, sourceUrl, endingType, requires } = media;
@@ -203,6 +203,35 @@ const catalog = buildDraftCatalog(catalogSources).map(card => {
     artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_")),
     artworkArticle: art.source || null };
 });
+// Validate the shared configuration and keep the draft separate from the release pool.
+const rarityConfig = JSON.parse(readFileSync(join(root, "src/data/gacha-rarities.json"), "utf8"));
+const assignments = JSON.parse(readFileSync(join(root, "src/data/gacha-rarity-assignments.json"), "utf8"));
+const tiers = new Set(rarityConfig.rarities.map(t => t.id));
+if (tiers.size !== 6 || rarityConfig.rarities.length !== 6 ||
+    rarityConfig.rarities.some(t => !Number.isInteger(t.weight) || t.weight <= 0 || t.probability !== t.weight / 10000) ||
+    rarityConfig.rarities.reduce((n,t) => n+t.weight,0) !== 10000) throw new Error("Invalid gacha rarity configuration");
+const mappedArtwork = card => Boolean(card.imageUrl) && ["specific", "specific-reference", "shared-item"].includes(card.artworkStatus);
+const catalog = rawCatalog.map(card => {
+  const assignment = assignments[card.id];
+  if (assignment && (!tiers.has(assignment.rarity) || !assignment.basis ||
+    !["provisional","reviewed"].includes(assignment.status))) throw new Error("Invalid rarity assignment: " + card.id);
+  return {...card, rarity: assignment?.rarity || null, rarityBasis: assignment?.basis || null,
+    rarityStatus: assignment?.status || "unassigned",
+    // Artwork mapping is not the same as visual approval.
+    packEligible: assignment?.status === "reviewed" && mappedArtwork(card) &&
+      assignment.approvedImageUrl === card.imageUrl};
+});
+const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
+const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
+const releaseCards = catalog.filter(card => card.packEligible);
+const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
+const previewCounts = counts(previewCards);
+const releaseCounts = counts(releaseCards);
+write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts,
+  previewReady: Object.values(previewCounts).every(n => n > 0),
+  packReady: releaseCards.length === catalog.length && Object.values(releaseCounts).every(n => n > 0)});
+write("gacha/preview-cards.json", previewCards);
+write("gacha/cards.json", releaseCards);
 write("gacha/catalog.json", catalog);
 const needsArtwork = catalog.filter(entry => !entry.imageUrl ||
   !["specific", "specific-reference", "shared-item"].includes(entry.artworkStatus));
@@ -215,7 +244,12 @@ write("gacha/catalog-audit.json", {
     const cards = catalog.filter(c => c.category === category);
     return [category, { total: cards.length, needsArtwork: needsArtwork.filter(c => c.category === category).length }];
   })),
-  rarityAssigned: 0,
+  rarityAssigned: catalog.filter(c => c.rarity !== null).length,
+  rarityReviewed: catalog.filter(c => c.rarityStatus === "reviewed").length,
+  packEligible: releaseCards.length,
+  previewEligible: previewCards.length,
+  unmatchedAssignments,
+  byRarity: counts(catalog),
 });
 console.log(`Draft gacha catalog: ${catalog.length} unique cards; ${needsArtwork.length} need artwork review`);
 
@@ -296,6 +330,9 @@ write("index.json", {
     ...Object.keys(categoryEndpoints),
     "gacha/catalog.json",
     "gacha/catalog-audit.json",
+    "gacha/rarities.json",
+    "gacha/preview-cards.json",
+    "gacha/cards.json",
     "media.json",
     "tips.json",
   ],
