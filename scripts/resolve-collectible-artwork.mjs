@@ -42,6 +42,24 @@ function fileKey(file) {
     .replace(/\s+\((?:Hollow Knight|Silksong)\)$/i, "")
     .replace(/\s+(?:Icon|Splash(?: Clear)?|Art)$/i, ""));
 }
+// Prefer a clean inventory icon over an in-game capture or splash illustration.
+// All candidates must already match the same normalized collectible name.
+function rankFile(file, prefix) {
+  const stem = file.replace(/\.[^.]+$/, "");
+  let score = 0;
+  if (new RegExp("^Icon " + prefix + " ", "i").test(stem)) score += 40;
+  else if (/^Icon /i.test(stem) || / Icon$/i.test(stem)) score += 20;
+  if (/\.png$/i.test(file)) score += 5;
+  if (/ Splash(?: Clear)?$/i.test(stem)) score -= 15;
+  if (/ Art$/i.test(stem)) score -= 10;
+  return score;
+}
+function selectFile(options, prefix) {
+  const ranked = [...new Set(options)].map(file => ({file, score: rankFile(file, prefix)}))
+    .sort((a,b) => b.score - a.score);
+  if (ranked.length === 1 || (ranked.length > 1 && ranked[0].score > ranked[1].score)) return ranked[0].file;
+  return null;
+}
 const sharedGroups = {
   hollow: { grubs: "Grub", maskshards: "Mask Shard", vesselfragments: "Vessel Fragment",
     paleore: "Pale Ore", charmnotches: "Charm Notch" },
@@ -68,9 +86,9 @@ for (const [game, prefix] of [["hollow", "HK"], ["silksong", "SS"]]) {
     if (/^Simple Key #\d+$/.test(entry.name)) shared = "Simple Key";
     const target = shared || entry.name.replace(/^Nail Upgrade \d+: /, "");
     const options = matches.get(normalize(target)) || [];
-    // Ambiguous matches require manual review, never choose at random.
-    if (options.length !== 1) { pending.push(id + " (" + options.length + " matches)"); continue; }
-    found.push({ id, file: options[0], status: shared ? "shared-item" : "specific-reference" });
+    const file = selectFile(options, prefix);
+    if (!file) { pending.push(id + " (" + options.length + " matches): " + options.join(" | ")); continue; }
+    found.push({ id, file, status: shared ? "shared-item" : "specific-reference" });
   }
   const unique = [...new Set(found.map(x => x.file))];
   const confirmed = new Map();
