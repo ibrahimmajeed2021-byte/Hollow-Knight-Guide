@@ -74,6 +74,9 @@ export function createIconApi(root) {
   const cdnEntry = /^\s*"([^"]+\.png)":\s*"(https:\/\/cdn\.wikimg\.net\/[^"]+)"/gm;
   for (const match of collectibleIcons.matchAll(cdnEntry)) cdn.set(match[1], match[2]);
 
+  const artworkManifestPath = join(root, "src/data/collectible-artwork.json");
+  const resolvedArtwork = existsSync(artworkManifestPath)
+    ? JSON.parse(readFileSync(artworkManifestPath, "utf8")) : {};
   const staged = new Set();
   function publicAsset(path) {
     if (!path || !path.startsWith("assets/")) return null;
@@ -175,6 +178,13 @@ export function createIconApi(root) {
   function collectible(entry, gameId, guide = null) {
     const groups = gameId === "silksong" ? ssGroups : hkGroups;
     const backup = publicAsset(groups.get(entry.group));
+    const resolved = resolvedArtwork[gameId + ":" + entry.name];
+    if (resolved?.file && /^https:\/\//.test(resolved.url) &&
+        ["specific-reference", "shared-item"].includes(resolved.status)) {
+      return { ...entry, ...fields(resolved.url, backup),
+        artworkStatus: resolved.status,
+        artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(resolved.file.replace(/ /g, "_")) };
+    }
     const explicit = specificCollectibleFiles[gameId]?.[entry.name];
     let file = explicit || (gameId === "hollow" ? hkNamed.get(entry.name) : ssNamed.get(entry.name));
     // Materium currently points to a Crawbell illustration, not its own sprite.
