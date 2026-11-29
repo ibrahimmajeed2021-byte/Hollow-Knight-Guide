@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createIconApi } from "./icon-api.mjs";
+import { buildDraftCatalog } from "./gacha-catalog.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
 const tmp = mkdtempSync(join(tmpdir(), "hk-api-"));
@@ -158,6 +159,26 @@ for (const [path, entries] of Object.entries(categoryEndpoints)) {
 }
 
 
+// Draft catalog is not the final pack pool. No rarity has been assigned yet.
+const catalogSources = [];
+for (const game of ["hollow", "silksong"]) {
+  for (const [file, type] of [["bosses", "boss"], ["items", "equipment"], ["collectibles", "collectible"], ["areas", "area"]]) {
+    catalogSources.push({game, type, entries: JSON.parse(readFileSync(join(out, game, file + ".json"), "utf8"))});
+  }
+}
+const catalog = buildDraftCatalog(catalogSources);
+write("gacha/catalog.json", catalog);
+const needsArtwork = catalog.filter(entry => !entry.imageUrl ||
+  !["specific", "specific-reference", "shared-item"].includes(entry.artworkStatus));
+write("gacha/catalog-audit.json", {
+  total: catalog.length,
+  sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
+  artworkMapped: catalog.length - needsArtwork.length,
+  needsArtwork: needsArtwork.map(({id, name, game, category, artworkStatus}) => ({id, name, game, category, artworkStatus})),
+  rarityAssigned: 0,
+});
+console.log(`Draft gacha catalog: ${catalog.length} unique cards; ${needsArtwork.length} need artwork review`);
+
 // Optional, explicitly licensed streaming sources. Never upload the existing
 // copyrighted game soundtracks to the public site without redistribution rights.
 // Set GUIDE_LICENSED_AUDIO_MANIFEST to a JSON file you own with:
@@ -233,6 +254,8 @@ write("index.json", {
     "silksong/items.json",
     "silksong/collectibles.json",
     ...Object.keys(categoryEndpoints),
+    "gacha/catalog.json",
+    "gacha/catalog-audit.json",
     "media.json",
     "tips.json",
   ],
