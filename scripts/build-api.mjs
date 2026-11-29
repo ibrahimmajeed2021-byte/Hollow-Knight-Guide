@@ -166,6 +166,16 @@ for (const game of ["hollow", "silksong"]) {
     catalogSources.push({game, type, entries: JSON.parse(readFileSync(join(out, game, file + ".json"), "utf8"))});
   }
 }
+// Optional character import is confined to the draft gacha namespace.
+const characterPath = join(root, "src/data/gacha-characters.json");
+if (existsSync(characterPath)) {
+  const characters = JSON.parse(readFileSync(characterPath, "utf8"));
+  for (const game of ["hollow", "silksong"]) {
+    for (const type of ["boss", "enemy", "npc"]) {
+      catalogSources.push({game, type, entries: characters.filter(c => c.game === game && c.category === type)});
+    }
+  }
+}
 const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
 const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
 const catalog = buildDraftCatalog(catalogSources).map(card => {
