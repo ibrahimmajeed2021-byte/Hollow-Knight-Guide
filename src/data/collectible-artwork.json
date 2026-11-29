@@ -738,5 +738,170 @@
     "file": "Materium.png",
     "url": "https://cdn.wikimg.net/en/hkwiki/images/7/7c/Materium.png",
     "status": "specific-reference"
+  },
+  "hollow:Mothwing Cloak": {
+    "file": "Icon HK Mothwing Cloak.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a2/Icon_HK_Mothwing_Cloak.png",
+    "status": "specific-reference"
+  },
+  "hollow:Mantis Claw": {
+    "file": "Icon HK Mantis Claw.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/Icon_HK_Mantis_Claw.png",
+    "status": "specific-reference"
+  },
+  "hollow:Crystal Heart": {
+    "file": "Icon HK Crystal Heart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e8/Icon_HK_Crystal_Heart.png",
+    "status": "specific-reference"
+  },
+  "hollow:Monarch Wings": {
+    "file": "Icon HK Monarch Wings.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/9/9b/Icon_HK_Monarch_Wings.png",
+    "status": "specific-reference"
+  },
+  "hollow:Isma's Tear": {
+    "file": "Icon HK Isma's Tear.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/8/8c/Icon_HK_Isma%27s_Tear.png",
+    "status": "specific-reference"
+  },
+  "hollow:Shade Cloak": {
+    "file": "Icon HK Shade Cloak.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/7/75/Icon_HK_Shade_Cloak.png",
+    "status": "specific-reference"
+  },
+  "hollow:Dream Nail": {
+    "file": "Icon HK Dream Nail.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a2/Icon_HK_Dream_Nail.png",
+    "status": "specific-reference"
+  },
+  "hollow:Dreamgate": {
+    "file": "Icon HK Dreamgate.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/3/34/Icon_HK_Dreamgate.png",
+    "status": "specific-reference"
+  },
+  "hollow:Focus": {
+    "file": "Icon HK Focus.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/25/Icon_HK_Focus.png",
+    "status": "specific-reference"
+  },
+  "hollow:Salubra's Blessing": {
+    "file": "Icon HK Salubras Blessing Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c7/Icon_HK_Salubras_Blessing_Art.png",
+    "status": "specific-reference"
+  },
+  "hollow:Desolate Dive": {
+    "file": "Icon HK Desolate Dive.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c3/Icon_HK_Desolate_Dive.png",
+    "status": "specific-reference"
+  },
+  "hollow:Howling Wraiths": {
+    "file": "Icon HK Howling Wraiths.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/1/16/Icon_HK_Howling_Wraiths.png",
+    "status": "specific-reference"
+  },
+  "hollow:Shade Soul": {
+    "file": "Icon HK Shade Soul.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/ef/Icon_HK_Shade_Soul.png",
+    "status": "specific-reference"
+  },
+  "hollow:Descending Dark": {
+    "file": "Icon HK Descending Dark.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a1/Icon_HK_Descending_Dark.png",
+    "status": "specific-reference"
+  },
+  "hollow:Abyss Shriek": {
+    "file": "Icon HK Abyss Shriek.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/Icon_HK_Abyss_Shriek.png",
+    "status": "specific-reference"
+  },
+  "hollow:Dash Slash": {
+    "file": "Icon HK Dash Slash.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/fd/Icon_HK_Dash_Slash.png",
+    "status": "specific-reference"
+  },
+  "silksong:Silk Heart 1: Defeat the Bell Beast": {
+    "file": "Icon SS Silk Heart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/de/Icon_SS_Silk_Heart.png",
+    "status": "shared-item"
+  },
+  "silksong:Silk Heart 2: Defeat The Unravelled": {
+    "file": "Icon SS Silk Heart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/de/Icon_SS_Silk_Heart.png",
+    "status": "shared-item"
+  },
+  "silksong:Silk Heart 3: Defeat Lace": {
+    "file": "Icon SS Silk Heart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/de/Icon_SS_Silk_Heart.png",
+    "status": "shared-item"
+  },
+  "silksong:Silkspear": {
+    "file": "Icon SS Silkspear.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a4/Icon_SS_Silkspear.png",
+    "status": "specific-reference"
+  },
+  "silksong:Thread Storm": {
+    "file": "Icon SS Thread Storm.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/8/8c/Icon_SS_Thread_Storm.png",
+    "status": "specific-reference"
+  },
+  "silksong:Cross Stitch": {
+    "file": "Icon SS Cross Stitch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/25/Icon_SS_Cross_Stitch.png",
+    "status": "specific-reference"
+  },
+  "silksong:Sharpdart": {
+    "file": "Icon SS Sharpdart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/8/87/Icon_SS_Sharpdart.png",
+    "status": "specific-reference"
+  },
+  "silksong:Rune Rage": {
+    "file": "Icon SS Rune Rage.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/9/91/Icon_SS_Rune_Rage.png",
+    "status": "specific-reference"
+  },
+  "silksong:Pale Nails": {
+    "file": "Icon SS Pale Nails.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/d9/Icon_SS_Pale_Nails.png",
+    "status": "specific-reference"
+  },
+  "silksong:Cling Grip": {
+    "file": "Icon SS Cling Grip.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/65/Icon_SS_Cling_Grip.png",
+    "status": "specific-reference"
+  },
+  "silksong:Needolin": {
+    "file": "Icon SS Needolin.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/22/Icon_SS_Needolin.png",
+    "status": "specific-reference"
+  },
+  "silksong:Clawline": {
+    "file": "Icon SS Clawline.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a0/Icon_SS_Clawline.png",
+    "status": "specific-reference"
+  },
+  "silksong:Silk Soar": {
+    "file": "Icon SS Silk Soar.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/ba/Icon_SS_Silk_Soar.png",
+    "status": "specific-reference"
+  },
+  "silksong:Sylphsong": {
+    "file": "Icon SS Sylphsong.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/5/5f/Icon_SS_Sylphsong.png",
+    "status": "specific-reference"
+  },
+  "silksong:Silk Heart": {
+    "file": "Icon SS Silk Heart.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/de/Icon_SS_Silk_Heart.png",
+    "status": "specific-reference"
+  },
+  "silksong:Drifter's Cloak": {
+    "file": "Icon SS Drifter's Cloak Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/09/Icon_SS_Drifter%27s_Cloak_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Everbloom": {
+    "file": "Icon SS Everbloom Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/fd/Icon_SS_Everbloom_Art.png",
+    "status": "specific-reference"
   }
 }
