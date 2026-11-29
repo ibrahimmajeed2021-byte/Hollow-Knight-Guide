@@ -168,6 +168,10 @@ export function createIconApi(root) {
       "Vengeful Spirit": "Icon HK Vengeful Spirit.png",
       "Cyclone Slash": "Uncropped Cycloneslash.jpg",
       "Great Slash": "Uncropped Greatslash.jpg",
+      "Nail Upgrade 1: Sharpened Nail": "Nail 2 Sharpened Nail.png",
+      "Nail Upgrade 2: Channelled Nail": "Nail 3 Channelled Nail.png",
+      "Nail Upgrade 3: Coiled Nail": "Nail 4 Coiled Nail.png",
+      "Nail Upgrade 4: Pure Nail": "Nail 5 Pure Nail.png",
     },
     silksong: {
       "Swift Step": "Icon SS Swift Step Splash Clear.png",
@@ -184,6 +188,12 @@ export function createIconApi(root) {
       return { ...entry, ...fields(resolved.url, backup),
         artworkStatus: resolved.status,
         artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(resolved.file.replace(/ /g, "_")) };
+    }
+    if (gameId === "hollow" && entry.group === "grubs") {
+      const file = "Screenshot HK Grubs 01.png";
+      return { ...entry, ...fields(wikiFile(file), backup),
+        artworkStatus: "shared-item",
+        artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(file.replace(/ /g, "_")) };
     }
     const explicit = specificCollectibleFiles[gameId]?.[entry.name];
     let file = explicit || (gameId === "hollow" ? hkNamed.get(entry.name) : ssNamed.get(entry.name));
