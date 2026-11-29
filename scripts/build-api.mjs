@@ -108,7 +108,23 @@ const hollowEquipment = withWikiLocations([...charms, ...hollowExtraCharms], "ho
 const hollowEntries = hollowCollectibles.map((entry) => iconApi.collectible(entry, "hollow"));
 const silkEquipment = withWikiLocations(silksongItems, "silksong");
 const silkEntries = withCollectibleLocations([...silksongCollectibles, ...silksongExtraCollectibles]);
+const hollowAreas = await load("areas.js", "hollowAreas");
+const silksongAreas = await load("areas.js", "silksongAreas");
+const areaEntries = (entries) => {
+  const ids = new Set();
+  const names = new Set(entries.map(entry => entry.name));
+  return entries.map(({ assetPath, ...entry }) => {
+    if (ids.has(entry.id)) throw new Error(`Duplicate area ID: ${entry.id}`);
+    if (entry.parentArea && !names.has(entry.parentArea)) {
+      throw new Error(`Unknown parent area: ${entry.parentArea}`);
+    }
+    ids.add(entry.id);
+    return { ...entry, ...(assetPath ? { iconUrl: iconApi.asset(assetPath) } : {}) };
+  });
+};
 const categoryEndpoints = {
+  "hollow/areas.json": areaEntries(hollowAreas),
+  "silksong/areas.json": areaEntries(silksongAreas),
   "hollow/charms.json": hollowEquipment,
   "hollow/abilities.json": hollowEntries.filter(entry => entry.group === "abilities"),
   "hollow/spells.json": hollowEntries.filter(entry => entry.group === "spells"),
