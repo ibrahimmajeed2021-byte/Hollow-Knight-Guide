@@ -189,7 +189,13 @@ const catalog = buildDraftCatalog(catalogSources).map(card => {
   const media = mediaByIdentity.get(card.game + ":" + card.category + ":" + card.name);
   if (media) {
     const { album, composer, trackNumber, durationSeconds, sourceUrl, endingType, requires } = media;
-    card = { ...card, album, composer, trackNumber, durationSeconds, sourceUrl, endingType, unlockRequirement: requires };
+    card = { ...card, album, composer, trackNumber, durationSeconds, sourceUrl, endingType, unlockRequirement: requires,
+      ...(media.category === "music" ? {
+        listenUrl: sourceUrl,
+        listenLinkType: "official-album",
+        ...(media.game === "silksong" ? { officialAlbumVideoUrl: "https://www.youtube.com/watch?v=Q6is6K8jbho" } : {})
+      } : {})
+    };
   }
   const art = gachaArtwork[card.id];
   if (!art?.file || !/^https:\/\//.test(art.url) || art.status !== "specific-reference") return card;
@@ -205,6 +211,10 @@ write("gacha/catalog-audit.json", {
   sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
   artworkMapped: catalog.length - needsArtwork.length,
   needsArtwork: needsArtwork.map(({id, name, game, category, artworkStatus}) => ({id, name, game, category, artworkStatus})),
+  byCategory: Object.fromEntries([...new Set(catalog.map(c => c.category))].sort().map(category => {
+    const cards = catalog.filter(c => c.category === category);
+    return [category, { total: cards.length, needsArtwork: needsArtwork.filter(c => c.category === category).length }];
+  })),
   rarityAssigned: 0,
 });
 console.log(`Draft gacha catalog: ${catalog.length} unique cards; ${needsArtwork.length} need artwork review`);
