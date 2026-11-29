@@ -125,6 +125,10 @@ export function createIconApi(root) {
     ["Winged Nosk", "Nosk"],
   ]);
 
+  function status(url, specific) {
+    return { artworkStatus: specific ? "specific-reference" : url ? "placeholder" : "missing" };
+  }
+
   function boss(entry, gameId) {
     const map = gameId === "silksong" ? ssBosses : hkBosses;
     const locationMap = gameId === "silksong" ? ssLocations : hkLocations;
@@ -138,6 +142,7 @@ export function createIconApi(root) {
     return {
       ...entry,
       ...fields(url || backup, backup),
+      ...status(url || backup, url),
       locations: (entry.locations || []).map((loc) => {
         const imageUrl = loc.image ? fromMapping(locationMap, loc.image) : null;
         return { ...loc, ...(imageUrl ? { imageUrl } : {}) };
@@ -151,25 +156,49 @@ export function createIconApi(root) {
     const backup = gameId === "hollow" && entry.name === "Fury of the Fallen"
       ? fromMapping(hkItems, "NailmastersGlory")
       : null;
-    return { ...entry, ...fields(url || backup, backup) };
+    return { ...entry, ...fields(url || backup, backup), ...status(url || backup, url) };
   }
+
+  // These exact file names are documented on wiki file pages or templates.
+  const specificCollectibleFiles = {
+    hollow: {
+      "Vengeful Spirit": "Icon HK Vengeful Spirit.png",
+      "Cyclone Slash": "Uncropped Cycloneslash.jpg",
+      "Great Slash": "Uncropped Greatslash.jpg",
+    },
+    silksong: {
+      "Swift Step": "Icon SS Swift Step Splash Clear.png",
+      "Farsight": "Icon SS Farsight Art.png",
+    },
+  };
 
   function collectible(entry, gameId, guide = null) {
     const groups = gameId === "silksong" ? ssGroups : hkGroups;
     const backup = publicAsset(groups.get(entry.group));
-    let url = null;
-    if (gameId === "hollow") {
-      url = wikiFile(hkNamed.get(entry.name)) || backup;
-    } else {
-      const name = entry.group === "maskshards"
-        ? "Icon SS Mask Shard Pickup 1.png"
-        : entry.group === "spoolfragments"
-          ? "Spool Extender.png"
-          : ssNamed.get(entry.name) || ssGroupArtwork.get(entry.group);
-      url = wikiFile(name) ||
-        wikiFile(wikiFileFromPreview(guide?.artworkUrl)) || backup;
+    const explicit = specificCollectibleFiles[gameId]?.[entry.name];
+    let file = explicit || (gameId === "hollow" ? hkNamed.get(entry.name) : ssNamed.get(entry.name));
+    // Materium currently points to a Crawbell illustration, not its own sprite.
+    const isNamed = Boolean(file && entry.name !== "Materium");
+    let shared = false;
+    if (!file && gameId === "silksong") {
+      if (entry.group === "maskshards") {
+        file = "Icon SS Mask Shard Pickup 1.png";
+        shared = true;
+      } else if (entry.group === "spoolfragments") {
+        file = "Spool Extender.png";
+      } else {
+        file = ssGroupArtwork.get(entry.group);
+      }
     }
-    return { ...entry, ...fields(url || backup, backup) };
+    const url = wikiFile(file) ||
+      (gameId === "silksong" ? wikiFile(wikiFileFromPreview(guide?.artworkUrl)) : null);
+    return {
+      ...entry,
+      ...fields(url || backup, backup),
+      artworkStatus: isNamed ? "specific-reference" : shared ? "shared-item" :
+        url || backup ? "placeholder" : "missing",
+      ...(file ? { artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(file.replace(/ /g, "_")) } : {}),
+    };
   }
 
   return {
