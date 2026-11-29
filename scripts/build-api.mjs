@@ -1,6 +1,6 @@
 // Generates the static JSON API into public/api from the data files in src/data.
 // Run with: npm run build:api
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -166,7 +166,15 @@ for (const game of ["hollow", "silksong"]) {
     catalogSources.push({game, type, entries: JSON.parse(readFileSync(join(out, game, file + ".json"), "utf8"))});
   }
 }
-const catalog = buildDraftCatalog(catalogSources);
+const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
+const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
+const catalog = buildDraftCatalog(catalogSources).map(card => {
+  const art = gachaArtwork[card.id];
+  if (!art?.file || !/^https:\/\//.test(art.url) || art.status !== "specific-reference") return card;
+  return { ...card, imageUrl: art.url, artworkStatus: art.status,
+    artworkSource: "https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_")),
+    artworkArticle: art.source || null };
+});
 write("gacha/catalog.json", catalog);
 const needsArtwork = catalog.filter(entry => !entry.imageUrl ||
   !["specific", "specific-reference", "shared-item"].includes(entry.artworkStatus));
