@@ -49,6 +49,49 @@ for (let i = 0; i < titles.length; i += 30) {
   }
   await new Promise(resolve => setTimeout(resolve, 500));
 }
+// Second pass: look at screenshots actually listed on each area's wiki page.
+// Accept only game-matched screenshots whose names identify that exact area.
+const normalizeName = name => name.normalize("NFKD").toLowerCase().replace(/^the\s+/, "").replace(/[^a-z0-9]/g, "");
+async function query(args) {
+  const response = await fetch("https://hollowknight.wiki/mw/api.php?" + new URLSearchParams({
+    action: "query", format: "json", formatversion: "2", ...args,
+  }), {
+    headers: { "User-Agent": "HKGuideAreaArtwork/1.0 (fan project; metadata lookup)" },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!response.ok) throw new Error("Wiki HTTP " + response.status + "; manifest unchanged");
+  const result = await response.json();
+  if (result.error || !result.query) throw new Error("Wiki query failed; manifest unchanged");
+  return result;
+}
+const pause = () => new Promise(resolve => setTimeout(resolve, 600));
+for (const area of areas.filter(a => !a.assetPath && !manifest[a.id])) {
+  const title = decodeURIComponent(new URL(area.wikiUrl).pathname.split("/w/")[1]).replace(/_/g, " ");
+  const prefix = area.game === "hollow" ? "HK" : "SS";
+  const files = new Set();
+  let continuation = {};
+  do {
+    const result = await query({ titles: title, prop: "images", imlimit: "max", redirects: "1", ...continuation });
+    for (const page of result.query.pages || []) {
+      for (const image of page.images || []) files.add(image.title.replace(/^File:/, ""));
+    }
+    continuation = result.continue;
+    await pause();
+  } while (continuation);
+  const target = normalizeName(area.name);
+  const pattern = new RegExp("^Screenshot " + prefix + " (.+?)\\s+([0-9]+)\\.(png|jpe?g|webp)$", "i");
+  const matches = [...files].map(file => ({file, match: file.match(pattern)}))
+    .filter(x => x.match && normalizeName(x.match[1]) === target)
+    .sort((a,b) => Number(a.match[2]) - Number(b.match[2]));
+  if (!matches.length) continue;
+  const file = matches[0].file;
+  const result = await query({ titles: "File:" + file, prop: "imageinfo", iiprop: "url|mime" });
+  if (result.query.pages?.some(p => p.imageinfo?.[0]?.mime?.startsWith("image/") && p.imageinfo[0].url)) {
+    manifest[area.id] = file;
+    console.log("Matched " + area.name + ": " + file);
+  }
+  await pause();
+}
 writeFileSync(path, JSON.stringify(manifest, null, 2) + "\n");
 const missing = areas.filter(area => !area.assetPath && !manifest[area.id]);
 console.log("Specific area artwork: " + (areas.length - missing.length) + "/" + areas.length);
