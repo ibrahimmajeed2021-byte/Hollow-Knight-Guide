@@ -280,5 +280,53 @@
     "url": "https://hollowknight.wiki/w/Special:Redirect/file/B_Tiktik.png",
     "status": "specific-reference",
     "source": "https://hollowknight.wiki/w/File:B_Tiktik.png"
+  },
+  "silksong-enemy-mawling": {
+    "file": "ss-enemies-bone_roller.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-bone_roller.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/mawling/"
+  },
+  "silksong-enemy-freshfly": {
+    "file": "ss-enemies-slab_fly_small_fresh.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-slab_fly_small_fresh.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/freshfly/"
+  },
+  "silksong-enemy-scabfly": {
+    "file": "ss-enemies-slab_fly_small.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-slab_fly_small.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/scabfly/"
+  },
+  "silksong-enemy-yuma": {
+    "file": "ss-enemies-coral_swimmer_small.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-coral_swimmer_small.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/yuma/"
+  },
+  "silksong-enemy-winged-lifeseed": {
+    "file": "ss-enemies-lifeblood_fly.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-lifeblood_fly.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/winged-lifeseed/"
+  },
+  "silksong-enemy-mothleaf-lagnia": {
+    "file": "ss-enemies-swamp_drifter.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-swamp_drifter.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/mothleaf-lagnia/"
+  },
+  "silksong-enemy-vaultborn": {
+    "file": "ss-enemies-song_scholar_acolyte.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-song_scholar_acolyte.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/vaultborn/"
+  },
+  "silksong-enemy-winged-pilgrim": {
+    "file": "ss-enemies-pilgrim_fly.webp",
+    "url": "https://hollowsilk.gg/img/ss-enemies-pilgrim_fly.webp",
+    "status": "specific-reference",
+    "source": "https://hollowsilk.gg/silksong/enemies/winged-pilgrim/"
   }
 }
