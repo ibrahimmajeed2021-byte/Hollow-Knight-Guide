@@ -1,0 +1,742 @@
+{
+  "hollow:Mask Shard #1": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #2": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #3": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #4": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #5": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #6": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #7": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #8": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #9": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #10": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #11": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #12": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #13": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #14": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #15": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Mask Shard #16": {
+    "file": "Mask Shard.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #1": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #2": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #3": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #4": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #5": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #6": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #7": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #8": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Vessel Fragment #9": {
+    "file": "Vessel Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #1": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #2": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #3": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #4": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #5": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Pale Ore #6": {
+    "file": "Pale Ore.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #1": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #2": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #3": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #4": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #5": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #6": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #7": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Charm Notch #8": {
+    "file": "Charm Notch.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Charm_Notch.png",
+    "status": "shared-item"
+  },
+  "hollow:Awoken Dream Nail": {
+    "file": "Icon HK Awoken Dream Nail.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b0/Icon_HK_Awoken_Dream_Nail.png",
+    "status": "specific-reference"
+  },
+  "hollow:World Sense": {
+    "file": "Icon HK World Sense Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/d/d7/Icon_HK_World_Sense_Art.png",
+    "status": "specific-reference"
+  },
+  "hollow:Lumafly Lantern": {
+    "file": "Lumafly Lantern.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/5/5f/Lumafly_Lantern.png",
+    "status": "specific-reference"
+  },
+  "hollow:Shopkeeper's Key": {
+    "file": "Shopkeeper's Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ab/Shopkeeper%27s_Key.png",
+    "status": "specific-reference"
+  },
+  "hollow:Love Key": {
+    "file": "Love Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/ec/Love_Key.png",
+    "status": "specific-reference"
+  },
+  "hollow:Tram Pass": {
+    "file": "Tram Pass.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Tram_Pass.png",
+    "status": "specific-reference"
+  },
+  "hollow:King's Brand": {
+    "file": "King's Brand.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/9/9d/King%27s_Brand.png",
+    "status": "specific-reference"
+  },
+  "hollow:Simple Key #1": {
+    "file": "Simple Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/f3/Simple_Key.png",
+    "status": "shared-item"
+  },
+  "hollow:Simple Key #2": {
+    "file": "Simple Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/f3/Simple_Key.png",
+    "status": "shared-item"
+  },
+  "hollow:Simple Key #3": {
+    "file": "Simple Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/f3/Simple_Key.png",
+    "status": "shared-item"
+  },
+  "hollow:Simple Key #4": {
+    "file": "Simple Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/f3/Simple_Key.png",
+    "status": "shared-item"
+  },
+  "hollow:Pantheon of the Master": {
+    "file": "Pantheon of the Master.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6b/Pantheon_of_the_Master.png",
+    "status": "specific-reference"
+  },
+  "hollow:Pantheon of the Artist": {
+    "file": "Pantheon of the Artist.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/1/1a/Pantheon_of_the_Artist.png",
+    "status": "specific-reference"
+  },
+  "hollow:Pantheon of the Sage": {
+    "file": "Pantheon of the Sage.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ad/Pantheon_of_the_Sage.png",
+    "status": "specific-reference"
+  },
+  "hollow:Pantheon of the Knight": {
+    "file": "Pantheon of the Knight.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e4/Pantheon_of_the_Knight.png",
+    "status": "specific-reference"
+  },
+  "hollow:Pantheon of Hallownest": {
+    "file": "Pantheon of Hallownest.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/4/47/Pantheon_of_Hallownest.png",
+    "status": "specific-reference"
+  },
+  "silksong:Spool Fragment #1": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #2": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #3": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #4": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #5": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #6": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #7": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #8": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #9": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #10": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #11": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #12": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #13": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #14": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #15": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #16": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #17": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Spool Fragment #18": {
+    "file": "Spool Fragment.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/63/Spool_Fragment.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #1": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #2": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #3": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #4": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #5": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #6": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #7": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #8": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #9": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #10": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #11": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #12": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #13": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #14": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #15": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #16": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #17": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #18": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #19": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Memory Locket #20": {
+    "file": "Memory Locket.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ac/Memory_Locket.png",
+    "status": "shared-item"
+  },
+  "silksong:Pale Oil #1": {
+    "file": "Pale Oil.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6d/Pale_Oil.png",
+    "status": "shared-item"
+  },
+  "silksong:Pale Oil #2": {
+    "file": "Pale Oil.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6d/Pale_Oil.png",
+    "status": "shared-item"
+  },
+  "silksong:Pale Oil #3": {
+    "file": "Pale Oil.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6d/Pale_Oil.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #1": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #2": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #3": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #4": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #5": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #6": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #7": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Craftmetal #8": {
+    "file": "Craftmetal.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Craftmetal.png",
+    "status": "shared-item"
+  },
+  "silksong:Roach Guts": {
+    "file": "Roach Guts.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/ff/Roach_Guts.png",
+    "status": "specific-reference"
+  },
+  "silksong:Queen's Egg": {
+    "file": "Queen's Egg.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/65/Queen%27s_Egg.png",
+    "status": "specific-reference"
+  },
+  "silksong:Liquid Lacquer": {
+    "file": "Liquid Lacquer.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/4/4a/Liquid_Lacquer.png",
+    "status": "specific-reference"
+  },
+  "silksong:Conductor's Melody": {
+    "file": "Icon SS Conductor's Melody Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/af/Icon_SS_Conductor%27s_Melody_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Architect's Melody": {
+    "file": "Icon SS Architect's Melody Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b2/Icon_SS_Architect%27s_Melody_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Vaultkeeper's Melody": {
+    "file": "Icon SS Vaultkeeper's Melody Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/2e/Icon_SS_Vaultkeeper%27s_Melody_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Beastling Call": {
+    "file": "Icon SS Beastling Call Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b6/Icon_SS_Beastling_Call_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Elegy of the Deep": {
+    "file": "Icon SS Elegy of the Deep Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/f/f8/Icon_SS_Elegy_of_the_Deep_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Needle Strike": {
+    "file": "Icon SS Needle Strike Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/8/8e/Icon_SS_Needle_Strike_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Faydown Cloak": {
+    "file": "Icon SS Faydown Cloak Art.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/e/e7/Icon_SS_Faydown_Cloak_Art.png",
+    "status": "specific-reference"
+  },
+  "silksong:Flea #1": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #2": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #3": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #4": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #5": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #6": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #7": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #8": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #9": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #10": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #12": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #13": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #14": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #15": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #16": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #17": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #18": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #19": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #20": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #21": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #22": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #24": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #25": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #26": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #27": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #29": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Flea #30": {
+    "file": "Icon SS Flea.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/b/b8/Icon_SS_Flea.png",
+    "status": "shared-item"
+  },
+  "silksong:Simple Key #1": {
+    "file": "Simple Key (Silksong).png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c7/Simple_Key_%28Silksong%29.png",
+    "status": "shared-item"
+  },
+  "silksong:Simple Key #2": {
+    "file": "Simple Key (Silksong).png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c7/Simple_Key_%28Silksong%29.png",
+    "status": "shared-item"
+  },
+  "silksong:Simple Key #3": {
+    "file": "Simple Key (Silksong).png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c7/Simple_Key_%28Silksong%29.png",
+    "status": "shared-item"
+  },
+  "silksong:Simple Key #4": {
+    "file": "Simple Key (Silksong).png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c7/Simple_Key_%28Silksong%29.png",
+    "status": "shared-item"
+  },
+  "silksong:White Key": {
+    "file": "White Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6e/White_Key.png",
+    "status": "specific-reference"
+  },
+  "silksong:Surgeon's Key": {
+    "file": "Surgeon's Key.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/ab/Surgeon%27s_Key.png",
+    "status": "specific-reference"
+  },
+  "silksong:Materium": {
+    "file": "Materium.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/7/7c/Materium.png",
+    "status": "specific-reference"
+  }
+}
