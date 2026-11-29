@@ -176,9 +176,21 @@ if (existsSync(characterPath)) {
     }
   }
 }
+const mediaCards = JSON.parse(readFileSync(join(root, "src/data/gacha-media-cards.json"), "utf8"));
+for (const game of ["hollow", "silksong"]) {
+  for (const type of ["music", "ending"]) {
+    catalogSources.push({game, type, entries: mediaCards.filter(c => c.game === game && c.category === type)});
+  }
+}
+const mediaByIdentity = new Map(mediaCards.map(c => [c.game + ":" + c.category + ":" + c.name, c]));
 const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
 const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
 const catalog = buildDraftCatalog(catalogSources).map(card => {
+  const media = mediaByIdentity.get(card.game + ":" + card.category + ":" + card.name);
+  if (media) {
+    const { album, composer, trackNumber, durationSeconds, sourceUrl, endingType, requires } = media;
+    card = { ...card, album, composer, trackNumber, durationSeconds, sourceUrl, endingType, unlockRequirement: requires };
+  }
   const art = gachaArtwork[card.id];
   if (!art?.file || !/^https:\/\//.test(art.url) || art.status !== "specific-reference") return card;
   return { ...card, imageUrl: art.url, artworkStatus: art.status,
