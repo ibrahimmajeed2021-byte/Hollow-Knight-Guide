@@ -1,0 +1,57 @@
+{
+  "hollow-enemy-crawlid": {
+    "rarity": "common",
+    "basis": "King's Pass; introductory enemy with basic Nail.",
+    "status": "provisional"
+  },
+  "hollow-enemy-mosscreep": {
+    "rarity": "common",
+    "basis": "Greenpath; basic ground enemy.",
+    "status": "provisional"
+  },
+  "hollow-enemy-husk-guard": {
+    "rarity": "uncommon",
+    "basis": "Forgotten Crossroads; tougher early enemy with limited equipment.",
+    "status": "provisional"
+  },
+  "hollow-boss-false-knight": {
+    "rarity": "uncommon",
+    "basis": "Forgotten Crossroads; early boss normally before Vengeful Spirit.",
+    "status": "provisional"
+  },
+  "hollow-boss-mantis-lords": {
+    "rarity": "rare",
+    "basis": "Mantis Village; optional early-to-mid-game duel.",
+    "status": "provisional"
+  },
+  "hollow-boss-watcher-knight": {
+    "rarity": "epic",
+    "basis": "Watcher's Spire; multi-enemy fight during Dreamer progression.",
+    "status": "provisional"
+  },
+  "hollow-boss-nightmare-king-grimm": {
+    "rarity": "legendary",
+    "basis": "Optional advanced Grimm Troupe ritual encounter.",
+    "status": "provisional"
+  },
+  "hollow-boss-pure-vessel": {
+    "rarity": "mythic",
+    "basis": "Final boss of Pantheon of the Knight; advanced endgame challenge.",
+    "status": "provisional"
+  },
+  "hollow-boss-absolute-radiance": {
+    "rarity": "mythic",
+    "basis": "Final boss of Pantheon of Hallownest; advanced endgame challenge.",
+    "status": "provisional"
+  },
+  "silksong-boss-moss-mother": {
+    "rarity": "uncommon",
+    "basis": "Ruined Chapel; introductory boss before later upgrades.",
+    "status": "provisional"
+  },
+  "silksong-boss-lost-lace": {
+    "rarity": "mythic",
+    "basis": "Act 3 final boss; late-game challenge.",
+    "status": "provisional"
+  }
+}
