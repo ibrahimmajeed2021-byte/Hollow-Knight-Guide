@@ -103,6 +103,28 @@ write("silksong/items.json", withWikiLocations(silksongItems, "silksong"));
 write("silksong/collectibles.json", withCollectibleLocations([...silksongCollectibles, ...silksongExtraCollectibles]));
 write("tips.json", tips);
 
+// Dedicated category endpoints; preserve legacy Guide endpoints above.
+const hollowEquipment = withWikiLocations([...charms, ...hollowExtraCharms], "hollow");
+const hollowEntries = hollowCollectibles.map((entry) => iconApi.collectible(entry, "hollow"));
+const silkEquipment = withWikiLocations(silksongItems, "silksong");
+const silkEntries = withCollectibleLocations([...silksongCollectibles, ...silksongExtraCollectibles]);
+const categoryEndpoints = {
+  "hollow/charms.json": hollowEquipment,
+  "hollow/abilities.json": hollowEntries.filter(entry => entry.group === "abilities"),
+  "hollow/spells.json": hollowEntries.filter(entry => entry.group === "spells"),
+  "hollow/nail-arts.json": hollowEntries.filter(entry => entry.group === "nailarts"),
+  "hollow/key-items.json": hollowEntries.filter(entry => entry.group === "keys"),
+  "silksong/tools.json": silkEquipment.filter(entry => /Tool$/.test(entry.kind)),
+  "silksong/crests.json": silkEquipment.filter(entry => entry.kind === "Crest"),
+  "silksong/abilities.json": silkEntries.filter(entry => entry.group === "abilities"),
+  "silksong/key-items.json": silkEntries.filter(entry => entry.group === "keyitems"),
+};
+for (const [path, entries] of Object.entries(categoryEndpoints)) {
+  if (!entries.length) throw new Error(`Empty category: ${path}`);
+  write(path, entries);
+}
+
+
 // Optional, explicitly licensed streaming sources. Never upload the existing
 // copyrighted game soundtracks to the public site without redistribution rights.
 // Set GUIDE_LICENSED_AUDIO_MANIFEST to a JSON file you own with:
@@ -177,6 +199,7 @@ write("index.json", {
     "silksong/bosses.json",
     "silksong/items.json",
     "silksong/collectibles.json",
+    ...Object.keys(categoryEndpoints),
     "media.json",
     "tips.json",
   ],
