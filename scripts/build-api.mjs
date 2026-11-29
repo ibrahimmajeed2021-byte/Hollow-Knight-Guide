@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createIconApi } from "./icon-api.mjs";
 import { buildDraftCatalog } from "./gacha-catalog.mjs";
+import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
 const tmp = mkdtempSync(join(tmpdir(), "hk-api-"));
@@ -211,12 +212,17 @@ if (tiers.size !== 6 || rarityConfig.rarities.length !== 6 ||
     rarityConfig.rarities.some(t => !Number.isInteger(t.weight) || t.weight <= 0 || t.probability !== t.weight / 10000) ||
     rarityConfig.rarities.reduce((n,t) => n+t.weight,0) !== 10000) throw new Error("Invalid gacha rarity configuration");
 const mappedArtwork = card => Boolean(card.imageUrl) && ["specific", "specific-reference", "shared-item"].includes(card.artworkStatus);
+const encounterPath = join(root, "src/data/gacha-encounters.json");
+const encounters = existsSync(encounterPath) ? JSON.parse(readFileSync(encounterPath,"utf8")) : {};
 const catalog = rawCatalog.map(card => {
-  const assignment = assignments[card.id];
+  const evidence = encounters[card.id] || {};
+  const assignment = assignments[card.id] || proposeRarity(card,evidence);
   if (assignment && (!tiers.has(assignment.rarity) || !assignment.basis ||
     !["provisional","reviewed"].includes(assignment.status))) throw new Error("Invalid rarity assignment: " + card.id);
   return {...card, rarity: assignment?.rarity || null, rarityBasis: assignment?.basis || null,
     rarityStatus: assignment?.status || "unassigned",
+    rarityMethod: assignments[card.id] ? "explicit-override" : assignment.method,
+    encounterEvidence: encounters[card.id] || null,
     // Artwork mapping is not the same as visual approval.
     packEligible: assignment?.status === "reviewed" && mappedArtwork(card) &&
       assignment.approvedImageUrl === card.imageUrl};
@@ -250,6 +256,9 @@ write("gacha/catalog-audit.json", {
   previewEligible: previewCards.length,
   unmatchedAssignments,
   byRarity: counts(catalog),
+  rarityMethods: Object.fromEntries([...new Set(catalog.map(c=>c.rarityMethod))].map(method=>[method,catalog.filter(c=>c.rarityMethod===method).length])),
+  encounterEvidenceCount: catalog.filter(c=>c.encounterEvidence).length,
+  needsRarityReview: catalog.filter(c=>c.rarityStatus!=="reviewed").length,
 });
 console.log(`Draft gacha catalog: ${catalog.length} unique cards; ${needsArtwork.length} need artwork review`);
 
