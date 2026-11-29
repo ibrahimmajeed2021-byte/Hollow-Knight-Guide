@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "cardsPerPack": 8,
+  "selectionMethod": "rarity-first",
+  "allowDuplicatePulls": true,
+  "pity": false,
+  "rarities": [
+    {
+      "id": "common",
+      "name": "Common",
+      "weight": 5000,
+      "probability": 0.5,
+      "color": "#FFFFFF",
+      "specialReveal": false
+    },
+    {
+      "id": "uncommon",
+      "name": "Uncommon",
+      "weight": 2500,
+      "probability": 0.25,
+      "color": "#4ADE80",
+      "specialReveal": false
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "weight": 1500,
+      "probability": 0.15,
+      "color": "#60A5FA",
+      "specialReveal": false
+    },
+    {
+      "id": "epic",
+      "name": "Epic",
+      "weight": 700,
+      "probability": 0.07,
+      "color": "#C084FC",
+      "specialReveal": false
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "weight": 250,
+      "probability": 0.025,
+      "color": "#FACC15",
+      "specialReveal": true
+    },
+    {
+      "id": "mythic",
+      "name": "Mythic",
+      "weight": 50,
+      "probability": 0.005,
+      "color": "#FF4545",
+      "specialReveal": true
+    }
+  ]
+}
