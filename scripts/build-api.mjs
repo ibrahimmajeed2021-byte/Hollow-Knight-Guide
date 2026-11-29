@@ -7,6 +7,7 @@ import { pathToFileURL } from "node:url";
 import { createIconApi } from "./icon-api.mjs";
 import { buildDraftCatalog } from "./gacha-catalog.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
+import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
 const tmp = mkdtempSync(join(tmpdir(), "hk-api-"));
@@ -186,7 +187,7 @@ for (const game of ["hollow", "silksong"]) {
 const mediaByIdentity = new Map(mediaCards.map(c => [c.game + ":" + c.category + ":" + c.name, c]));
 const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
 const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
-const rawCatalog = buildDraftCatalog(catalogSources).map(card => {
+const baseCatalog = buildDraftCatalog(catalogSources).map(card => {
   const media = mediaByIdentity.get(card.game + ":" + card.category + ":" + card.name);
   if (media) {
     const { album, composer, trackNumber, durationSeconds, sourceUrl, endingType, requires } = media;
@@ -204,6 +205,7 @@ const rawCatalog = buildDraftCatalog(catalogSources).map(card => {
     artworkSource: art.source || ("https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_"))),
     artworkArticle: art.source || null };
 });
+const rawCatalog = composeGachaArtwork(root,baseCatalog);
 // Validate the shared configuration and keep the draft separate from the release pool.
 const rarityConfig = JSON.parse(readFileSync(join(root, "src/data/gacha-rarities.json"), "utf8"));
 const assignments = JSON.parse(readFileSync(join(root, "src/data/gacha-rarity-assignments.json"), "utf8"));
@@ -211,7 +213,7 @@ const tiers = new Set(rarityConfig.rarities.map(t => t.id));
 if (tiers.size !== 6 || rarityConfig.rarities.length !== 6 ||
     rarityConfig.rarities.some(t => !Number.isInteger(t.weight) || t.weight <= 0 || t.probability !== t.weight / 10000) ||
     rarityConfig.rarities.reduce((n,t) => n+t.weight,0) !== 10000) throw new Error("Invalid gacha rarity configuration");
-const mappedArtwork = card => Boolean(card.imageUrl) && ["specific", "specific-reference", "shared-item"].includes(card.artworkStatus);
+const mappedArtwork = card => Boolean(card.imageUrl) && ["specific", "specific-reference", "shared-item", "composed"].includes(card.artworkStatus);
 const encounterPath = join(root, "src/data/gacha-encounters.json");
 const encounters = existsSync(encounterPath) ? JSON.parse(readFileSync(encounterPath,"utf8")) : {};
 const catalog = rawCatalog.map(card => {
@@ -225,7 +227,8 @@ const catalog = rawCatalog.map(card => {
     encounterEvidence: encounters[card.id] || null,
     // Artwork mapping is not the same as visual approval.
     packEligible: assignment?.status === "reviewed" && mappedArtwork(card) &&
-      assignment.approvedImageUrl === card.imageUrl};
+      assignment.approvedImageUrl === card.imageUrl &&
+      (!card.artworkComposition?.backgroundImageUrl || assignment.approvedBackgroundImageUrl === card.artworkComposition.backgroundImageUrl)};
 });
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
@@ -239,12 +242,13 @@ write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts,
 write("gacha/preview-cards.json", previewCards);
 write("gacha/cards.json", releaseCards);
 write("gacha/catalog.json", catalog);
-const needsArtwork = catalog.filter(entry => !entry.imageUrl ||
-  !["specific", "specific-reference", "shared-item"].includes(entry.artworkStatus));
+const needsArtwork = catalog.filter(entry => !mappedArtwork(entry));
 write("gacha/catalog-audit.json", {
   total: catalog.length,
   sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
   artworkMapped: catalog.length - needsArtwork.length,
+  composedArtwork: catalog.filter(c=>c.artworkStatus==="composed").length,
+  layeredArtwork: catalog.filter(c=>c.artworkComposition?.mode==="layered").length,
   needsArtwork: needsArtwork.map(({id, name, game, category, artworkStatus}) => ({id, name, game, category, artworkStatus})),
   byCategory: Object.fromEntries([...new Set(catalog.map(c => c.category))].sort().map(category => {
     const cards = catalog.filter(c => c.category === category);
