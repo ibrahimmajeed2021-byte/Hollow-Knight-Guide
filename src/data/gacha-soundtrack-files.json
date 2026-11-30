@@ -1,0 +1,1130 @@
+[
+  {
+    "cardId": "hollow-music-enter-hallownest",
+    "title": "Enter Hallownest",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/02 Enter Hallownest.mp3",
+    "sourceBytes": 2925861,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dirtmouth",
+    "title": "Dirtmouth",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/03 Dirtmouth.mp3",
+    "sourceBytes": 3367341,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-crossroads",
+    "title": "Crossroads",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/04 Forgotten Crossroads.mp3",
+    "sourceBytes": 4629213,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-false-knight",
+    "title": "False Knight",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/06 False Knight.mp3",
+    "sourceBytes": 6258669,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-greenpath",
+    "title": "Greenpath",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/09 Greenpath.mp3",
+    "sourceBytes": 7007949,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-hornet",
+    "title": "Hornet",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/13 Hornet.mp3",
+    "sourceBytes": 5452581,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-reflection",
+    "title": "Reflection",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/14 Reflection.mp3",
+    "sourceBytes": 3108333,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-mantis-lords",
+    "title": "Mantis Lords",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/29 Mantis Lords.mp3",
+    "sourceBytes": 3664845,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-city-of-tears",
+    "title": "City of Tears",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/16 City of Tears.mp3",
+    "sourceBytes": 5564589,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dung-defender",
+    "title": "Dung Defender",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/19 Dung Defender.mp3",
+    "sourceBytes": 4253997,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-crystal-peak",
+    "title": "Crystal Peak",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/20 Crystal Peak.mp3",
+    "sourceBytes": 8169141,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-fungal-wastes",
+    "title": "Fungal Wastes",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/26 Fungal Wastes.mp3",
+    "sourceBytes": 5612301,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-decisive-battle",
+    "title": "Decisive Battle",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/08 Decisive Battle.mp3",
+    "sourceBytes": 4144653,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-soul-sanctum",
+    "title": "Soul Sanctum",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/31 Soul Sanctum.mp3",
+    "sourceBytes": 9011733,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-resting-grounds",
+    "title": "Resting Grounds",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/32 Resting Grounds.mp3",
+    "sourceBytes": 4064493,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-queens-gardens",
+    "title": "Queen's Gardens",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/36 Queen's Gardens.mp3",
+    "sourceBytes": 3457965,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-the-white-lady",
+    "title": "The White Lady",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/39 The White Lady.mp3",
+    "sourceBytes": 2520741,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-broken-vessel",
+    "title": "Broken Vessel",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/40 Broken Vessel.mp3",
+    "sourceBytes": 3997725,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-kingdoms-edge",
+    "title": "Kingdom's Edge",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/41 Kingdom's Edge.mp3",
+    "sourceBytes": 4216053,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-nosk",
+    "title": "Nosk",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/42 Nosk.mp3",
+    "sourceBytes": 3711909,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dream",
+    "title": "Dream",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/43 Dream.mp3",
+    "sourceBytes": 3464205,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dream-battle",
+    "title": "Dream Battle",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/45 Dream Battle.mp3",
+    "sourceBytes": 5049165,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-white-palace",
+    "title": "White Palace",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/46 White Palace.mp3",
+    "sourceBytes": 8030733,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-sealed-vessel",
+    "title": "Sealed Vessel",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/47 Sealed Vessel.mp3",
+    "sourceBytes": 11209077,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-radiance",
+    "title": "Radiance",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/86 Radiance.mp3",
+    "sourceBytes": 4752717,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-hollow-knight",
+    "title": "Hollow Knight",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/01 Hollow Knight (Title Theme).mp3",
+    "sourceBytes": 2849997,
+    "defaultUnlocked": true
+  },
+  {
+    "cardId": "hollow-music-hive-knight",
+    "title": "Hive Knight",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/49 Hive Knight.mp3",
+    "sourceBytes": 4096653,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-truth-beauty-and-hatred",
+    "title": "Truth, Beauty and Hatred",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/50 Truth, Beauty, and Hatred.mp3",
+    "sourceBytes": 7805037,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-nightmare-lantern-interlude",
+    "title": "Nightmare Lantern (Interlude)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/52 Brumm's Accordion (Nightmare Lantern).mp3",
+    "sourceBytes": 485589,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-the-grimm-troupe",
+    "title": "The Grimm Troupe",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/53 Grimm.mp3",
+    "sourceBytes": 4629069,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-nightmare-king",
+    "title": "Nightmare King",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/54 Nightmare King.mp3",
+    "sourceBytes": 11208381,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-white-defender",
+    "title": "White Defender",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/55 White Defender.mp3",
+    "sourceBytes": 7220445,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dreamers",
+    "title": "Dreamers",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/56 Dreamers.mp3",
+    "sourceBytes": 1584237,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-pale-court",
+    "title": "Pale Court",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/57 Pale Court.mp3",
+    "sourceBytes": 7180773,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-gods-glory",
+    "title": "Gods & Glory",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/60 Gods and Glory.mp3",
+    "sourceBytes": 5631789,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-daughter-of-hallownest",
+    "title": "Daughter of Hallownest",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/61 Daughter of Hallownest.mp3",
+    "sourceBytes": 5614701,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-godhome",
+    "title": "Godhome",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/62 Godhome.mp3",
+    "sourceBytes": 3450813,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-sisters-of-battle",
+    "title": "Sisters of Battle",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/63 Sisters of Battle.mp3",
+    "sourceBytes": 3589293,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-haunted-foes",
+    "title": "Haunted Foes",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/64 Haunted Foes.mp3",
+    "sourceBytes": 4668357,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-furious-gods",
+    "title": "Furious Gods",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/65 Furious Gods.mp3",
+    "sourceBytes": 2202285,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-pure-vessel",
+    "title": "Pure Vessel",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/66 Pure Vessel.mp3",
+    "sourceBytes": 4455405,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-enter-pharloom",
+    "title": "Enter Pharloom",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/01. Enter Pharloom.mp3",
+    "sourceBytes": 5577426,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-moss-grotto",
+    "title": "Moss Grotto",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/02. Moss Grotto.mp3",
+    "sourceBytes": 6886863,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-strive",
+    "title": "Strive",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/03. Strive.mp3",
+    "sourceBytes": 4802698,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-bone-bottom",
+    "title": "Bone Bottom",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/04. Bone Bottom.mp3",
+    "sourceBytes": 7921743,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-the-marrow",
+    "title": "The Marrow",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/05. The Marrow.mp3",
+    "sourceBytes": 9581582,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-bell-beast",
+    "title": "Bell Beast",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/06. Bell Beast.mp3",
+    "sourceBytes": 4844942,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-repose",
+    "title": "Repose",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/07. Repose.mp3",
+    "sourceBytes": 3122698,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-deep-docks",
+    "title": "Deep Docks",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/08. Deep Docks.mp3",
+    "sourceBytes": 7977422,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-lace",
+    "title": "Lace",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/09. Lace.mp3",
+    "sourceBytes": 7178696,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-far-fields",
+    "title": "Far Fields",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/10. Far Fields.mp3",
+    "sourceBytes": 6977103,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-fourth-chorus",
+    "title": "Fourth Chorus",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/11. Fourth Chorus.mp3",
+    "sourceBytes": 4318866,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-greymoor",
+    "title": "Greymoor",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/12. Greymoor.mp3",
+    "sourceBytes": 10386061,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-incisive-battle",
+    "title": "Incisive Battle",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/13. Incisive Battle.mp3",
+    "sourceBytes": 3772628,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-bellhart",
+    "title": "Bellhart",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/14. Bellhart.mp3",
+    "sourceBytes": 6757261,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-widow",
+    "title": "Widow",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/15. Widow.mp3",
+    "sourceBytes": 5517898,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-shellwood",
+    "title": "Shellwood",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/16. Shellwood.mp3",
+    "sourceBytes": 6542222,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-sister-splinter",
+    "title": "Sister Splinter",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/17. Sister Splinter.mp3",
+    "sourceBytes": 3315668,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-hunters-trail",
+    "title": "Hunter's Trail",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/18. Hunter's Trail.mp3",
+    "sourceBytes": 3979027,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-sinners-road",
+    "title": "Sinner's Road",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/19. Sinner's Road.mp3",
+    "sourceBytes": 5256786,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-cut-through",
+    "title": "Cut Through",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/20. Cut Through.mp3",
+    "sourceBytes": 4767184,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-bilewater",
+    "title": "Bilewater",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/21. Bilewater.mp3",
+    "sourceBytes": 6065102,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-the-mist",
+    "title": "The Mist",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/22. The Mist.mp3",
+    "sourceBytes": 4336141,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-phantom",
+    "title": "Phantom",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/23. Phantom.mp3",
+    "sourceBytes": 4377420,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-the-slab",
+    "title": "The Slab",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/24. The Slab.mp3",
+    "sourceBytes": 4426381,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-red-maiden",
+    "title": "Red Maiden",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/25. Red Maiden.mp3",
+    "sourceBytes": 4852623,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-mount-fay",
+    "title": "Mount Fay",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/26. Mount Fay.mp3",
+    "sourceBytes": 9294542,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-blasted-steps",
+    "title": "Blasted Steps",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/27. Blasted Steps.mp3",
+    "sourceBytes": 3668946,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-last-judge",
+    "title": "Last Judge",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/28. Last Judge.mp3",
+    "sourceBytes": 5877903,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-underworks",
+    "title": "Underworks",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/29. Underworks.mp3",
+    "sourceBytes": 7685583,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-choral-chambers",
+    "title": "Choral Chambers",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/30. Choral Chambers.mp3",
+    "sourceBytes": 7098068,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-songclave",
+    "title": "Songclave",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/31. Songclave.mp3",
+    "sourceBytes": 4106702,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-cogwork-dancers",
+    "title": "Cogwork Dancers",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/32. Cogwork Dancers.mp3",
+    "sourceBytes": 6712148,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-cogwork-core",
+    "title": "Cogwork Core",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/33. Cogwork Core.mp3",
+    "sourceBytes": 4167185,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-whispering-vaults",
+    "title": "Whispering Vaults",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/34. Whispering Vaults.mp3",
+    "sourceBytes": 7393750,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-trobbio",
+    "title": "Trobbio",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/35. Trobbio.mp3",
+    "sourceBytes": 5400780,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-high-halls",
+    "title": "High Halls",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/36. High Halls.mp3",
+    "sourceBytes": 5021583,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-the-choir",
+    "title": "The Choir",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/37. The Choir.mp3",
+    "sourceBytes": 4492622,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-awakening",
+    "title": "Awakening",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/38. Awakening.mp3",
+    "sourceBytes": 9499022,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-dark-descent",
+    "title": "Dark Descent",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/39. Dark Descent.mp3",
+    "sourceBytes": 6132305,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-reprieve",
+    "title": "Reprieve",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/40. Reprieve.mp3",
+    "sourceBytes": 4157581,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-nyleth",
+    "title": "Nyleth",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/41. Nyleth.mp3",
+    "sourceBytes": 7085579,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-skarrsinger-karmelita",
+    "title": "Skarrsinger Karmelita",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/42. Skarrsinger Karmelita.mp3",
+    "sourceBytes": 4849754,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-sands-of-karak",
+    "title": "Sands of Karak",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/43. Sands of Karak.mp3",
+    "sourceBytes": 6763027,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-crust-king-khann",
+    "title": "Crust King Khann",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/44. Crust King Khann.mp3",
+    "sourceBytes": 5074389,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-lost-verdania",
+    "title": "Lost Verdania",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/45. Lost Verdania.mp3",
+    "sourceBytes": 8655186,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-clover-dancers",
+    "title": "Clover Dancers",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/46. Clover Dancers.mp3",
+    "sourceBytes": 3521107,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-fleatopia",
+    "title": "Fleatopia",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/47. Fleatopia.mp3",
+    "sourceBytes": 5162702,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-tormented-trobbio",
+    "title": "Tormented Trobbio",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/48. Tormented Trobbio.mp3",
+    "sourceBytes": 4234390,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-red-memory",
+    "title": "Red Memory",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/49. Red Memory.mp3",
+    "sourceBytes": 6469263,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-last-dive",
+    "title": "Last Dive",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/50. Last Dive.mp3",
+    "sourceBytes": 6235022,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-lost-lace",
+    "title": "Lost Lace",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/51. Lost Lace.mp3",
+    "sourceBytes": 7442702,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-sister-of-the-void",
+    "title": "Sister of the Void",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/52. Sister of the Void.mp3",
+    "sourceBytes": 5628311,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-silksong",
+    "title": "Silksong",
+    "game": "silksong",
+    "sourceFile": "Hollow Knight Silksong (Original Soundtrack) [MP3]/53. Silksong.mp3",
+    "sourceBytes": 4048141,
+    "defaultUnlocked": true
+  },
+  {
+    "cardId": "hollow-music-forgotten-crossroads-bass",
+    "title": "Forgotten Crossroads (Bass)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/05 Forgotten Crossroads (Bass).mp3",
+    "sourceBytes": 3860013,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-shaman-theme",
+    "title": "Shaman Theme",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/07 Shaman Theme.mp3",
+    "sourceBytes": 3953517,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-greenpath-action",
+    "title": "Greenpath (Action)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/10 Greenpath (Action).mp3",
+    "sourceBytes": 4646205,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-greenpath-bass",
+    "title": "Greenpath (Bass)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/11 Greenpath (Bass).mp3",
+    "sourceBytes": 4027941,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-suspense",
+    "title": "Suspense",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/12 Suspense.mp3",
+    "sourceBytes": 677901,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-reflection-gramophone-bench",
+    "title": "Reflection (Gramophone Bench)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/15 Reflection (Gramophone Bench).mp3",
+    "sourceBytes": 2504973,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-city-of-tears-indoors",
+    "title": "City of Tears (Indoors)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/17 City of Tears (Indoors).mp3",
+    "sourceBytes": 1931661,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-city-of-tears-action",
+    "title": "City of Tears (Action)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/18 City of Tears (Action).mp3",
+    "sourceBytes": 9189645,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-crystal-peak-action",
+    "title": "Crystal Peak (Action)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/21 Crystal Peak (Action).mp3",
+    "sourceBytes": 2812773,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-crystal-peak-bass",
+    "title": "Crystal Peak (Bass)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/22 Crystal Peak (Bass).mp3",
+    "sourceBytes": 2925117,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-abandoned-temple",
+    "title": "Abandoned Temple",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/23 Abandoned Temple.mp3",
+    "sourceBytes": 1793397,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-shade-approach",
+    "title": "Shade Approach",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/24 Shade Approach.mp3",
+    "sourceBytes": 824474,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-the-shade",
+    "title": "The Shade",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/25 The Shade.mp3",
+    "sourceBytes": 1807907,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-fungal-wastes-alt",
+    "title": "Fungal Wastes (Alt)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/27 Fungal Wastes (Alt).mp3",
+    "sourceBytes": 4245645,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-fungal-wastes-bass",
+    "title": "Fungal Wastes (Bass)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/28 Fungal Wastes (Bass).mp3",
+    "sourceBytes": 4259613,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-fog-canyon",
+    "title": "Fog Canyon",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/30 Fog Canyon.mp3",
+    "sourceBytes": 3634197,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-marissas-song",
+    "title": "Marissa's Song",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/33 Marissa's Song.mp3",
+    "sourceBytes": 1488813,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-waterways",
+    "title": "Waterways",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/34 Waterways.mp3",
+    "sourceBytes": 3491613,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-waterways-action",
+    "title": "Waterways (Action)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/35 Waterways (Action).mp3",
+    "sourceBytes": 3038109,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-queens-gardens-action",
+    "title": "Queen's Gardens (Action)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/37 Queen's Gardens (Action).mp3",
+    "sourceBytes": 1652845,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-queens-gardens-sub",
+    "title": "Queen's Gardens (Sub)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/38 Queen's Gardens (Sub).mp3",
+    "sourceBytes": 2552445,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-dream-cello",
+    "title": "Dream (Cello)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/44 Dream (Cello).mp3",
+    "sourceBytes": 2513877,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-the-hive",
+    "title": "The Hive",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/48 The Hive.mp3",
+    "sourceBytes": 1433781,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-deepnest",
+    "title": "Deepnest",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/51 Deepnest.mp3",
+    "sourceBytes": 3201237,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-pale-kings-throne",
+    "title": "Pale King's Throne",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/58 Pale King's Throne.mp3",
+    "sourceBytes": 486521,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-the-collector",
+    "title": "The Collector",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/59 The Collector.mp3",
+    "sourceBytes": 3100797,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-full",
+    "title": "Colosseum of Fools (Full)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/67 Colosseum of Fools (Full).mp3",
+    "sourceBytes": 3720649,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-1",
+    "title": "Colosseum of Fools (Intensity 1)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/68 Colosseum of Fools (Intensity 1).mp3",
+    "sourceBytes": 804616,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-2",
+    "title": "Colosseum of Fools (Intensity 2)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/69 Colosseum of Fools (Intensity 2).mp3",
+    "sourceBytes": 760333,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-3",
+    "title": "Colosseum of Fools (Intensity 3)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/70 Colosseum of Fools (Intensity 3).mp3",
+    "sourceBytes": 749343,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-4",
+    "title": "Colosseum of Fools (Intensity 4)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/71 Colosseum of Fools (Intensity 4).mp3",
+    "sourceBytes": 736809,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-5",
+    "title": "Colosseum of Fools (Intensity 5)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/72 Colosseum of Fools (Intensity 5).mp3",
+    "sourceBytes": 694513,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-colosseum-of-fools-intensity-6",
+    "title": "Colosseum of Fools (Intensity 6)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/73 Colosseum of Fools (Intensity 6).mp3",
+    "sourceBytes": 609301,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-npc-room-optional",
+    "title": "NPC Room (Optional)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/74 NPC Room (Optional).mp3",
+    "sourceBytes": 849002,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-mage-under-glass",
+    "title": "Mage Under Glass",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/75 Mage Under Glass.mp3",
+    "sourceBytes": 1991661,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-soul-master",
+    "title": "Soul Master",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/76 Soul Master.mp3",
+    "sourceBytes": 3089421,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-infected-crossroads",
+    "title": "Infected Crossroads",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/77 Infected Crossroads.mp3",
+    "sourceBytes": 3932061,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-abyss",
+    "title": "Abyss",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/78 Abyss.mp3",
+    "sourceBytes": 5647773,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-stage-1",
+    "title": "Birthplace (Stage 1)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/79 Birthplace (Stage 1).mp3",
+    "sourceBytes": 954573,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-stage-2",
+    "title": "Birthplace (Stage 2)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/80 Birthplace (Stage 2).mp3",
+    "sourceBytes": 1033821,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-stage-3",
+    "title": "Birthplace (Stage 3)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/81 Birthplace (Stage 3).mp3",
+    "sourceBytes": 908349,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-stage-4",
+    "title": "Birthplace (Stage 4)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/82 Birthplace (Stage 4).mp3",
+    "sourceBytes": 952125,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-stage-5",
+    "title": "Birthplace (Stage 5)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/83 Birthplace (Stage 5).mp3",
+    "sourceBytes": 1079469,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-birthplace-full",
+    "title": "Birthplace (Full)",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/84 Birthplace (Full).mp3",
+    "sourceBytes": 4972413,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "hollow-music-final-boss-atrium",
+    "title": "Final Boss Atrium",
+    "game": "hollow",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/85 Final Boss Atrium.mp3",
+    "sourceBytes": 2153925,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-lace-silksong-sample",
+    "title": "Lace (Silksong Sample)",
+    "game": "silksong",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/87 Lace (Silksong Sample).mp3",
+    "sourceBytes": 5403453,
+    "defaultUnlocked": false
+  },
+  {
+    "cardId": "silksong-music-bonebottom-silksong-sample",
+    "title": "Bonebottom (Silksong Sample)",
+    "game": "silksong",
+    "sourceFile": "hollow-knight-soundtrack-plus-dlc/88 Bonebottom (Silksong Sample).mp3",
+    "sourceBytes": 5475045,
+    "defaultUnlocked": false
+  }
+]

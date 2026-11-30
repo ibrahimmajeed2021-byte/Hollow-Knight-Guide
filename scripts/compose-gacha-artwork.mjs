@@ -68,10 +68,9 @@ export function composeGachaArtwork(root,catalog){
   const music=card.category==="music";
   const background=music?chooseBackground(card,catalog):null;
   const description=String(card.description||"").trim();
-  if(music&&!background)return {...card,artworkDesign:"music",artworkDesignIssue:"No subject-specific background mapped yet"};
   if(!music&&!description)return {...card,artworkDesign:"quest",artworkDesignIssue:"Missing quest description"};
   const bg=background?localImage(root,background.imageUrl):null;
-  const layered=music&&!bg;
+  const layered=music&&Boolean(background)&&!bg;
   const w=720,h=960;
   const name=wrap(card.name,23);
   const body=wrap(description,40);
@@ -80,11 +79,13 @@ export function composeGachaArtwork(root,catalog){
   const ink=music?"#F8F1DA":"#F8EAC9";
   let svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+height+'" viewBox="0 0 '+w+' '+height+'"><title>'+escape(card.name)+'</title><defs><linearGradient id="shade" x2="0" y2="1"><stop offset="0" stop-color="#090D15" stop-opacity=".82"/><stop offset=".42" stop-color="#101723" stop-opacity=".08"/><stop offset="1" stop-color="#090D15" stop-opacity=".97"/></linearGradient><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#373025"/><stop offset="1" stop-color="#141817"/></linearGradient></defs>';
   if(music){
-   if(!layered)svg+='<rect width="720" height="960" fill="#101723"/><image href="'+bg+'" x="45" y="100" width="630" height="650" preserveAspectRatio="xMidYMid meet"/>';
+   if(!layered)svg+='<rect width="720" height="960" fill="#101723"/>';
+   if(bg)svg+='<image href="'+bg+'" x="45" y="100" width="630" height="650" preserveAspectRatio="xMidYMid meet"/>';
+   if(!background)svg+='<circle cx="360" cy="430" r="190" fill="none" stroke="#C2A97A" stroke-width="2" opacity=".5"/><circle cx="360" cy="430" r="155" fill="none" stroke="#C2A97A" stroke-width="1" opacity=".4"/><path d="M330 350V505Q292 485 278 511Q260 550 305 554Q350 554 350 510V400L442 380V468Q405 450 390 477Q372 514 418 518Q462 518 462 471V320Z" fill="#C2A97A" opacity=".8"/>';
    svg+='<rect width="720" height="960" fill="url(#shade)"/>';
    svg+=textLines(["S O U N D T R A C K"],360,88,40,24,ink,"400","middle");
    svg+=textLines(name,360,760-(name.length-1)*51,51,43,ink,"700","middle");
-   svg+=textLines([card.composer||"Christopher Larkin"],360,835,36,27,"#CCC6B6","400","middle");
+   svg+=textLines([card.composer||"Soundtrack recording"],360,835,36,27,"#CCC6B6","400","middle");
    svg+=textLines([card.game==="hollow"?"HOLLOW KNIGHT":"SILKSONG"],360,895,32,24,"#C2BDAF","400","middle");
   }else{
    svg+='<rect width="720" height="'+height+'" fill="url(#paper)"/>';
@@ -98,9 +99,9 @@ export function composeGachaArtwork(root,catalog){
   svg+='<rect x="22" y="22" width="676" height="'+(height-44)+'" rx="12" fill="none" stroke="#C2A97A" stroke-width="2"/><rect x="34" y="34" width="652" height="'+(height-68)+'" rx="8" fill="none" stroke="#C2A97A" stroke-opacity=".45"/></svg>';
   const file=card.id+".svg";
   writeFileSync(join(out,file),svg);
-  return {...card,imageUrl:origin+"/api/gacha/artwork/"+file,artworkStatus:"composed",artworkSource:background?.artworkSource||card.wikiUrl||"Existing Guide quest description",
+  return {...card,imageUrl:origin+"/api/gacha/artwork/"+file,artworkStatus:"composed",artworkSource:background?.artworkSource||(music?(card.sourceUrl||"Original soundtrack card typography; supplied recording"):card.wikiUrl||"Existing Guide quest description"),
    artworkDesign:music?"music":"quest",artworkComposition:{layout:music?"music-title":"quest-text",backgroundCardId:background?.id||null,
     backgroundImageUrl:layered?background.imageUrl:null,backgroundSource:background?.artworkSource||null,
-    mode:layered?"layered":"standalone",textSource:music?card.sourceUrl:"Existing Guide quest description",generated:true}};
+    mode:layered?"layered":"standalone",textSource:music?(card.sourceUrl||"Supplied recording title"):"Existing Guide quest description",generated:true}};
  });
 }
