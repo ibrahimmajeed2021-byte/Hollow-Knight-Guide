@@ -1,0 +1,30 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
+const areas=[
+{id:"hollow-area-city-of-tears",name:"City of Tears",game:"hollow",kind:"area",parentArea:null},
+{id:"hollow-area-soul-sanctum",name:"Soul Sanctum",game:"hollow",kind:"subarea",parentArea:"City of Tears"},
+{id:"hollow-area-the-abyss",name:"The Abyss",game:"hollow",kind:"area",parentArea:null},
+{id:"silksong-area-the-abyss",name:"The Abyss",game:"silksong",kind:"area",parentArea:null}
+];
+const cards=[
+{id:"hollow-area-city-of-tears",name:"City of Tears",game:"hollow",category:"area"},
+{id:"boss",name:"Soul Master",game:"hollow",category:"boss",locations:["Soul Sanctum"]},
+{id:"music",name:"City of Tears (Indoors)",game:"hollow",category:"music"},
+{id:"enemy",name:"Enemy",game:"silksong",category:"enemy",encounterEvidence:{areas:["The Abyss"]}},
+{id:"unknown",name:"Unknown",game:"hollow",category:"npc"}
+];
+test("regional requirements inherit subareas and include soundtrack variants",()=>{
+ const result=buildRegionalThemes(areas,cards);
+ const ids=id=>result.themes.find(t=>t.id===id).requirement.requiredCardIds;
+ assert.deepEqual(ids("hollow-theme-city-of-tears"),["boss","hollow-area-city-of-tears","music"]);
+ assert.deepEqual(ids("hollow-theme-soul-sanctum"),["boss"]);
+ assert.deepEqual(ids("silksong-theme-the-abyss"),["enemy"]);
+ assert.deepEqual(ids("hollow-theme-the-abyss"),[]);
+ assert.deepEqual(result.audit.unassignedCards.map(c=>c.id),["unknown"]);
+ assert.ok(result.audit.emptyThemes.includes("hollow-area-the-abyss"));
+});
+test("deduplicates cards and multiple location evidence",()=>{
+ const result=buildRegionalThemes(areas,[...cards,...cards,{...cards[1],encounterEvidence:{areas:["Soul Sanctum","City of Tears"]}}]);
+ assert.equal(result.themes.find(t=>t.id==="hollow-theme-city-of-tears").requiredCardCount,3);
+});

@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createIconApi } from "./icon-api.mjs";
 import { buildDraftCatalog } from "./gacha-catalog.mjs";
+import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
 
@@ -240,6 +241,10 @@ write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts,
   previewReady: Object.values(previewCounts).every(n => n > 0),
   packReady: releaseCards.length === catalog.length && Object.values(releaseCounts).every(n => n > 0)});
 write("gacha/preview-cards.json", previewCards);
+const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards);
+write("gacha/themes.json", {schemaVersion:regionalThemes.schemaVersion,pool:regionalThemes.pool,themes:regionalThemes.themes});
+write("gacha/theme-audit.json", regionalThemes.audit);
+console.log("Regional theme candidates: " + regionalThemes.themes.length + "; unassigned cards: " + regionalThemes.audit.unassignedCards.length);
 write("gacha/cards.json", releaseCards);
 write("gacha/catalog.json", catalog);
 const needsArtwork = catalog.filter(entry => !mappedArtwork(entry));
@@ -343,6 +348,8 @@ write("index.json", {
     ...Object.keys(categoryEndpoints),
     "gacha/catalog.json",
     "gacha/catalog-audit.json",
+    "gacha/themes.json",
+    "gacha/theme-audit.json",
     "gacha/rarities.json",
     "gacha/preview-cards.json",
     "gacha/cards.json",
