@@ -58,7 +58,9 @@
     "test:ui-stage1": "node scripts/test-ui-stage1.mjs",
     "test:ui-stage2": "node scripts/test-ui-stage2.mjs",
     "test:qa-stage3": "node scripts/test-qa-stage3.mjs",
-    "test:performance": "node scripts/test-performance-stage4.mjs"
+    "test:performance": "node scripts/test-performance-stage4.mjs",
+    "stage:gacha-api": "node scripts/stage-gacha-music.mjs",
+    "deploy:gacha-api": "node scripts/stage-gacha-music.mjs --deploy"
   },
   "private": true,
   "devDependencies": {
