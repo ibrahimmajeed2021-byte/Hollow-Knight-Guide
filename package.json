@@ -60,7 +60,10 @@
     "test:qa-stage3": "node scripts/test-qa-stage3.mjs",
     "test:performance": "node scripts/test-performance-stage4.mjs",
     "stage:gacha-api": "node scripts/stage-gacha-music.mjs",
-    "deploy:gacha-api": "node scripts/stage-gacha-music.mjs --deploy"
+    "deploy:gacha-api": "node scripts/stage-gacha-music.mjs --deploy",
+    "test:gacha-catalogue": "node --test scripts/test-gacha-catalogue.mjs scripts/test-gacha-regional-themes.mjs",
+    "audit:gacha-images": "node scripts/audit-gacha-images.mjs",
+    "resolve:gacha-artwork": "node scripts/resolve-gacha-artwork-batch.mjs"
   },
   "private": true,
   "devDependencies": {
