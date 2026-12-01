@@ -5,17 +5,23 @@ on:
 permissions:
   contents: read
 jobs:
-  probe:
+  import:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 15
     steps:
-      - name: Check article HTML structure
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:gacha-catalogue
+      - run: npm run build:api
+      - name: Import missing descriptions
+        run: npm run import:gacha-descriptions
+        continue-on-error: true
+      - name: Report resulting data
+        if: always()
         run: |
-          curl -sS -L --max-time 20 -A 'HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)' -o /tmp/gacha-article.html 'https://hollowknight.wiki/w/Mossgrub'
-          python - <<'PY'
-          import re
-          s=open('/tmp/gacha-article.html').read()
-          for key in ['wgTitle','wgPageName','wgRevisionId','wgCurRevisionId','wgCategories','mw-parser-output','creativecommons.org/licenses/by-sa','oldid=','Mossgrubs are','Hunter.s Journal']:
-              m=re.search(key,s,re.I)
-              if m: print(key,repr(s[max(0,m.start()-100):m.end()+350]))
-          PY
+          if [ -f src/data/gacha-wiki-descriptions.json ]; then
+            node -e 'for(const [id,record] of Object.entries(JSON.parse(require("fs").readFileSync("src/data/gacha-wiki-descriptions.json","utf8"))))console.log("GACHA_RECORD:"+JSON.stringify([id,record]))'
+          fi
+      - run: npm run build:api && npm run audit:gacha-descriptions

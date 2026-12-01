@@ -87,3 +87,13 @@ test("wiki metadata cannot override existing descriptions or cross game identiti
  assert.equal(applyWikiDescription({...card,description:"Guide description."},manifest).description,"Guide description.");
  assert.equal(applyWikiDescription(card,{[card.id]:{...manifest[card.id],game:"hollow"}}).description,null);
 });
+
+import {articleFromHtml} from "./gacha-wiki-descriptions.mjs";
+test("public wiki HTML requires article metadata, license and actual prose",()=>{
+ const html='<link rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/"><script>var RLCONF={"wgTitle":"Mossgrub","wgRevisionId":195751,"wgCategories":["Enemies (Silksong)"]};</script><div class="mw-content-ltr mw-parser-output"><div class="tooltip-content"><p>Do not import copyrighted journal dialogue from the tooltip.</p></div><p><b>Mossgrubs</b> are enemies in Hollow Knight: Silksong.</p><p>They crawl across walls and floors with their protective spines.</p><h2 id="Dialogue">Dialogue</h2><p>Do not import this game dialogue either.</p></div>';
+ const result=articleFromHtml(html);
+ assert.equal(result.title,"Mossgrub");
+ assert.equal(result.revid,195751);
+ assert.equal(chooseExcerpt(result.text),"They crawl across walls and floors with their protective spines.");
+ assert.equal(articleFromHtml(html.replace("by-sa/3.0/","by-nc/3.0/")),null);
+});

@@ -1940,7 +1940,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Moth_ghost.png"
+    "artworkCandidate": "Moth_ghost.png",
+    "description": "A nameless moth in the Dream Realm who stands near the Shrine of Believers. Reached via a statue in Spirits' Glade, they comment on the messages within the shrine."
   },
   {
     "game": "hollow",
@@ -1951,7 +1952,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A collection of Hallownest's minor characters without official names, including the hot spring bathers and the deceptive inhabitants of Distant Village. Their encounters reveal small details about the kingdom and its inhabitants."
   },
   {
     "game": "hollow",

@@ -45,7 +45,7 @@ export function leadParagraphs(html){
    if(tag==="p"&&active){const p=entity(active.join("")).replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();if(p)paragraphs.push(p);active=null;}
    stack.splice(last);continue;
   }
-  const blocked=excluded.has(tag)||/\bclass\s*=\s*["'][^"']*(?:infobox|journal|quotation|blockquote|quote|hatnote|navbox|gallery|reference|dialogue|spoiler|ambox|mw-editsection)[^"']*["']/i.test(token);
+  const blocked=excluded.has(tag)||/\bclass\s*=\s*["'][^"']*(?:infobox|journal|quotation|blockquote|quote|hatnote|navbox|gallery|reference|dialogue|spoiler|ambox|mw-editsection|noexcerpt|tooltip-content)[^"']*["']/i.test(token);
   if(tag==="p"&&!blocked&&!stack.some(x=>x.blocked))active=[];
   if(tag==="br"&&active&&!stack.some(x=>x.blocked))active.push(" ");
   if(!voidTags.has(tag)&&!token.endsWith("/>"))stack.push({tag,blocked});
@@ -56,9 +56,9 @@ const segmenter=new Intl.Segmenter("en",{granularity:"sentence"});
 const words=s=>s.trim().split(/\s+/).length;
 function informative(sentence){
  if(!hasDescription(sentence)||words(sentence)<7||words(sentence)>25)return false;
- if(/^[“"‘']|[“”"]|\b(?:this article|disambiguation|may refer to|see also|stub|cut content page)\b/i.test(sentence))return false;
+ if(/^[“"‘']|[“”"]|\b(?:this article|disambiguation|may refer to|see also|stub|cut content page|game files|official name|proper name|name used on the wiki)\b/i.test(sentence))return false;
  // Reject type-only introductions with no subject-specific facts.
- if(/^[^.]+?\b(?:is|are|was|were)\s+(?:an?\s+|the\s+)?(?:enemies|enemy|bosses|boss|NPCs?|characters?|areas?|locations?|items?|collectibles?|tools?|charms?|crests?|abilities|ability)\s+(?:in|from|of)\s+(?:the\s+game\s+)?Hollow Knight(?::?\s*Silksong)?[.!]?$/i.test(sentence))return false;
+ if(/^[^.]+?\b(?:is|are|was|were)\s+(?:an?\s+|the\s+)?(?:unnamed\s+|minor\s+)?(?:enemies|enemy|bosses|boss|NPCs?|characters?|areas?|locations?|items?|collectibles?|tools?|charms?|crests?|abilities|ability)\s+(?:in|from|of)\s+(?:the\s+game\s+)?Hollow Knight(?::?\s*Silksong)?[.!]?$/i.test(sentence))return false;
  return true;
 }
 export function chooseExcerpt(html){
@@ -75,4 +75,23 @@ export function applyWikiDescription(card,manifest){
  if(!record||record.game!==card.game||record.category!==card.category||record.name!==card.name||!hasDescription(record.description)||!record.source||record.source.licenseUrl!==WIKI_LICENSE||!Number.isInteger(record.source.revision)||record.source.revision<=0)return card;
  try{const u=new URL(record.source.url);if(u.origin!==WIKI_ORIGIN||u.pathname!=="/mw/index.php"||u.searchParams.get("oldid")!==String(record.source.revision))return card;}catch{return card;}
  return {...card,description:record.description,descriptionSource:record.source};
+}
+
+export function articleFromHtml(html){
+ const s=String(html||"");
+ const license=/<link\b[^>]*rel=["']license["'][^>]*href=["']([^"']+)["']/i.exec(s)?.[1];
+ if(license!==WIKI_LICENSE)return null;
+ try{
+  const title=JSON.parse(/"wgTitle"\s*:\s*("(?:\\.|[^"\\])*")/.exec(s)?.[1]||"null");
+  const revid=Number(/"wgRevisionId"\s*:\s*(\d+)/.exec(s)?.[1]);
+  const categories=JSON.parse(/"wgCategories"\s*:\s*(\[[^\]]*\])/.exec(s)?.[1]||"[]").map(category=>({category}));
+  const start=s.search(/<div\b[^>]*class=["'][^"']*\bmw-parser-output\b[^"']*["']/i);
+  if(!title||!Number.isInteger(revid)||revid<=0||start<0)return null;
+  let body=s.slice(start);
+  const end=body.search(/<div\b[^>]*(?:class=["'][^"']*\bprintfooter\b|id=["']catlinks["'])/i);
+  if(end>=0)body=body.slice(0,end);
+  const stop=body.search(/<h[23]\b[^>]*id=["'](?:Needolin_Dialogue|Dialogue|Gallery|Trivia|Names_in_Other_Languages|References|Creation_and_Development|Update_History)["']/i);
+  if(stop>=0)body=body.slice(0,stop);
+  return {title,revid,categories,text:body};
+ }catch{return null;}
 }
