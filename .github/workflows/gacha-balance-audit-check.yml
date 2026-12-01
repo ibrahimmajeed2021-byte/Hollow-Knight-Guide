@@ -1,0 +1,17 @@
+name: v1.13.0 balance audit
+on:
+  push:
+    branches: [v1-13-0-balance-audit-check]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build:api
+      - run: node scripts/audit-gacha-balance.mjs
