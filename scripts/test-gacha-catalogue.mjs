@@ -53,3 +53,17 @@ test("ending cards contribute to their actual encounter regions without cross-ga
  assert.deepEqual(result.themes.map(theme=>theme.requirement.requiredCardIds),cards.slice(0,4).map(c=>[c.id]));
  assert.deepEqual(result.audit.unassignedCards.map(c=>c.id),[cards[4].id]);
 });
+
+import {buildDraftCatalog} from "./gacha-catalog.mjs";
+import {hasDescription} from "./gacha-descriptions.mjs";
+test("descriptions preserve existing data, recover merged descriptions and distinguish same-name cards",()=>{
+ const sources=[{game:"hollow",type:"collectible",entries:[{name:"Simple Key #1",group:"keys"},{name:"Simple Key #2",group:"keys",description:"A source description."},{name:"Mask Shard #1",group:"maskshards"},{name:"Delicate Flower",group:"keys"}]},{game:"hollow",type:"ending",entries:[{name:"Delicate Flower"}]},{game:"hollow",type:"area",entries:[{name:"City of Tears"},{name:"Hall of Gods"}]},{game:"hollow",type:"enemy",entries:[{name:"Unresearched enemy"}]}];
+ const cards=Object.fromEntries(buildDraftCatalog(sources).map(c=>[c.id,c]));
+ assert.equal(cards["hollow-key-item-simple-key"].description,"A source description.");
+ assert.match(cards["hollow-item-mask-shard"].description,/Four Mask Shards/);
+ assert.notEqual(cards["hollow-key-item-delicate-flower"].description,cards["hollow-ending-delicate-flower"].description);
+ assert.match(cards["hollow-area-city-of-tears"].description,/Blue Lake/);
+ assert.match(cards["hollow-area-hall-of-gods"].description,/Radiant/);
+ assert.equal(cards["hollow-enemy-unresearched-enemy"].description,null);
+ assert.equal(hasDescription("No description available."),false);
+});

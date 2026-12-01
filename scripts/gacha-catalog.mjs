@@ -1,4 +1,5 @@
 // Draft gacha catalog: preserve the Guide's per-location records.
+import { cardDescription } from "./gacha-descriptions.mjs";
 const sharedNames = {
   grubs: "Grub", maskshards: "Mask Shard", vesselfragments: "Vessel Fragment",
   paleore: "Pale Ore", charmnotches: "Charm Notch", spoolfragments: "Spool Fragment",
@@ -57,7 +58,7 @@ export function buildDraftCatalog(sources) {
     const artwork = good(first) ? first : entries.find(good) || first;
     return {
       ...card,
-      description: first.description || null,
+      description: cardDescription(card, entries),
       imageUrl: artwork.iconUrl || artwork.imageUrl || null,
       iconFallbackUrl: artwork.iconFallbackUrl || null,
       artworkStatus: artwork.artworkStatus || "missing",
