@@ -1,3 +1,4 @@
+import {readFileSync} from "node:fs";
 import {catalogueFingerprint} from "./gacha-pool-validation.mjs";
 export const LEGACY_REVISION="1082-60bb0261";
 export const TARGET_COUNTS=Object.freeze({common:370,uncommon:250,rare:210,epic:155,legendary:84,mythic:13});
@@ -15,7 +16,7 @@ function score(c){
  const evidence=c.rarityMethod==="explicit-override"?2:c.rarityMethod==="named-proposal"?1:0;
  return Math.max(tier*100+category*4+(Number.isFinite(act)?act*3:0)+evidence,(protectedMin[c.id]??0)*100);
 }
-export function rebalanceCatalogue(cards){
+export function proposeBalancedCatalogue(cards){
  if(catalogueFingerprint(cards)!==LEGACY_REVISION)throw Error("Rebalance requires the exact original 1082-card catalogue.");
  const rank=cards.filter(c=>c.rarity!=="mythic").sort((a,b)=>score(a)-score(b)||(a.id<b.id?-1:a.id>b.id?1:0));
  const rarityById=new Map(cards.filter(c=>c.rarity==="mythic").map(c=>[c.id,"mythic"]));
@@ -30,5 +31,25 @@ export function rebalanceCatalogue(cards){
   return rarity===c.rarity?c:{...c,rarity,rarityBasis:"v1.13.0 progression balancing; original tier "+c.rarity+".",rarityMethod:"progression-rebalance",rarityStatus:"provisional",packEligible:false};
  });
  for(const [r,n] of Object.entries(TARGET_COUNTS))if(result.filter(c=>c.rarity===r).length!==n)throw Error("Invalid balanced count: "+r);
+ return result;
+}
+
+const approved=JSON.parse(readFileSync(new URL("../src/data/gacha-balanced-rarities-v1.json",import.meta.url),"utf8"));
+export const BALANCED_REVISION=approved.catalogueRevision;
+export function rebalanceCatalogue(cards){
+ if(catalogueFingerprint(cards)!==LEGACY_REVISION||approved.previousRevision!==LEGACY_REVISION||BALANCED_REVISION!=="1082-fe8e64b2")throw Error("Rebalance requires the exact original catalogue and approved revision.");
+ const mapping=new Map();
+ for(const [rarity,count] of Object.entries(TARGET_COUNTS)){
+  const ids=approved.assigned[rarity];
+  if(!Array.isArray(ids)||ids.length!==count)throw Error("Invalid approved rarity set: "+rarity);
+  for(const id of ids){if(mapping.has(id))throw Error("Duplicate rarity assignment: "+id);mapping.set(id,rarity)}
+ }
+ const result=cards.map(c=>{
+  const rarity=mapping.get(c.id);
+  if(!rarity)throw Error("Missing approved assignment: "+c.id);
+  if(c.rarity==="mythic"&&rarity!=="mythic")throw Error("Original Mythic changed: "+c.id);
+  return rarity===c.rarity?c:{...c,rarity,rarityBasis:"v1.13.0 progression balancing; original tier "+c.rarity+".",rarityMethod:"progression-rebalance",rarityStatus:"provisional",packEligible:false};
+ });
+ if(mapping.size!==cards.length||catalogueFingerprint(result)!==BALANCED_REVISION)throw Error("Approved rarity mapping fingerprint mismatch.");
  return result;
 }
