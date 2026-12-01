@@ -1,3 +1,4 @@
+import {rebalanceCatalogue,BALANCE_POLICY,LEGACY_REVISION,TARGET_COUNTS} from "./gacha-balance.mjs";
 // Generates the static JSON API into public/api from the data files in src/data.
 // Run with: npm run build:api
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
@@ -223,7 +224,7 @@ if (tiers.size !== 6 || rarityConfig.rarities.length !== 6 ||
     rarityConfig.rarities.reduce((n,t) => n+t.weight,0) !== 10000) throw new Error("Invalid gacha rarity configuration");
 const encounterPath = join(root, "src/data/gacha-encounters.json");
 const encounters = existsSync(encounterPath) ? JSON.parse(readFileSync(encounterPath,"utf8")) : {};
-const catalog = rawCatalog.map(card => {
+const originalCatalog = rawCatalog.map(card => {
   const evidence = encounters[card.id] || {};
   const assignment = assignments[card.id] || proposeRarity(card,evidence);
   if (assignment && (!tiers.has(assignment.rarity) || !assignment.basis ||
@@ -237,6 +238,7 @@ const catalog = rawCatalog.map(card => {
       assignment.approvedImageUrl === card.imageUrl &&
       (!card.artworkComposition?.backgroundImageUrl || assignment.approvedBackgroundImageUrl === card.artworkComposition.backgroundImageUrl)};
 });
+const catalog = rebalanceCatalogue(originalCatalog);
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
 const releaseCards = catalog.filter(card => card.packEligible);
@@ -245,7 +247,7 @@ const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityC
 const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
 const previewCounts = counts(previewCards);
 const releaseCounts = counts(releaseCards);
-write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts, catalogueRevision, catalogueSize:previewCards.length,
+write("gacha/rarities.json", {...rarityConfig, balancePolicy:BALANCE_POLICY, previousCatalogueRevision:LEGACY_REVISION, targetCounts:TARGET_COUNTS, previewCounts, releaseCounts, catalogueRevision, catalogueSize:previewCards.length,
   previewReady: Object.values(previewCounts).every(n => n > 0),
   packReady: releaseCards.length === catalog.length && Object.values(releaseCounts).every(n => n > 0)});
 write("gacha/preview-cards.json", previewCards);

@@ -1,3 +1,5 @@
+import {rebalanceCatalogue,LEGACY_REVISION} from "./gacha-balance.mjs";
+import {catalogueFingerprint} from "./gacha-pool-validation.mjs";
 // Build and publish the Gacha site separately from the original Guide.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, copyFileSync, cpSync, statSync, lstatSync, realpathSync, mkdtempSync, renameSync, rmSync } from "node:fs";
 import { resolve, join, relative, isAbsolute, dirname, basename } from "node:path";
@@ -62,7 +64,15 @@ try {
   const cards=new Map(catalogue.filter(c=>c.category==="music").map(c=>[c.id,c]));
   const playable=new Set(preview.map(c=>c.id));
   const previousPool=join(output,"api/gacha/preview-cards.json");
-  if(existing&&existsSync(previousPool))validatePreviousPool(load(previousPool),preview);
+  if(existing&&existsSync(previousPool)){
+    const oldPool=load(previousPool);
+    // Only the exact approved legacy catalogue may cross this one-time
+    // rarity boundary. All subsequent builds keep the normal strict guard.
+    if(catalogueFingerprint(oldPool)===LEGACY_REVISION){
+      validatePreviousPool(rebalanceCatalogue(oldPool),preview);
+      if(oldPool.length!==preview.length)throw Error("Rebalance cannot change card count.");
+    }else validatePreviousPool(oldPool,preview);
+  }
   if(playable.size!==catalogue.length||preview.length!==catalogue.length)throw Error("Not every catalogue card is playable.");
   for(const c of preview){const path=decodeURIComponent(new URL(c.cardFallbackUrl).pathname);if(!path.startsWith("/api/gacha/fallback-artwork/")||!existsSync(join(publicDir,path.slice(1))))throw Error("Missing local fallback: "+c.id);}
   if (cards.size!==mapping.length) throw new Error("Music catalogue count mismatch: "+cards.size);
