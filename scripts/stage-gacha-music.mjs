@@ -6,18 +6,20 @@ import { homedir } from "node:os";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {validatePreviousPool} from "./gacha-pool-validation.mjs";
+import {validateStagedAudio} from "./gacha-staged-audio.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const args = process.argv.slice(2);
 const deploy = args.includes("--deploy");
-const paths = args.filter(arg => arg !== "--deploy");
-if (paths.length !== 0 && paths.length !== 2) throw new Error("Usage: node scripts/stage-gacha-music.mjs [source directory] [staging directory] [--deploy]");
-const source = realpathSync(resolve(paths[0] || join(homedir(),"Downloads/hk-gacha-music-source")));
-const output = resolve(paths[1] || join(homedir(),"Downloads/hk-gacha-api-build"));
+const catalogueOnly=args.includes("--catalogue-only");
+const paths = args.filter(arg => arg !== "--deploy" && arg !== "--catalogue-only");
+if (catalogueOnly ? paths.length>1 : paths.length!==0&&paths.length!==2) throw new Error("Usage: node scripts/stage-gacha-music.mjs [source directory] [staging directory] [--deploy], or --catalogue-only [staging directory] [--deploy]");
+const source = catalogueOnly?null:realpathSync(resolve(paths[0] || join(homedir(),"Downloads/hk-gacha-music-source")));
+const output = resolve((catalogueOnly?paths[0]:paths[1]) || join(homedir(),"Downloads/hk-gacha-api-build"));
 const origin = "https://hk-gacha-api.surge.sh";
 const mapping = JSON.parse(readFileSync(join(root,"src/data/gacha-soundtrack-files.json"),"utf8"));
 const within = (parent, child) => { const r=relative(parent,child); return r==="" || (!r.startsWith("..") && !isAbsolute(r)); };
-if (within(root,output) || within(source,output) || within(output,root) || within(output,source)) throw new Error("Choose a separate staging directory outside both source directories.");
+if (within(root,output) || within(output,root) || (source&&(within(source,output)||within(output,source)))) throw new Error("Choose a separate staging directory outside both source directories.");
 if (realpathSync(dirname(output))!==dirname(output)) throw new Error("Use a staging path with a real, non-symlink parent.");
 if (existsSync(output) && (!lstatSync(output).isDirectory() || lstatSync(output).isSymbolicLink())) throw new Error("Invalid staging directory.");
 const load = path => JSON.parse(readFileSync(path,"utf8"));
@@ -28,6 +30,7 @@ if (!Array.isArray(mapping) || !mapping.length || new Set(mapping.map(t=>t.cardI
 const sources = new Map();
 for (const t of mapping) {
   if (!/^(hollow|silksong)-music-[a-z0-9-]+$/.test(t.cardId) || !["hollow","silksong"].includes(t.game) || !t.cardId.startsWith(t.game+"-music-")) throw new Error("Invalid card ID");
+  if(catalogueOnly)continue;
   const path = realpathSync(join(source,t.sourceFile));
   if (!within(source,path) || !statSync(path).isFile() || statSync(path).size!==t.sourceBytes) throw new Error("Missing or changed source: "+t.sourceFile);
   sources.set(t.cardId,{path,sha:hash(path)});
@@ -43,6 +46,8 @@ const oldTracks = new Map(prior.tracks.map(t=>[t.cardId,t]));
 const cachePath = output+".audio-cache.json";
 const cache = existsSync(cachePath) ? load(cachePath) : null;
 const oldCache = cache?.schemaVersion===1 ? cache.tracks : null;
+const preservedAudio=catalogueOnly?validateStagedAudio(output,mapping,prior,cache,origin):null;
+if(catalogueOnly)console.log("Validated "+preservedAudio.size+" existing staged soundtracks"+(cache?" against cached hashes.":" against manifest and file sizes (no prior hashes available)."));
 const freshCache = Object.create(null);
 const pending = mkdtempSync(join(dirname(output),"."+basename(output)+"-stage-"));
 let reused=0, encoded=0, adopted=0;
@@ -66,6 +71,13 @@ try {
   const tracks=mapping.map(t=>{
     const path=pathFor(t), dest=join(pending,path), old=join(output,path), src=sources.get(t.cardId);
     mkdirSync(dirname(dest),{recursive:true});
+    if(catalogueOnly){
+      const preserved=preservedAudio.get(t.cardId);
+      copyFileSync(preserved.path,dest);
+      if(hash(dest)!==preserved.sha)throw Error("Copied soundtrack integrity mismatch: "+t.cardId);
+      reused++;
+      return preserved.track;
+    }
     const previous=oldTracks.get(t.cardId);
     const entry=oldCache?.[t.cardId];
     const candidate=previous?.audioUrl===origin+"/"+path && existsSync(old) && lstatSync(old).isFile() && statSync(old).size>0 && statSync(old).size<=t.sourceBytes;
@@ -88,7 +100,10 @@ try {
     const card=cards.get(t.cardId);
     return {id:t.cardId,cardId:t.cardId,title:t.title,game:t.game,album:card.album??null,composer:card.composer??null,durationSeconds:card.durationSeconds??null,audioUrl:origin+"/"+path,defaultUnlocked:t.defaultUnlocked};
   });
-  writeFileSync(join(pending,"api/gacha/soundtracks.json"),JSON.stringify({schemaVersion:1,tracks},null,2));
+  if(catalogueOnly){
+    copyFileSync(previousManifestPath,join(pending,"api/gacha/soundtracks.json"));
+    if(hash(previousManifestPath)!==hash(join(pending,"api/gacha/soundtracks.json")))throw Error("Soundtrack manifest changed during staging.");
+  }else writeFileSync(join(pending,"api/gacha/soundtracks.json"),JSON.stringify({schemaVersion:1,tracks},null,2));
   const indexPath=join(pending,"api/index.json");
   const index=load(indexPath);
   index.endpoints=[...new Set([...index.endpoints,"gacha/soundtracks.json"])];
@@ -103,8 +118,10 @@ try {
   }
   try { renameSync(pending,output); installed=true; }
   catch(error){ if(backup)renameSync(join(backup,"previous"),output); throw error; }
-  writeFileSync(cachePath+".tmp",JSON.stringify({schemaVersion:1,tracks:freshCache},null,2));
-  renameSync(cachePath+".tmp",cachePath);
+  if(!catalogueOnly){
+    writeFileSync(cachePath+".tmp",JSON.stringify({schemaVersion:1,tracks:freshCache},null,2));
+    renameSync(cachePath+".tmp",cachePath);
+  }
   if(backup)rmSync(backup,{recursive:true,force:true});
   console.log("Staged "+tracks.length+" tracks; reused "+reused+", compressed "+encoded+"; "+(total/1e6).toFixed(1)+" MB.");
   if(adopted)console.log("Adopted "+adopted+" existing staged recordings as the initial cache.");
@@ -114,4 +131,4 @@ try {
 if(deploy){
   const result=spawnSync("npx",["surge",output,"hk-gacha-api.surge.sh"],{stdio:"inherit",cwd:root});
   if(result.error || result.status!==0)throw result.error || new Error("Surge deployment failed; staged files preserved.");
-}else console.log("Run npm run deploy:gacha-api to publish the complete staging site.");
+}else console.log("Run "+(catalogueOnly?"npm run deploy:gacha-catalogue":"npm run deploy:gacha-api")+" to publish the complete staging site.");
