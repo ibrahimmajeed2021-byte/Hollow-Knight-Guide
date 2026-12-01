@@ -57,6 +57,15 @@ const soundtrackAreas = {
     "Clover Dancers": ["Verdania"]
   }
 };
+// Endings are separate cards, not extra boss encounters. Assign them to the
+// region where their decisive encounter occurs; epilogues span regions and
+// deliberately remain game-wide requirements.
+// Sources: https://hollowknight.wiki/w/Endings_(Hollow_Knight)
+// https://hollowknight.wiki/w/Endings_(Silksong)
+const endingAreas={
+ hollow:{"The Hollow Knight":["Temple of the Black Egg"],"Sealed Siblings":["Temple of the Black Egg"],"Dream No More":["Temple of the Black Egg"],"Embrace the Void":["Godhome"],"Delicate Flower":["Godhome"]},
+ silksong:{"Weaver Queen":["The Cradle"],"Twisted Child":["The Cradle"],"Snared Silk":["The Cradle"],"Sister of the Void":["The Abyss"]}
+};
 export function buildRegionalThemes(areas, cards) {
   const groups = new Map();
   const audit = { unassignedCards: [], unmatchedLocations: [], emptyThemes: [] };
@@ -106,6 +115,7 @@ export function buildRegionalThemes(areas, cards) {
       }
       for (const name of soundtrackAreas[card.game]?.[card.name] || []) matches(name, "soundtrack");
     }
+    if(card.category==="ending")for(const name of endingAreas[card.game]?.[card.name]||[])matches(name,"ending");
     if (!assigned.has(card.id)) audit.unassignedCards.push({id:card.id,name:card.name,game:card.game,category:card.category});
   }
   const themes = [...groups.values()].map(area => {

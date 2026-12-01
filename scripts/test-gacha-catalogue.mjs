@@ -34,3 +34,22 @@ test("expanded pool and theme requirements are consistent; existing IDs and rari
  assert.throws(()=>validatePreviousPool([a],[b]),/ID/);
  validatePreviousPool([a],[a,b]);
 });
+
+test("ending cards contribute to their actual encounter regions without cross-game matches",()=>{
+ const areas=[
+  {id:"hollow-area-temple-of-the-black-egg",name:"Temple of the Black Egg",game:"hollow",kind:"area",parentArea:null},
+  {id:"hollow-area-godhome",name:"Godhome",game:"hollow",kind:"area",parentArea:null},
+  {id:"silksong-area-the-cradle",name:"The Cradle",game:"silksong",kind:"area",parentArea:null},
+  {id:"silksong-area-the-abyss",name:"The Abyss",game:"silksong",kind:"area",parentArea:null}
+ ];
+ const cards=[
+  {id:"hollow-ending-dream-no-more",game:"hollow",category:"ending",name:"Dream No More"},
+  {id:"hollow-ending-embrace-the-void",game:"hollow",category:"ending",name:"Embrace the Void"},
+  {id:"silksong-ending-weaver-queen",game:"silksong",category:"ending",name:"Weaver Queen"},
+  {id:"silksong-ending-sister-of-the-void",game:"silksong",category:"ending",name:"Sister of the Void"},
+  {id:"hollow-ending-passing-of-the-age",game:"hollow",category:"ending",name:"Passing of the Age"}
+ ];
+ const result=buildRegionalThemes(areas,cards);
+ assert.deepEqual(result.themes.map(theme=>theme.requirement.requiredCardIds),cards.slice(0,4).map(c=>[c.id]));
+ assert.deepEqual(result.audit.unassignedCards.map(c=>c.id),[cards[4].id]);
+});
