@@ -1,16 +1,27 @@
-name: Article access diagnostic
+name: One-time description import check
 on:
   push:
     branches: [gacha-description-import-check]
 permissions:
   contents: read
 jobs:
-  probe:
+  import:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          for title in Beastfly Bloatroach Mossgrub; do
-            curl -sS -L --max-time 20 -A 'HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)' -o /tmp/wiki.html -w "$title %{http_code}\n" "https://hollowknight.wiki/w/$title"
-            node --input-type=module -e 'import {articleFromHtml,chooseExcerpt} from "./scripts/gacha-wiki-descriptions.mjs";import{readFileSync}from"node:fs";const a=articleFromHtml(readFileSync("/tmp/wiki.html","utf8"));console.log(JSON.stringify(a?{title:a.title,excerpt:chooseExcerpt(a.text),text:a.text.slice(0,350)}:null))'
-          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:gacha-catalogue
+      - run: npm run build:api
+      - name: Import missing descriptions
+        run: npm run import:gacha-descriptions
+        continue-on-error: true
+      - name: Report resulting data
+        if: always()
+        run: |
+          if [ -f src/data/gacha-wiki-descriptions.json ]; then
+            node -e 'for(const [id,record] of Object.entries(JSON.parse(require("fs").readFileSync("src/data/gacha-wiki-descriptions.json","utf8"))))console.log("GACHA_RECORD:"+JSON.stringify([id,record]))'
+          fi
+      - run: npm run build:api && npm run audit:gacha-descriptions

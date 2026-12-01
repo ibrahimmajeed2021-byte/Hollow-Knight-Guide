@@ -2,6 +2,9 @@
 // No runtime requests; respect rate limits and never work around denied access.
 import {existsSync,readFileSync,writeFileSync,renameSync} from "node:fs";
 import {fileURLToPath} from "node:url";
+import {execFile} from "node:child_process";
+import {promisify} from "node:util";
+const curl=promisify(execFile);
 import {hasDescription} from "./gacha-descriptions.mjs";
 import {WIKI_LICENSE,WIKI_ORIGIN,candidateTitles,matchesArticle,chooseExcerpt,articleFromHtml} from "./gacha-wiki-descriptions.mjs";
 const root=new URL("../",import.meta.url);
@@ -18,15 +21,18 @@ async function article(title){
  const now=Date.now(),scheduled=Math.max(now,nextRequest);nextRequest=scheduled+400;
  await sleep(Math.max(0,scheduled-now));
  for(let attempt=0;attempt<2;attempt++){
-  const response=await fetch(WIKI_ORIGIN+"/w/"+encodeURIComponent(title.replace(/ /g,"_")),{headers:{"User-Agent":"HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)","Accept":"text/html"},signal:AbortSignal.timeout(25000)});
+  const url=WIKI_ORIGIN+"/w/"+encodeURIComponent(title.replace(/ /g,"_"));
+  const {stdout}=await curl("curl",["--silent","--show-error","--location","--max-redirs","3","--max-time","25","--user-agent","HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)","--write-out","\n%{http_code}\n%{url_effective}",url],{encoding:"utf8",maxBuffer:4*1024*1024});
+  const split=stdout.lastIndexOf("\n"),statusStart=stdout.lastIndexOf("\n",split-1);
+  const status=Number(stdout.slice(statusStart+1,split)),effective=stdout.slice(split+1);
   requestCount++;
-  if(response.status===429||response.status>=500){await sleep(Math.max(2000,1000*Number(response.headers.get("retry-after")||0)));continue;}
-  if(response.status===404)return null;
-  if(response.status===403||response.status===401){denied++;return null;}
-  if(!response.ok)throw Error("Wiki HTTP "+response.status);
-  if(new URL(response.url).origin!==WIKI_ORIGIN)return null;
+  if(status===429||status>=500){await sleep(5000);continue;}
+  if(status===404)return null;
+  if(status===403||status===401){denied++;return null;}
+  if(status!==200)throw Error("Wiki HTTP "+status);
+  if(new URL(effective).origin!==WIKI_ORIGIN)return null;
   denied=0;
-  return articleFromHtml(await response.text());
+  return articleFromHtml(stdout.slice(0,statusStart));
  }
  return null;
 }
