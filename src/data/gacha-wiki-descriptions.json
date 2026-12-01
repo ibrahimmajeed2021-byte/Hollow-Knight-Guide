@@ -3003,7 +3003,7 @@
     "name": "Couriers Tipp & Pill",
     "game": "silksong",
     "category": "npc",
-    "description": "Couriers Tipp & Pill are Merchants in Hollow Knight: Silksong.",
+    "description": "The courier duo in Bellhart who entrust Hornet with fragile packages to deliver across Pharloom.",
     "source": {
       "kind": "wiki",
       "title": "Couriers Tipp & Pill",
@@ -3018,7 +3018,7 @@
     "name": "Creige",
     "game": "silksong",
     "category": "npc",
-    "description": "Creige is a merchant in Hollow Knight: Silksong.",
+    "description": "A moorbug who serves nectar to travellers at Halfway Home in Greymoor.",
     "source": {
       "kind": "wiki",
       "title": "Creige",
@@ -3138,7 +3138,7 @@
     "name": "Forge Daughter",
     "game": "silksong",
     "category": "npc",
-    "description": "Forge Daughter is a merchant in Hollow Knight: Silksong.",
+    "description": "A Deep Docks smith who trades tools and other wares for Rosaries and Craftmetal.",
     "source": {
       "kind": "wiki",
       "title": "Forge Daughter",
@@ -3153,7 +3153,7 @@
     "name": "Frey",
     "game": "silksong",
     "category": "npc",
-    "description": "Frey is a merchant in Hollow Knight: Silksong.",
+    "description": "A Bellhart merchant who sells supplies, including a Spool Fragment, after Hornet helps the settlement.",
     "source": {
       "kind": "wiki",
       "title": "Frey",
@@ -3228,7 +3228,7 @@
     "name": "Grishkin",
     "game": "silksong",
     "category": "npc",
-    "description": "Grishkin is a Merchant in Hollow Knight: Silksong.",
+    "description": "A member of the Flea Caravan who supplies Hornet with Flea Brew.",
     "source": {
       "kind": "wiki",
       "title": "Grishkin",
@@ -3288,7 +3288,7 @@
     "name": "Loddie",
     "game": "silksong",
     "category": "npc",
-    "description": "Loddie is a Merchant in Hollow Knight: Silksong.",
+    "description": "A merchant in the Marrow who challenges Hornet to a pin-throwing minigame for rewards.",
     "source": {
       "kind": "wiki",
       "title": "Loddie",
@@ -3318,7 +3318,7 @@
     "name": "Lumble the Lucky",
     "game": "silksong",
     "category": "npc",
-    "description": "Lumble the Lucky is a merchant in Hollow Knight: Silksong.",
+    "description": "A pilgrim merchant who invites Hornet to test her luck in a dice game.",
     "source": {
       "kind": "wiki",
       "title": "Lumble the Lucky",
@@ -3363,7 +3363,7 @@
     "name": "Mort",
     "game": "silksong",
     "category": "npc",
-    "description": "Mort is a Merchant in Hollow Knight: Silksong.",
+    "description": "The shopkeeper at Pilgrim's Rest, offering equipment and a place to rest during the ascent.",
     "source": {
       "kind": "wiki",
       "title": "Mort",
@@ -3393,7 +3393,7 @@
     "name": "Mottled Skarr",
     "game": "silksong",
     "category": "npc",
-    "description": "Mottled Skarr is a merchant in Hollow Knight: Silksong.",
+    "description": "A Skarr merchant in Hunter's March who offers wares in exchange for Rosaries.",
     "source": {
       "kind": "wiki",
       "title": "Mottled Skarr",
@@ -3453,7 +3453,7 @@
     "name": "Pinmaster Plinney",
     "game": "silksong",
     "category": "npc",
-    "description": "Pinmaster Plinney is a merchant in Hollow Knight: Silksong.",
+    "description": "A Bellhart pinmaster who strengthens Hornet's Needle in exchange for Pale Oil and Rosaries.",
     "source": {
       "kind": "wiki",
       "title": "Pinmaster Plinney",
@@ -3513,7 +3513,7 @@
     "name": "Relic Seeker Scrounge",
     "game": "silksong",
     "category": "npc",
-    "description": "Relic Seeker Scrounge is a Merchant in Hollow Knight: Silksong.",
+    "description": "A relic collector who pays Hornet Rosaries for valuable artefacts found throughout Pharloom.",
     "source": {
       "kind": "wiki",
       "title": "Relic Seeker Scrounge",
@@ -3663,7 +3663,7 @@
     "name": "Sula",
     "game": "silksong",
     "category": "npc",
-    "description": "Sula is an NPC in Hollow Knight: Silksong, exclusively in Steel Soul Mode.",
+    "description": "A runaway vassal of Steel Seer Zi who appears during A Vassal Lost in Steel Soul Mode.",
     "source": {
       "kind": "wiki",
       "title": "Sula",
@@ -3723,7 +3723,7 @@
     "name": "Vaultkeeper Cardinius",
     "game": "silksong",
     "category": "npc",
-    "description": "Vaultkeeper Cardinius is a merchant in Hollow Knight: Silksong.",
+    "description": "A surviving Keeper in the Whispering Vaults who collects Psalm Cylinders and preserves their recordings.",
     "source": {
       "kind": "wiki",
       "title": "Vaultkeeper Cardinius",
