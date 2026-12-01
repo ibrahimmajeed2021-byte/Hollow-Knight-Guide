@@ -7,7 +7,7 @@ const api=join(root,"public/api");
 const manifestPath=join(root,"src/data/gacha-artwork.json");
 const manifest=existsSync(manifestPath)?JSON.parse(readFileSync(manifestPath,"utf8")):{};
 const cards=JSON.parse(readFileSync(join(api,"gacha/catalog.json"),"utf8"));
-const pending=cards.filter(c=>!manifest[c.id]&&!["specific","specific-reference","shared-item"].includes(c.artworkStatus));
+const pending=cards.filter(c=>!manifest[c.id]&&(c.needsSpecificArtwork||!["specific","specific-reference","shared-item","composed"].includes(c.artworkStatus)));
 const previousPath=join(api,"gacha/artwork-candidates.json");
 const previous=new Map((existsSync(previousPath)?JSON.parse(readFileSync(previousPath,"utf8")):[]).map(c=>[c.id,c]));
 const areas=new Map(["hollow","silksong"].flatMap(game=>JSON.parse(readFileSync(join(api,game,"areas.json"),"utf8")).map(a=>[a.id,a])));

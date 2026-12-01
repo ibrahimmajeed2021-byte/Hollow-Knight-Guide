@@ -328,5 +328,77 @@
     "url": "https://hollowsilk.gg/img/ss-enemies-pilgrim_fly.webp",
     "status": "specific-reference",
     "source": "https://hollowsilk.gg/silksong/enemies/winged-pilgrim/"
+  },
+  "hollow-boss-brothers-oro-mato": {
+    "file": "Statue Brothers Oro Mato.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/4/41/Statue_Brothers_Oro_Mato.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Statue_Brothers_Oro_Mato.png"
+  },
+  "hollow-ending-dream-no-more": {
+    "file": "Ending 3.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/1/12/Ending_3.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_3.png"
+  },
+  "hollow-ending-delicate-flower": {
+    "file": "Ending 6.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/c/c4/Ending_6.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_6.png"
+  },
+  "hollow-ending-the-hollow-knight": {
+    "file": "Achievement The Hollow Knight.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/d/d5/Achievement_The_Hollow_Knight.png/64px-Achievement_The_Hollow_Knight.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Achievement_The_Hollow_Knight.png"
+  },
+  "hollow-ending-sealed-siblings": {
+    "file": "Achievement Sealed Siblings.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/2/28/Achievement_Sealed_Siblings.png/64px-Achievement_Sealed_Siblings.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Achievement_Sealed_Siblings.png"
+  },
+  "hollow-ending-embrace-the-void": {
+    "file": "Achievement Embrace the Void.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/9f/Achievement_Embrace_the_Void.png/64px-Achievement_Embrace_the_Void.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Achievement_Embrace_the_Void.png"
+  },
+  "hollow-ending-passing-of-the-age": {
+    "file": "Achievement Passing of the Age.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/80/Achievement_Passing_of_the_Age.png/64px-Achievement_Passing_of_the_Age.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Achievement_Passing_of_the_Age.png"
+  },
+  "silksong-ending-snared-silk": {
+    "file": "Ending Snared Silk.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/9/90/Ending_Snared_Silk.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_Snared_Silk.png"
+  },
+  "silksong-ending-passing-of-the-age": {
+    "file": "Ending Passing of the Age.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/0/07/Ending_Passing_of_the_Age.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_Passing_of_the_Age.png"
+  },
+  "silksong-ending-sister-of-the-void": {
+    "file": "Ending Sister of the Void.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/2/25/Ending_Sister_of_the_Void.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_Sister_of_the_Void.png"
+  },
+  "silksong-ending-weaver-queen": {
+    "file": "Ending Weaver Queen.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/9/97/Ending_Weaver_Queen.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Ending_Weaver_Queen.png"
+  },
+  "silksong-ending-twisted-child": {
+    "file": "Achievement SS Twisted Child.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a3/Achievement_SS_Twisted_Child.png/64px-Achievement_SS_Twisted_Child.png",
+    "status": "specific-reference",
+    "source": "https://hollowknight.wiki/w/File:Achievement_SS_Twisted_Child.png"
   }
 }

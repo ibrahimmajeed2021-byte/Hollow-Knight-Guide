@@ -9,6 +9,8 @@ import { buildDraftCatalog } from "./gacha-catalog.mjs";
 import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
+import {addReferenceArtwork,mappedArtwork} from "./gacha-reference-artwork.mjs";
+import {validatePlayableCatalogue} from "./gacha-pool-validation.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
 const tmp = mkdtempSync(join(tmpdir(), "hk-api-"));
@@ -206,7 +208,8 @@ const baseCatalog = buildDraftCatalog(catalogSources).map(card => {
     artworkSource: art.source || ("https://hollowknight.wiki/w/File:" + encodeURIComponent(art.file.replace(/ /g,"_"))),
     artworkArticle: art.source || null };
 });
-const rawCatalog = composeGachaArtwork(root,baseCatalog);
+const gachaOrigin=(process.env.GUIDE_ASSET_ORIGIN||"https://hollow-knight-guide-ibrahim.surge.sh").replace(/\/+$/,"");
+const rawCatalog = addReferenceArtwork(root,composeGachaArtwork(root,baseCatalog),gachaOrigin);
 // Validate the shared configuration and keep the draft separate from the release pool.
 const rarityConfig = JSON.parse(readFileSync(join(root, "src/data/gacha-rarities.json"), "utf8"));
 const assignments = JSON.parse(readFileSync(join(root, "src/data/gacha-rarity-assignments.json"), "utf8"));
@@ -214,7 +217,6 @@ const tiers = new Set(rarityConfig.rarities.map(t => t.id));
 if (tiers.size !== 6 || rarityConfig.rarities.length !== 6 ||
     rarityConfig.rarities.some(t => !Number.isInteger(t.weight) || t.weight <= 0 || t.probability !== t.weight / 10000) ||
     rarityConfig.rarities.reduce((n,t) => n+t.weight,0) !== 10000) throw new Error("Invalid gacha rarity configuration");
-const mappedArtwork = card => Boolean(card.imageUrl) && ["specific", "specific-reference", "shared-item", "composed"].includes(card.artworkStatus);
 const encounterPath = join(root, "src/data/gacha-encounters.json");
 const encounters = existsSync(encounterPath) ? JSON.parse(readFileSync(encounterPath,"utf8")) : {};
 const catalog = rawCatalog.map(card => {
@@ -234,15 +236,16 @@ const catalog = rawCatalog.map(card => {
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
 const releaseCards = catalog.filter(card => card.packEligible);
+const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards);
+const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityConfig.rarities,regionalThemes);
 const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
 const previewCounts = counts(previewCards);
 const releaseCounts = counts(releaseCards);
-write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts,
+write("gacha/rarities.json", {...rarityConfig, previewCounts, releaseCounts, catalogueRevision, catalogueSize:previewCards.length,
   previewReady: Object.values(previewCounts).every(n => n > 0),
   packReady: releaseCards.length === catalog.length && Object.values(releaseCounts).every(n => n > 0)});
 write("gacha/preview-cards.json", previewCards);
-const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards);
-write("gacha/themes.json", {schemaVersion:regionalThemes.schemaVersion,pool:regionalThemes.pool,themes:regionalThemes.themes});
+write("gacha/themes.json", {schemaVersion:regionalThemes.schemaVersion,pool:regionalThemes.pool,catalogueRevision,catalogueSize:previewCards.length,themes:regionalThemes.themes});
 write("gacha/theme-audit.json", regionalThemes.audit);
 console.log("Regional theme candidates: " + regionalThemes.themes.length + "; unassigned cards: " + regionalThemes.audit.unassignedCards.length);
 write("gacha/cards.json", releaseCards);
@@ -250,6 +253,9 @@ write("gacha/catalog.json", catalog);
 const needsArtwork = catalog.filter(entry => !mappedArtwork(entry));
 write("gacha/catalog-audit.json", {
   total: catalog.length,
+  catalogueRevision,
+  referenceArtwork: catalog.filter(c=>c.needsSpecificArtwork).length,
+  needsSpecificArtwork:catalog.filter(c=>c.needsSpecificArtwork).map(({id,name,game,category})=>({id,name,game,category})),
   sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
   artworkMapped: catalog.length - needsArtwork.length,
   composedArtwork: catalog.filter(c=>c.artworkStatus==="composed").length,
@@ -269,7 +275,7 @@ write("gacha/catalog-audit.json", {
   encounterEvidenceCount: catalog.filter(c=>c.encounterEvidence).length,
   needsRarityReview: catalog.filter(c=>c.rarityStatus!=="reviewed").length,
 });
-console.log(`Draft gacha catalog: ${catalog.length} unique cards; ${needsArtwork.length} need artwork review`);
+console.log(`Gacha catalogue: ${previewCards.length}/${catalog.length} playable; ${catalog.filter(c=>c.needsSpecificArtwork).length} use symbolic reference artwork; ${needsArtwork.length} lack a mapped image`);
 
 // Optional, explicitly licensed streaming sources. Never upload the existing
 // copyrighted game soundtracks to the public site without redistribution rights.

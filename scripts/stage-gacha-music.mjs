@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { homedir } from "node:os";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import {validatePreviousPool} from "./gacha-pool-validation.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const args = process.argv.slice(2);
@@ -55,6 +56,10 @@ try {
   const preview=load(join(publicDir,"api/gacha/preview-cards.json"));
   const cards=new Map(catalogue.filter(c=>c.category==="music").map(c=>[c.id,c]));
   const playable=new Set(preview.map(c=>c.id));
+  const previousPool=join(output,"api/gacha/preview-cards.json");
+  if(existing&&existsSync(previousPool))validatePreviousPool(load(previousPool),preview);
+  if(playable.size!==catalogue.length||preview.length!==catalogue.length)throw Error("Not every catalogue card is playable.");
+  for(const c of preview){const path=decodeURIComponent(new URL(c.cardFallbackUrl).pathname);if(!path.startsWith("/api/gacha/fallback-artwork/")||!existsSync(join(publicDir,path.slice(1))))throw Error("Missing local fallback: "+c.id);}
   if (cards.size!==mapping.length) throw new Error("Music catalogue count mismatch: "+cards.size);
   for (const t of mapping) if (!cards.has(t.cardId) || !playable.has(t.cardId)) throw new Error("Missing preview card: "+t.cardId);
   cpSync(publicDir,pending,{recursive:true});

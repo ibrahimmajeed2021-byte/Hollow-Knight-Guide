@@ -1,0 +1,55 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {mkdtempSync,readFileSync,rmSync} from "node:fs";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+import {addReferenceArtwork,referenceSvg} from "./gacha-reference-artwork.mjs";
+import {catalogueFingerprint,validatePlayableCatalogue,validatePreviousPool} from "./gacha-pool-validation.mjs";
+import {buildRegionalThemes} from "./gacha-regional-themes.mjs";
+test("every card has distinct fallback art; preserve mapped art and stable IDs",()=>{
+ const root=mkdtempSync(join(tmpdir(),"gacha-art-"));
+ try{
+ const original=[{id:"hollow-area-a",name:"Area & A",game:"hollow",category:"area",rarity:"common",imageUrl:"https://example.org/placeholder.png",artworkStatus:"placeholder"},{id:"silksong-npc-b",name:"B",game:"silksong",category:"npc",rarity:"rare",imageUrl:"https://example.org/real.png",artworkStatus:"specific-reference"}];
+ const updated=addReferenceArtwork(root,original,"https://example.org");
+ assert.equal(updated[0].imageUrl,updated[0].cardFallbackUrl);
+ assert.equal(updated[0].needsSpecificArtwork,true);
+ assert.equal(updated[1].imageUrl,original[1].imageUrl);
+ assert.equal(updated[1].needsSpecificArtwork,undefined);
+ assert.equal(original[0].artworkStatus,"placeholder");
+ assert.deepEqual(updated.map(c=>[c.id,c.rarity]),original.map(c=>[c.id,c.rarity]));
+ assert.match(readFileSync(join(root,"public/api/gacha/fallback-artwork/hollow-area-a.svg"),"utf8"),/Area &amp; A/);
+ assert.notEqual(referenceSvg(original[0]),referenceSvg(original[1]));
+ }finally{rmSync(root,{recursive:true,force:true});}
+});
+test("expanded pool and theme requirements are consistent; existing IDs and rarities cannot change",()=>{
+ const a={id:"hollow-area-a",name:"A",game:"hollow",category:"area",rarity:"common",imageUrl:"x",cardFallbackUrl:"y"};
+ const b={id:"hollow-npc-b",name:"B",game:"hollow",category:"npc",rarity:"rare",locations:["A"],imageUrl:"x",cardFallbackUrl:"y"};
+ const tiers=[{id:"common"},{id:"rare"}];
+ const region=buildRegionalThemes([{id:a.id,name:a.name,game:a.game,kind:"area",parentArea:null}],[a,b]);
+ assert.deepEqual(region.themes[0].requirement.requiredCardIds,[a.id,b.id]);
+ assert.equal(validatePlayableCatalogue([a,b],[a,b],tiers,region),catalogueFingerprint([b,a]));
+ assert.notEqual(catalogueFingerprint([a]),catalogueFingerprint([a,b]));
+ assert.throws(()=>validatePlayableCatalogue([a,b],[a],tiers,region),/same unique IDs/);
+ assert.throws(()=>validatePreviousPool([a],[{...a,rarity:"rare"}]),/rarity/);
+ assert.throws(()=>validatePreviousPool([a],[b]),/ID/);
+ validatePreviousPool([a],[a,b]);
+});
+
+test("ending cards contribute to their actual encounter regions without cross-game matches",()=>{
+ const areas=[
+  {id:"hollow-area-temple-of-the-black-egg",name:"Temple of the Black Egg",game:"hollow",kind:"area",parentArea:null},
+  {id:"hollow-area-godhome",name:"Godhome",game:"hollow",kind:"area",parentArea:null},
+  {id:"silksong-area-the-cradle",name:"The Cradle",game:"silksong",kind:"area",parentArea:null},
+  {id:"silksong-area-the-abyss",name:"The Abyss",game:"silksong",kind:"area",parentArea:null}
+ ];
+ const cards=[
+  {id:"hollow-ending-dream-no-more",game:"hollow",category:"ending",name:"Dream No More"},
+  {id:"hollow-ending-embrace-the-void",game:"hollow",category:"ending",name:"Embrace the Void"},
+  {id:"silksong-ending-weaver-queen",game:"silksong",category:"ending",name:"Weaver Queen"},
+  {id:"silksong-ending-sister-of-the-void",game:"silksong",category:"ending",name:"Sister of the Void"},
+  {id:"hollow-ending-passing-of-the-age",game:"hollow",category:"ending",name:"Passing of the Age"}
+ ];
+ const result=buildRegionalThemes(areas,cards);
+ assert.deepEqual(result.themes.map(theme=>theme.requirement.requiredCardIds),cards.slice(0,4).map(c=>[c.id]));
+ assert.deepEqual(result.audit.unassignedCards.map(c=>c.id),[cards[4].id]);
+});
