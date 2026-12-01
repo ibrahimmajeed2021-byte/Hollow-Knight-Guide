@@ -6,14 +6,15 @@ const read=name=>JSON.parse(readFileSync(new URL("../public/api/gacha/"+name,imp
 const cards=read("preview-cards.json"),config=read("rarities.json");
 const tiers=config.rarities.map(r=>r.id),weights=config.rarities.map(r=>r.weight);
 const current=tiers.map(t=>cards.filter(c=>c.rarity===t).length);
-const target=[460,280,180,105,45,12];
+const target=[370,250,210,155,84,13];
 if(new Set(cards.map(c=>c.id)).size!==cards.length||current.reduce((a,b)=>a+b,0)!==cards.length||current.some(n=>n<=0)||target.reduce((a,b)=>a+b,0)!==cards.length)throw Error("Unexpected catalogue: update the illustrative target before comparing");
 function random(seed){let x=seed>>>0;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return(x>>>0)/4294967296;};}
 function adjusted(counts,unique){
  const finished=counts.map((n,i)=>unique[i]===n);
  const completed=weights.reduce((s,w,i)=>s+(finished[i]?w:0),0);
  const incomplete=weights.reduce((s,w,i)=>s+(!finished[i]?w:0),0);
- const moved=Math.min(completed*.5,incomplete*2);
+ const cap=[1,1.5,2.5,4,6,10,10][finished.filter(Boolean).length];
+ const moved=Math.min(completed*.5,incomplete*(cap-1));
  return weights.map((w,i)=>finished[i]?w*(completed?1-moved/completed:1):w*(incomplete?1+moved/incomplete:1));
 }
 function trial(counts,seed){

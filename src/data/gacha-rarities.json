@@ -32,24 +32,24 @@
     {
       "id": "epic",
       "name": "Epic",
-      "weight": 700,
-      "probability": 0.07,
+      "weight": 730,
+      "probability": 0.073,
       "color": "#C084FC",
       "specialReveal": false
     },
     {
       "id": "legendary",
       "name": "Legendary",
-      "weight": 250,
-      "probability": 0.025,
+      "weight": 255,
+      "probability": 0.0255,
       "color": "#FACC15",
       "specialReveal": true
     },
     {
       "id": "mythic",
       "name": "Mythic",
-      "weight": 50,
-      "probability": 0.005,
+      "weight": 15,
+      "probability": 0.0015,
       "color": "#FF4545",
       "specialReveal": true
     }
