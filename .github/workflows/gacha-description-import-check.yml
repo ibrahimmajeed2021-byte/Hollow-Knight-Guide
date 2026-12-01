@@ -9,7 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Check ordinary public article access
+      - name: Check article HTML structure
         run: |
-          curl -sS -L --max-time 20 -A 'HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)' -o /tmp/gacha-article.html -w 'Public article status: %{http_code}\n' 'https://hollowknight.wiki/w/Mossgrub'
-          wc -c /tmp/gacha-article.html
+          curl -sS -L --max-time 20 -A 'HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)' -o /tmp/gacha-article.html 'https://hollowknight.wiki/w/Mossgrub'
+          python - <<'PY'
+          import re
+          s=open('/tmp/gacha-article.html').read()
+          for key in ['wgTitle','wgPageName','wgRevisionId','wgCurRevisionId','wgCategories','mw-parser-output','creativecommons.org/licenses/by-sa','oldid=','Mossgrubs are','Hunter.s Journal']:
+              m=re.search(key,s,re.I)
+              if m: print(key,repr(s[max(0,m.start()-100):m.end()+350]))
+          PY
