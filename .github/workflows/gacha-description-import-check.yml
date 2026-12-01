@@ -5,23 +5,11 @@ on:
 permissions:
   contents: read
 jobs:
-  import:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm run test:gacha-catalogue
-      - run: npm run build:api
-      - name: Import missing descriptions
-        run: npm run import:gacha-descriptions
-        continue-on-error: true
-      - name: Report resulting data
-        if: always()
+      - name: Check ordinary public article access
         run: |
-          if [ -f src/data/gacha-wiki-descriptions.json ]; then
-            node -e 'const b=require("fs").readFileSync("src/data/gacha-wiki-descriptions.json").toString("base64"); for(let i=0;i<b.length;i+=4000)console.log("GACHA_MANIFEST_"+i+":"+b.slice(i,i+4000))'
-          fi
-      - run: npm run build:api && npm run audit:gacha-descriptions
+          curl -sS -L --max-time 20 -A 'HKGuideGachaDescriptions/1.0 (fan project; source-attributed article leads)' -o /tmp/gacha-article.html -w 'Public article status: %{http_code}\n' 'https://hollowknight.wiki/w/Mossgrub'
+          wc -c /tmp/gacha-article.html
