@@ -2189,7 +2189,7 @@
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Alita.png",
     "artworkCandidate": "B_Alita.png",
-    "description": "An enemy of the Sands of Karak that fights with a blade-like forelimb. It can close distance quickly and throw its weapon towards Hornet."
+    "description": "A leaping hunter from a bygone age, encountered in memory-related content. Its combat is based around agile movement."
   },
   {
     "game": "silksong",
@@ -3681,7 +3681,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/36/B_Mossgrub.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mossgrub.png",
-    "artworkCandidate": "B_Mossgrub.png"
+    "artworkCandidate": "B_Mossgrub.png",
+    "description": "A spiny, fur-covered larva that crawls over walls and floors in Moss Grotto. Disturbing it causes it to move towards Hornet."
   },
   {
     "game": "silksong",

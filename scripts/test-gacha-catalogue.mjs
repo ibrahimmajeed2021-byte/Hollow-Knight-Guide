@@ -67,3 +67,23 @@ test("descriptions preserve existing data, recover merged descriptions and disti
  assert.equal(cards["hollow-enemy-unresearched-enemy"].description,null);
  assert.equal(hasDescription("No description available."),false);
 });
+
+import {leadParagraphs,chooseExcerpt,candidateTitles,matchesArticle,applyWikiDescription,WIKI_LICENSE} from "./gacha-wiki-descriptions.mjs";
+test("wiki excerpts ignore quoted game text, tables and generic intros",()=>{
+ const html='<div class="mw-parser-output"><table><tr><td><p>Quoted game dialogue must not be imported here.</p></td></tr></table><div class="journal"><p>More copyrighted game text that must not be imported.</p></div><p><b>Mossgrub</b> is an enemy in Hollow Knight: Silksong.</p><p>It crawls along walls and floors, and has protective spines.<sup>[1]</sup></p></div>';
+ assert.equal(leadParagraphs(html).length,2);
+ assert.equal(chooseExcerpt(html),"It crawls along walls and floors, and has protective spines.");
+ assert.equal(chooseExcerpt("<p>Mossgrub is an enemy in Hollow Knight: Silksong.</p>"),null);
+});
+test("wiki metadata cannot override existing descriptions or cross game identities",()=>{
+ const card={id:"silksong-enemy-mossgrub",game:"silksong",category:"enemy",name:"Mossgrub",wikiUrl:"https://hollowknight.wiki/w/Mossgrub",description:null};
+ assert.equal(candidateTitles(card)[0],"Mossgrub");
+ assert.equal(matchesArticle(card,{title:"Mossgrub",revid:10,categories:[{category:"Enemies_(Hollow_Knight)"}]}),false);
+ assert.equal(matchesArticle(card,{title:"Mossgrub",revid:10,categories:[{category:"Enemies_(Silksong)"}]}),true);
+ assert.equal(matchesArticle(card,{title:"Mossmir",revid:10,categories:[{category:"Enemies_(Silksong)"}]}),false);
+ const source={kind:"wiki",url:"https://hollowknight.wiki/mw/index.php?oldid=10",revision:10,licenseUrl:WIKI_LICENSE};
+ const manifest={[card.id]:{name:card.name,game:card.game,category:card.category,description:"A reviewed excerpt.",source}};
+ assert.equal(applyWikiDescription(card,manifest).description,"A reviewed excerpt.");
+ assert.equal(applyWikiDescription({...card,description:"Guide description."},manifest).description,"Guide description.");
+ assert.equal(applyWikiDescription(card,{[card.id]:{...manifest[card.id],game:"hollow"}}).description,null);
+});

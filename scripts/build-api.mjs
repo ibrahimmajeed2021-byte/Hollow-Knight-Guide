@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createIconApi } from "./icon-api.mjs";
 import { buildDraftCatalog } from "./gacha-catalog.mjs";
+import {applyWikiDescription} from "./gacha-wiki-descriptions.mjs";
 import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
@@ -190,7 +191,10 @@ for (const game of ["hollow", "silksong"]) {
 const mediaByIdentity = new Map(mediaCards.map(c => [c.game + ":" + c.category + ":" + c.name, c]));
 const gachaArtworkPath = join(root, "src/data/gacha-artwork.json");
 const gachaArtwork = existsSync(gachaArtworkPath) ? JSON.parse(readFileSync(gachaArtworkPath, "utf8")) : {};
+const wikiDescriptionPath = join(root,"src/data/gacha-wiki-descriptions.json");
+const wikiDescriptions = existsSync(wikiDescriptionPath) ? JSON.parse(readFileSync(wikiDescriptionPath,"utf8")) : {};
 const baseCatalog = buildDraftCatalog(catalogSources).map(card => {
+  card = applyWikiDescription(card,wikiDescriptions);
   const media = mediaByIdentity.get(card.game + ":" + card.category + ":" + card.name);
   if (media) {
     const { album, composer, trackNumber, durationSeconds, sourceUrl, endingType, requires } = media;
