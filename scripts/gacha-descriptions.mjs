@@ -52,6 +52,11 @@ const descriptions = {
     "Hall of Gods": "A chamber in Godhome containing statues of encountered bosses. Individual fights can be attempted at Attuned, Ascended and Radiant difficulty."
   },
   "silksongArea": {
+    "Mosshome": "A moss-filled settlement and network of chambers within Pharloom's early regions. It contains routes and discoveries connected to the surrounding grotto.",
+    "High Halls": "An upper district of the Citadel reached through its internal passages. Hornet encounters demanding challenges as she advances through the halls.",
+    "Grand Gate": "The monumental approach to the Citadel, marking the transition from the outer pilgrimage routes into its grand complex.",
+    "Verdania": "A hidden region connected to the history of the Green Prince. Its surviving remnants and encounters reveal a forgotten part of Pharloom's past.",
+    "Red Memory": "A memory sequence that revisits Hornet's past rather than an ordinary physical district of Pharloom. It connects her earlier life with her present journey.",
     "The Abyss": "A deep region associated with Void beneath Pharloom. Its late-game passages are tied to Hornet's descent into the kingdom's deepest mysteries.",
     "Bellhart": "A bell-filled settlement that Hornet can help restore. Its recovery opens services and access to Bellhome.",
     "Bilewater": "A hazardous wetland filled with foul water and hostile creatures. Its passageways require careful movement through the contaminated environment.",
