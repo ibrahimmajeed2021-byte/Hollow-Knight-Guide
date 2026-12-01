@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -36,4 +38,14 @@ jobs:
           const requirements=root=>read(root,'themes').themes.map(t=>[t.id,t.requirement.requiredCardIds]);
           assert.deepEqual(requirements('.'),requirements('/tmp/old-guide'));
           console.log('All 1082 original identities, descriptions, artwork and region memberships preserved.');
+          JS
+      - run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          const cards=JSON.parse(readFileSync('public/api/gacha/preview-cards.json'));
+          const config=JSON.parse(readFileSync('public/api/gacha/rarities.json'));
+          const assigned=Object.fromEntries(config.rarities.map(r=>[r.id,cards.filter(c=>c.rarity===r.id).map(c=>c.id).sort()]));
+          console.log("BALANCED_ASSIGNMENTS_BEGIN");
+          console.log(JSON.stringify({previousRevision:config.previousCatalogueRevision,catalogueRevision:config.catalogueRevision,assigned},null,2));
+          console.log("BALANCED_ASSIGNMENTS_END");
           JS
