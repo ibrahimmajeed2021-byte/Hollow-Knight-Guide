@@ -52,6 +52,17 @@ const descriptions = {
     "Hall of Gods": "A chamber in Godhome containing statues of encountered bosses. Individual fights can be attempted at Attuned, Ascended and Radiant difficulty."
   },
   "silksongArea": {
+    "Wormways": "A maze of unstable tunnels near Bone Bottom inhabited by burrowing Groms and their young. Plasmium grows here, attracting the researcher Alchemist Zylotol.",
+    "Wisp Thicket": "A dim woodland above Greymoor inhabited by the flame-worshipping Burning Bugs. Defeating Father of the Flame earns the Wispfire Lantern.",
+    "Weavenest Murglin": "A decaying Weaver sanctuary in Bilewater, overrun with parasites and vegetation. The Ruined Tool found here can be repaired into Silkshot.",
+    "Weavenest Karn": "An abandoned Weaver sanctuary on the western edge of the Wormways. A burial spire inside grants the Sharpdart Silk Skill.",
+    "Weavenest Cindril": "A hidden Weaver sanctuary in Far Fields. Completing its pressure-plate sprinting puzzle rewards Hornet with the Silkspeed Anklets.",
+    "Weavenest Absolom": "A Weaver research sanctuary deep in the Abyss. Its burial spire grants Silk Soar, allowing Hornet to escape the depths.",
+    "The Stage": "A theatre in the Whispering Vaults where the flamboyant performer Trobbio challenges Hornet. His Act 3 counterpart returns to the same arena.",
+    "The Forum": "A large arena in the High Halls of the Citadel. Hornet must survive its gauntlet to reach Conductor Ballador and learn the Conductor's Melody.",
+    "First Shrine": "A shrine adjoining Songclave in the Choral Chambers. Ringing its bell bench attracts pilgrims and allows the settlement to develop.",
+    "Citadel Spa": "A bathhouse above the Choral Chambers Ventrica station. Its warm water replenishes health and Silk, and Sherma can sometimes be found resting there.",
+    "Bilehaven": "The Stilkin settlement high above Bilewater is reached with the Faydown Cloak. Defeating Groal the Great opens the way to the Seeker's Soul.",
     "Mosshome": "A moss-filled settlement and network of chambers within Pharloom's early regions. It contains routes and discoveries connected to the surrounding grotto.",
     "High Halls": "An upper district of the Citadel reached through its internal passages. Hornet encounters demanding challenges as she advances through the halls.",
     "Grand Gate": "The monumental approach to the Citadel, marking the transition from the outer pilgrimage routes into its grand complex.",
@@ -183,6 +194,10 @@ const descriptions = {
     "Materium": "A Bellhome collectible found in upper Memorium, in the room before the Voltvessels chamber.",
     "Crawbell": "A Bellhome collectible found beyond the Court of Craws arena after completing its challenge."
   },
+  "silksongCrest": {
+  "Cloakless Crest": "A temporary fighting form used after Hornet is imprisoned in the Slab and stripped of her equipment. She relies on short-range kicks until her belongings are recovered.",
+  "Cursed Crest": "A parasitic condition that locks Hornet into sweeping needle attacks and prevents Binding, tool use and changing Crests. Completing Infestation Operation transforms it into the Witch Crest."
+},
   "hollowEnding": {
     "The Hollow Knight": "The Knight defeats the Hollow Knight without possessing Void Heart and takes its place as the vessel containing the Infection. The Black Egg is sealed once again.",
     "Sealed Siblings": "After obtaining Void Heart, the Knight defeats the Hollow Knight without entering the Radiance's dream. Hornet remains inside the newly sealed Black Egg.",
@@ -205,6 +220,6 @@ export function cardDescription(card, entries) {
   const existing = entries.map(entry => entry.description).find(hasDescription);
   if (existing) return existing;
   const prefix = card.game === "hollow" ? "hollow" : "silksong";
-  const group = card.category === "area" ? "Area" : card.category === "ending" ? "Ending" : collectibleCategories.has(card.category) && entries.some(entry => entry.group) ? "Collectibles" : null;
+  const group = card.category === "area" ? "Area" : card.category === "ending" ? "Ending" : card.category === "crest" && card.game === "silksong" ? "Crest" : collectibleCategories.has(card.category) && entries.some(entry => entry.group) ? "Collectibles" : null;
   return group && Object.hasOwn(descriptions[prefix + group],card.name) ? descriptions[prefix + group][card.name] : null;
 }
