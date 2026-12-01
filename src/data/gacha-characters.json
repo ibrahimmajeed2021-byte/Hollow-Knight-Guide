@@ -8,7 +8,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/ce/B_Aluba.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Aluba.png",
-    "artworkCandidate": "B_Aluba.png"
+    "artworkCandidate": "B_Aluba.png",
+    "description": "A large, peaceful flying creature that drifts through the air in Greenpath and Queen's Gardens. It does not actively hunt the Knight."
   },
   {
     "game": "hollow",
@@ -19,7 +20,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A moss-covered creature in Greenpath that wanders along the ground. Its rounded body blends into the region's dense vegetation."
   },
   {
     "game": "hollow",
@@ -30,7 +32,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/2c/B_Armoured_Squit.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Armoured_Squit.png",
-    "artworkCandidate": "B_Armoured_Squit.png"
+    "artworkCandidate": "B_Armoured_Squit.png",
+    "description": "A heavily armoured flying opponent in the Colosseum of Fools. It lunges rapidly towards the Knight with its pointed head."
   },
   {
     "game": "hollow",
@@ -41,7 +44,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A tiny flying offspring released by Aspid Mothers. It pursues the Knight directly rather than using a ranged attack."
   },
   {
     "game": "hollow",
@@ -52,7 +56,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/71/B_Aspid_Hunter.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Aspid_Hunter.png",
-    "artworkCandidate": "B_Aspid_Hunter.png"
+    "artworkCandidate": "B_Aspid_Hunter.png",
+    "description": "A flying insect found in the Forgotten Crossroads. It hovers at a distance and spits a projectile of Infection."
   },
   {
     "game": "hollow",
@@ -63,7 +68,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/c9/B_Aspid_Mother.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Aspid_Mother.png",
-    "artworkCandidate": "B_Aspid_Mother.png"
+    "artworkCandidate": "B_Aspid_Mother.png",
+    "description": "A large flying Aspid that periodically releases hatchlings to attack the Knight. Defeating the mother prevents it from producing further offspring."
   },
   {
     "game": "hollow",
@@ -74,7 +80,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small, round, armoured creature that rolls along the ground when threatened. Its shell protects it from ordinary frontal attacks while curled up."
   },
   {
     "game": "hollow",
@@ -85,7 +92,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/24/Bardoon.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Bardoon.png",
-    "artworkCandidate": "Bardoon.png"
+    "artworkCandidate": "Bardoon.png",
+    "description": "An enormous, peaceful creature resting in Kingdom's Edge. He shares observations about the Infection and Hallownest's history."
   },
   {
     "game": "hollow",
@@ -96,7 +104,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/9a/B_Battle_Obble.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Battle_Obble.png",
-    "artworkCandidate": "B_Battle_Obble.png"
+    "artworkCandidate": "B_Battle_Obble.png",
+    "description": "A Colosseum variant of the Obble that fires projectiles in several directions. Its airborne movements make it difficult to approach safely."
   },
   {
     "game": "hollow",
@@ -107,7 +116,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/77/B_Belfly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Belfly.png",
-    "artworkCandidate": "B_Belfly.png"
+    "artworkCandidate": "B_Belfly.png",
+    "description": "A flying creature that hangs above corridors until disturbed, then dives at the Knight and explodes on impact."
   },
   {
     "game": "hollow",
@@ -118,7 +128,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Joni.png"
+    "artworkCandidate": "Joni.png",
+    "description": "The spirit of a bug associated with Lifeblood, found in Joni's Repose in the Howling Cliffs. Her resting place contains Joni's Blessing."
   },
   {
     "game": "hollow",
@@ -129,7 +140,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/69/B_Bluggsac.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Bluggsac.png",
-    "artworkCandidate": "B_Bluggsac.png"
+    "artworkCandidate": "B_Bluggsac.png",
+    "description": "A largely immobile creature found in secluded areas. It contains a Rancid Egg that can be collected when it is defeated."
   },
   {
     "game": "hollow",
@@ -140,7 +152,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/13/B_Boofly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Boofly.png",
-    "artworkCandidate": "B_Boofly.png"
+    "artworkCandidate": "B_Boofly.png",
+    "description": "A large, peaceful flying insect found in Kingdom's Edge. It floats slowly through the air without deliberately attacking."
   },
   {
     "game": "hollow",
@@ -151,7 +164,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/96/Bretta.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Bretta.png",
-    "artworkCandidate": "Bretta.png"
+    "artworkCandidate": "Bretta.png",
+    "description": "A shy bug rescued in the Fungal Wastes who later returns to Dirtmouth. Her admiration for the Knight and Zote shapes events in her home."
   },
   {
     "game": "hollow",
@@ -162,7 +176,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "B_Oro_&_Mato.png"
+    "artworkCandidate": "B_Oro_&_Mato.png",
+    "description": "The paired Nailmasters who conclude the Pantheon of the Master. They combine their individual Nail Arts in a coordinated boss encounter."
   },
   {
     "game": "hollow",
@@ -173,7 +188,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/Brumm_Tent.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Brumm_Tent.png",
-    "artworkCandidate": "Brumm_Tent.png"
+    "artworkCandidate": "Brumm_Tent.png",
+    "description": "A member of the Grimm Troupe who plays an accordion-like instrument. He offers the Knight an alternative to completing the troupe's ritual."
   },
   {
     "game": "hollow",
@@ -184,7 +200,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5f/B_Carver_Hatcher.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Carver_Hatcher.png",
-    "artworkCandidate": "B_Carver_Hatcher.png"
+    "artworkCandidate": "B_Carver_Hatcher.png",
+    "description": "A Deepnest creature that releases smaller Dirtcarvers to pursue the Knight. Its offspring can make prolonged encounters increasingly dangerous."
   },
   {
     "game": "hollow",
@@ -195,7 +212,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/71/B_Charged_Lumafly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Charged_Lumafly.png",
-    "artworkCandidate": "B_Charged_Lumafly.png"
+    "artworkCandidate": "B_Charged_Lumafly.png",
+    "description": "An electrically charged cluster of Lumaflies that illuminates parts of Fog Canyon. Contact with the cluster is hazardous."
   },
   {
     "game": "hollow",
@@ -206,7 +224,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Salubra.png"
+    "artworkCandidate": "Salubra.png",
+    "description": "A cheerful charm merchant in the Forgotten Crossroads. She sells charms, additional notches and eventually her special blessing."
   },
   {
     "game": "hollow",
@@ -217,7 +236,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/84/Cloth_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Cloth_Idle.png",
-    "artworkCandidate": "Cloth_Idle.png"
+    "artworkCandidate": "Cloth_Idle.png",
+    "description": "A wandering warrior seeking courage and a worthy battle. Her journey can intersect with the Knight's encounters in several areas."
   },
   {
     "game": "hollow",
@@ -228,7 +248,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/65/Confessor_Jiji.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Confessor_Jiji.png",
-    "artworkCandidate": "Confessor_Jiji.png"
+    "artworkCandidate": "Confessor_Jiji.png",
+    "description": "A mysterious resident of Dirtmouth who accepts Rancid Eggs to summon the Knight's lost Shade. Her dwelling is opened with a Simple Key."
   },
   {
     "game": "hollow",
@@ -239,7 +260,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/ff/Cornifer.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Cornifer.png",
-    "artworkCandidate": "Cornifer.png"
+    "artworkCandidate": "Cornifer.png",
+    "description": "A travelling cartographer who explores Hallownest and sells maps of its regions. His humming and scattered papers signal his presence nearby."
   },
   {
     "game": "hollow",
@@ -250,7 +272,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/71/B_Corpse_Creeper.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Corpse_Creeper.png",
-    "artworkCandidate": "B_Corpse_Creeper.png"
+    "artworkCandidate": "B_Corpse_Creeper.png",
+    "description": "A Deepnest parasite that takes control of dead bugs. It can emerge from an apparently defeated husk and attack again."
   },
   {
     "game": "hollow",
@@ -261,7 +284,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5b/B_Cowardly_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Cowardly_Husk.png",
-    "artworkCandidate": "B_Cowardly_Husk.png"
+    "artworkCandidate": "B_Cowardly_Husk.png",
+    "description": "An infected husk that retreats when approached instead of immediately fighting. It can still harm the Knight through contact."
   },
   {
     "game": "hollow",
@@ -272,7 +296,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small ground-crawling insect encountered early in the journey through King's Pass and the Forgotten Crossroads. Its simple movement makes it an introductory enemy."
   },
   {
     "game": "hollow",
@@ -283,7 +308,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6e/B_Crystal_Crawler.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Crystal_Crawler.png",
-    "artworkCandidate": "B_Crystal_Crawler.png"
+    "artworkCandidate": "B_Crystal_Crawler.png",
+    "description": "A crystal-covered creature that moves along surfaces in Crystal Peak, firing a beam from its mineral growth. Its protected body is resistant to ordinary Nail attacks."
   },
   {
     "game": "hollow",
@@ -294,7 +320,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7b/B_Crystal_Hunter.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Crystal_Hunter.png",
-    "artworkCandidate": "B_Crystal_Hunter.png"
+    "artworkCandidate": "B_Crystal_Hunter.png",
+    "description": "A flying Crystal Peak insect that fires crystals towards the Knight. The projectiles can leave dangerous crystal growths on surfaces."
   },
   {
     "game": "hollow",
@@ -305,7 +332,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f6/B_Crystallised_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Crystallised_Husk.png",
-    "artworkCandidate": "B_Crystallised_Husk.png"
+    "artworkCandidate": "B_Crystallised_Husk.png",
+    "description": "An infected miner in Crystal Peak overtaken by crystal growth. Its crystals emit damaging beams of light."
   },
   {
     "game": "hollow",
@@ -316,7 +344,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/47/B_Death_Loodle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Death_Loodle.png",
-    "artworkCandidate": "B_Death_Loodle.png"
+    "artworkCandidate": "B_Death_Loodle.png",
+    "description": "A dangerous Colosseum relative of the Loodle that leaps erratically through the arena. Its bouncing path can be difficult to predict."
   },
   {
     "game": "hollow",
@@ -327,7 +356,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/18/B_Deephunter.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Deephunter.png",
-    "artworkCandidate": "B_Deephunter.png"
+    "artworkCandidate": "B_Deephunter.png",
+    "description": "A Deepnest creature that hangs from walls and fires projectiles towards intruders. Its position can make it difficult to reach with the Nail."
   },
   {
     "game": "hollow",
@@ -338,7 +368,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a5/B_Deepling.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Deepling.png",
-    "artworkCandidate": "B_Deepling.png"
+    "artworkCandidate": "B_Deepling.png",
+    "description": "A small ground-dwelling insect in Deepnest. It crawls through the region's dark tunnels."
   },
   {
     "game": "hollow",
@@ -349,7 +380,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/02/B_Dirtcarver.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Dirtcarver.png",
-    "artworkCandidate": "B_Dirtcarver.png"
+    "artworkCandidate": "B_Dirtcarver.png",
+    "description": "A predatory creature in Deepnest that can burst from the ground to pursue the Knight. Carver Hatchers can release more of them."
   },
   {
     "game": "hollow",
@@ -360,7 +392,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f9/Divine.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Divine.png",
-    "artworkCandidate": "Divine.png"
+    "artworkCandidate": "Divine.png",
+    "description": "A member of the Grimm Troupe who can transform the Fragile charms into Unbreakable versions in exchange for Geo."
   },
   {
     "game": "hollow",
@@ -371,7 +404,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Dreamer_Masks.png"
+    "artworkCandidate": "Dreamer_Masks.png",
+    "description": "Monomon, Lurien and Herrah are the three beings whose dream seals protect the Black Egg. The Knight must reach their sleeping bodies to open it."
   },
   {
     "game": "hollow",
@@ -382,7 +416,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/95/B_Duranda.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Duranda.png",
-    "artworkCandidate": "B_Duranda.png"
+    "artworkCandidate": "B_Duranda.png",
+    "description": "A heavily protected creature in Greenpath that crawls across surfaces. Its shell is resistant to ordinary attacks from most directions."
   },
   {
     "game": "hollow",
@@ -393,7 +428,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/68/B_Durandoo.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Durandoo.png",
-    "artworkCandidate": "B_Durandoo.png"
+    "artworkCandidate": "B_Durandoo.png",
+    "description": "A long-necked relative of Duranda that moves through the acid pools of Greenpath. Its upper body can provide a foothold for downward Nail strikes."
   },
   {
     "game": "hollow",
@@ -404,7 +440,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/52/B_Elder_Baldur.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Elder_Baldur.png",
-    "artworkCandidate": "B_Elder_Baldur.png"
+    "artworkCandidate": "B_Elder_Baldur.png",
+    "description": "A large armoured Baldur that blocks narrow passages. It curls into its shell when approached and can spit projectiles or smaller Baldurs."
   },
   {
     "game": "hollow",
@@ -415,7 +452,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/40/Elderbug.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Elderbug.png",
-    "artworkCandidate": "Elderbug.png"
+    "artworkCandidate": "Elderbug.png",
+    "description": "A friendly elderly resident of Dirtmouth who welcomes the Knight and offers guidance about the town and its visitors."
   },
   {
     "game": "hollow",
@@ -426,7 +464,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/65/B_Entombed_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Entombed_Husk.png",
-    "artworkCandidate": "B_Entombed_Husk.png"
+    "artworkCandidate": "B_Entombed_Husk.png",
+    "description": "A bulky infected corpse encountered in the crypts of the Resting Grounds. It attacks at close range with heavy movements."
   },
   {
     "game": "hollow",
@@ -437,7 +476,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/d7/Eternal_Emilitia.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Eternal_Emilitia.png",
-    "artworkCandidate": "Eternal_Emilitia.png"
+    "artworkCandidate": "Eternal_Emilitia.png",
+    "description": "A former noblewoman living alone in a hidden residence in the City of Tears. She takes pleasure in having outlasted the kingdom's other nobles."
   },
   {
     "game": "hollow",
@@ -448,7 +488,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/06/Fluke_Hermit.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Fluke_Hermit.png",
-    "artworkCandidate": "Fluke_Hermit.png"
+    "artworkCandidate": "Fluke_Hermit.png",
+    "description": "A reclusive Fluke living in a hidden section of the Royal Waterways. She speaks about the Flukes and events nearby."
   },
   {
     "game": "hollow",
@@ -459,7 +500,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/58/Screenshot_HK_Fluke_Larva_01.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Screenshot_HK_Fluke_Larva_01.png",
-    "artworkCandidate": "Screenshot_HK_Fluke_Larva_01.png"
+    "artworkCandidate": "Screenshot_HK_Fluke_Larva_01.png",
+    "description": "A small offspring released by Flukemarm in the Royal Waterways. It pursues the Knight through the air."
   },
   {
     "game": "hollow",
@@ -470,7 +512,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/78/Flukefey_Attack.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Flukefey_Attack.png",
-    "artworkCandidate": "Flukefey_Attack.png"
+    "artworkCandidate": "Flukefey_Attack.png",
+    "description": "A small flying Fluke found among the Royal Waterways' strange inhabitants. It attacks through direct contact."
   },
   {
     "game": "hollow",
@@ -481,7 +524,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/9a/Flukemon_Upper.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Flukemon_Upper.png",
-    "artworkCandidate": "Flukemon_Upper.png"
+    "artworkCandidate": "Flukemon_Upper.png",
+    "description": "A large Fluke in the Royal Waterways whose body separates into independently moving parts when struck down."
   },
   {
     "game": "hollow",
@@ -492,7 +536,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/61/B_Flukemunga.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Flukemunga.png",
-    "artworkCandidate": "B_Flukemunga.png"
+    "artworkCandidate": "B_Flukemunga.png",
+    "description": "An enormous Fluke found in the Godmaster expansion's waterways passages. Its large body and heavy attacks make close encounters dangerous."
   },
   {
     "game": "hollow",
@@ -503,7 +548,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/25/B_Folly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Folly.png",
-    "artworkCandidate": "B_Folly.png"
+    "artworkCandidate": "B_Folly.png",
+    "description": "A floating creature associated with the Soul Sanctum's experiments. It pursues the Knight through the air."
   },
   {
     "game": "hollow",
@@ -514,7 +560,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/ce/B_Fool_Eater.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Fool_Eater.png",
-    "artworkCandidate": "B_Fool_Eater.png"
+    "artworkCandidate": "B_Fool_Eater.png",
+    "description": "A carnivorous plant concealed within Greenpath's vegetation. It snaps shut when the Knight comes within reach."
   },
   {
     "game": "hollow",
@@ -525,7 +572,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/1a/B_Fungified_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Fungified_Husk.png",
-    "artworkCandidate": "B_Fungified_Husk.png"
+    "artworkCandidate": "B_Fungified_Husk.png",
+    "description": "An infected husk overtaken by fungal growth in the Fungal Wastes. It releases a harmful cloud as it moves."
   },
   {
     "game": "hollow",
@@ -536,7 +584,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b9/B_Fungling.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Fungling.png",
-    "artworkCandidate": "B_Fungling.png"
+    "artworkCandidate": "B_Fungling.png",
+    "description": "A small floating fungus in the Fungal Wastes. It drifts through the air rather than actively pursuing the Knight."
   },
   {
     "game": "hollow",
@@ -547,7 +596,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/1c/B_Fungoon.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Fungoon.png",
-    "artworkCandidate": "B_Fungoon.png"
+    "artworkCandidate": "B_Fungoon.png",
+    "description": "A larger floating fungus that releases bursts of hazardous spores. It inhabits the Fungal Wastes."
   },
   {
     "game": "hollow",
@@ -558,7 +608,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/69/B_Furious_Vengefly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Furious_Vengefly.png",
-    "artworkCandidate": "B_Furious_Vengefly.png"
+    "artworkCandidate": "B_Furious_Vengefly.png",
+    "description": "An infected form of Vengefly found in the Infected Crossroads. It charges towards the Knight and can explode."
   },
   {
     "game": "hollow",
@@ -569,7 +620,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An enormous burrowing creature in Deepnest that travels along fixed paths. Its armoured body cannot be defeated by normal attacks and must be avoided."
   },
   {
     "game": "hollow",
@@ -580,7 +632,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/42/B_Glimback.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Glimback.png",
-    "artworkCandidate": "B_Glimback.png"
+    "artworkCandidate": "B_Glimback.png",
+    "description": "A large, armoured ground creature in Crystal Peak. It can be used as a surface for downward Nail strikes."
   },
   {
     "game": "hollow",
@@ -591,7 +644,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/dd/B_Gluttonous_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Gluttonous_Husk.png",
-    "artworkCandidate": "B_Gluttonous_Husk.png"
+    "artworkCandidate": "B_Gluttonous_Husk.png",
+    "description": "A wealthy-looking infected citizen found in the City of Tears. It attacks with its bulky body when disturbed."
   },
   {
     "game": "hollow",
@@ -602,7 +656,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A huge burrowing creature in the Forgotten Crossroads that periodically emerges from the ground. Its invulnerable body creates a timed traversal hazard."
   },
   {
     "game": "hollow",
@@ -613,7 +668,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/46/Godseeker-2.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Godseeker-2.png",
-    "artworkCandidate": "Godseeker-2.png"
+    "artworkCandidate": "Godseeker-2.png",
+    "description": "A mysterious traveller found in a locked cocoon in the Junk Pit. Her dream gives access to Godhome and its Pantheons."
   },
   {
     "game": "hollow",
@@ -624,7 +680,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/30/B_Gorgeous_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Gorgeous_Husk.png",
-    "artworkCandidate": "B_Gorgeous_Husk.png"
+    "artworkCandidate": "B_Gorgeous_Husk.png",
+    "description": "A rare, wealthy infected husk concealed in the City of Tears. Defeating it provides an unusually large amount of Geo."
   },
   {
     "game": "hollow",
@@ -635,7 +692,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/66/B_Great_Hopper.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Great_Hopper.png",
-    "artworkCandidate": "B_Great_Hopper.png"
+    "artworkCandidate": "B_Great_Hopper.png",
+    "description": "A large Hopper in Kingdom's Edge that jumps high and lands heavily. Its movement requires careful timing to evade."
   },
   {
     "game": "hollow",
@@ -646,7 +704,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/63/B_Great_Husk_Sentry.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Great_Husk_Sentry.png",
-    "artworkCandidate": "B_Great_Husk_Sentry.png"
+    "artworkCandidate": "B_Great_Husk_Sentry.png",
+    "description": "A heavily armoured guard in the City of Tears carrying a large weapon and shield. Its powerful attacks punish careless approaches."
   },
   {
     "game": "hollow",
@@ -657,7 +716,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/3d/Grey_Mourner.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Grey_Mourner.png",
-    "artworkCandidate": "Grey_Mourner.png"
+    "artworkCandidate": "Grey_Mourner.png",
+    "description": "A sorrowful resident of the Resting Grounds who asks the Knight to deliver a Delicate Flower to a grave in Queen's Gardens."
   },
   {
     "game": "hollow",
@@ -668,7 +728,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/83/B_Grimmkin_Master.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Grimmkin_Master.png",
-    "artworkCandidate": "B_Grimmkin_Master.png"
+    "artworkCandidate": "B_Grimmkin_Master.png",
+    "description": "A more advanced servant of the Grimm Troupe who carries a flame required for Grimmchild's progression. It fights using fire and teleportation."
   },
   {
     "game": "hollow",
@@ -679,7 +740,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ee/B_Grimmkin_Nightmare.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Grimmkin_Nightmare.png",
-    "artworkCandidate": "B_Grimmkin_Nightmare.png"
+    "artworkCandidate": "B_Grimmkin_Nightmare.png",
+    "description": "A powerful late-stage Grimmkin carrying a Nightmare Flame. Its attacks are more demanding than those of the earlier Grimmkin ranks."
   },
   {
     "game": "hollow",
@@ -690,7 +752,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/B_Grimmkin_Novice.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Grimmkin_Novice.png",
-    "artworkCandidate": "B_Grimmkin_Novice.png"
+    "artworkCandidate": "B_Grimmkin_Novice.png",
+    "description": "A servant of the Grimm Troupe encountered while gathering flames for Grimmchild. It uses fire attacks and disappears between movements."
   },
   {
     "game": "hollow",
@@ -701,7 +764,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/0c/Grub.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Grub.png",
-    "artworkCandidate": "Grub.png"
+    "artworkCandidate": "Grub.png",
+    "description": "A small green creature imprisoned in glass jars throughout Hallownest. Rescuing Grubs earns rewards from the Grubfather."
   },
   {
     "game": "hollow",
@@ -712,7 +776,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/54/B_Grub_Mimic.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Grub_Mimic.png",
-    "artworkCandidate": "B_Grub_Mimic.png"
+    "artworkCandidate": "B_Grub_Mimic.png",
+    "description": "A deceptive creature that resembles an imprisoned Grub. When released, it reveals its true form and attacks the Knight."
   },
   {
     "game": "hollow",
@@ -723,7 +788,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An elderly Grub living in the Forgotten Crossroads. He rewards the Knight as imprisoned Grubs are rescued."
   },
   {
     "game": "hollow",
@@ -734,7 +800,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small flying insect that bounces around enclosed caverns in the Forgotten Crossroads. Contact with it damages the Knight."
   },
   {
     "game": "hollow",
@@ -745,7 +812,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4d/B_Gulka.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Gulka.png",
-    "artworkCandidate": "B_Gulka.png"
+    "artworkCandidate": "B_Gulka.png",
+    "description": "A plant-like enemy in Greenpath that spits round projectiles. The Knight can strike its projectiles back towards it."
   },
   {
     "game": "hollow",
@@ -756,7 +824,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/ba/B_Heavy_Fool.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Heavy_Fool.png",
-    "artworkCandidate": "B_Heavy_Fool.png"
+    "artworkCandidate": "B_Heavy_Fool.png",
+    "description": "A Colosseum fighter wielding a large weapon. Its powerful close-range attacks make it a more demanding opponent than the lighter Fools."
   },
   {
     "game": "hollow",
@@ -767,7 +836,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/12/B_Heavy_Sentry.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Heavy_Sentry.png",
-    "artworkCandidate": "B_Heavy_Sentry.png"
+    "artworkCandidate": "B_Heavy_Sentry.png",
+    "description": "An armoured guard of the City of Tears carrying a heavy weapon. It uses broad, forceful swings at close range."
   },
   {
     "game": "hollow",
@@ -778,7 +848,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f1/B_Hive_Guardian.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Hive_Guardian.png",
-    "artworkCandidate": "B_Hive_Guardian.png"
+    "artworkCandidate": "B_Hive_Guardian.png",
+    "description": "A huge bee protecting the Hive. It charges with its massive body and can break certain fragile walls."
   },
   {
     "game": "hollow",
@@ -789,7 +860,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Vespa_Red_Memory.png"
+    "artworkCandidate": "Vespa_Red_Memory.png",
+    "description": "The former queen of the Hive, whose spirit remains after her death. She reflects on the colony and its loyal guardian."
   },
   {
     "game": "hollow",
@@ -800,7 +872,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6e/B_Hive_Soldier.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Hive_Soldier.png",
-    "artworkCandidate": "B_Hive_Soldier.png"
+    "artworkCandidate": "B_Hive_Soldier.png",
+    "description": "A warrior bee defending the Hive. It flies towards intruders with its pointed body."
   },
   {
     "game": "hollow",
@@ -811,7 +884,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small bee in the Hive that flies through the honeycomb passages and can pursue the Knight."
   },
   {
     "game": "hollow",
@@ -822,7 +896,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small jumping creature encountered in Kingdom's Edge. It moves in repeated leaps across the ash-covered ground."
   },
   {
     "game": "hollow",
@@ -833,7 +908,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/88/Hopping_Zoteling.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Hopping_Zoteling.png",
-    "artworkCandidate": "Hopping_Zoteling.png"
+    "artworkCandidate": "Hopping_Zoteling.png",
+    "description": "One of Grey Prince Zote's small, hopping summons. It also appears during the Eternal Ordeal in Godhome."
   },
   {
     "game": "hollow",
@@ -844,7 +920,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An infected former resident of Hallownest that charges the Knight using its body. It is a common early opponent."
   },
   {
     "game": "hollow",
@@ -855,7 +932,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An infected citizen of the City of Tears, distinguished by its elaborate clothing. It attacks intruders at close range."
   },
   {
     "game": "hollow",
@@ -866,7 +944,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/1b/B_Husk_Guard.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Husk_Guard.png",
-    "artworkCandidate": "B_Husk_Guard.png"
+    "artworkCandidate": "B_Husk_Guard.png",
+    "description": "A large infected guard in the Forgotten Crossroads. Its heavy club produces dangerous close-range blows and shockwaves."
   },
   {
     "game": "hollow",
@@ -877,7 +956,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7f/B_Husk_Hive.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Husk_Hive.png",
-    "artworkCandidate": "B_Husk_Hive.png"
+    "artworkCandidate": "B_Husk_Hive.png",
+    "description": "An infected husk containing small bees. Encountered near the Hive, it can release Hivelings during combat."
   },
   {
     "game": "hollow",
@@ -888,7 +968,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An infected husk that attacks using its pointed head. It lunges towards the Knight when approached."
   },
   {
     "game": "hollow",
@@ -899,7 +980,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ec/B_Husk_Miner.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Husk_Miner.png",
-    "artworkCandidate": "B_Husk_Miner.png"
+    "artworkCandidate": "B_Husk_Miner.png",
+    "description": "A former Crystal Peak worker now overcome by the Infection. It attacks with mining tools and can throw a pickaxe."
   },
   {
     "game": "hollow",
@@ -910,7 +992,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An infected guard patrolling the City of Tears with a weapon. Its close-range strikes are more deliberate than those of ordinary husks."
   },
   {
     "game": "hollow",
@@ -921,7 +1004,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/69/B_Husk_Warrior.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Husk_Warrior.png",
-    "artworkCandidate": "B_Husk_Warrior.png"
+    "artworkCandidate": "B_Husk_Warrior.png",
+    "description": "An infected warrior equipped with a weapon and shield. The shield blocks attacks from the front while the warrior is defending."
   },
   {
     "game": "hollow",
@@ -932,7 +1016,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/59/B_Hwurmp.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Hwurmp.png",
-    "artworkCandidate": "B_Hwurmp.png"
+    "artworkCandidate": "B_Hwurmp.png",
+    "description": "A strange Waterways creature that inflates its body when struck. Its sudden expansion creates a contact hazard."
   },
   {
     "game": "hollow",
@@ -943,7 +1028,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A floating mass of Infection summoned during certain Vessel battles. It drifts towards the Knight and bursts when destroyed."
   },
   {
     "game": "hollow",
@@ -954,7 +1040,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/50/Iselda.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Iselda.png",
-    "artworkCandidate": "Iselda.png"
+    "artworkCandidate": "Iselda.png",
+    "description": "Cornifer's wife and the shopkeeper in Dirtmouth who sells maps, map pins and navigation supplies."
   },
   {
     "game": "hollow",
@@ -965,7 +1052,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/50/B_Kingsmould.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Kingsmould.png",
-    "artworkCandidate": "B_Kingsmould.png"
+    "artworkCandidate": "B_Kingsmould.png",
+    "description": "An armoured construct serving the Pale King, encountered in the White Palace. It attacks with a large blade."
   },
   {
     "game": "hollow",
@@ -976,7 +1064,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b0/B_Lance_Sentry.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Lance_Sentry.png",
-    "artworkCandidate": "B_Lance_Sentry.png"
+    "artworkCandidate": "B_Lance_Sentry.png",
+    "description": "A flying guard in the City of Tears carrying a long lance. It attacks with thrusts from the air."
   },
   {
     "game": "hollow",
@@ -987,7 +1076,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/af/Last_Stag.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Last_Stag.png",
-    "artworkCandidate": "Last_Stag.png"
+    "artworkCandidate": "Last_Stag.png",
+    "description": "The elderly operator of Hallownest's remaining Stagways. Opening stations expands his travel network and helps him recover memories of his past."
   },
   {
     "game": "hollow",
@@ -998,7 +1088,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "An infected bug that jumps towards the Knight. Its airborne attacks require different timing from the ground-based husks."
   },
   {
     "game": "hollow",
@@ -1009,7 +1100,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4a/Leg_Eater.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Leg_Eater.png",
-    "artworkCandidate": "Leg_Eater.png"
+    "artworkCandidate": "Leg_Eater.png",
+    "description": "A merchant in the Fungal Wastes who sells Fragile charms. He repairs them for Geo when they break."
   },
   {
     "game": "hollow",
@@ -1020,7 +1112,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/90/B_Lesser_Mawlek.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Lesser_Mawlek.png",
-    "artworkCandidate": "B_Lesser_Mawlek.png"
+    "artworkCandidate": "B_Lesser_Mawlek.png",
+    "description": "A small Mawlek found in areas such as Ancient Basin. It spits globules of Infection that arc through the air."
   },
   {
     "game": "hollow",
@@ -1031,7 +1124,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/14/B_Lifeseed.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Lifeseed.png",
-    "artworkCandidate": "B_Lifeseed.png"
+    "artworkCandidate": "B_Lifeseed.png",
+    "description": "A small blue creature released from Lifeblood cocoons. Defeating it grants a temporary Lifeblood mask."
   },
   {
     "game": "hollow",
@@ -1042,7 +1136,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A tiny creature associated with the Infection that scurries away from the Knight. Groups appear in the Infected Crossroads."
   },
   {
     "game": "hollow",
@@ -1053,7 +1148,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "The Colosseum attendant who accepts payment for its trials. He waits near the entrance to the arena."
   },
   {
     "game": "hollow",
@@ -1064,7 +1160,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5b/B_Little_Weaver.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Little_Weaver.png",
-    "artworkCandidate": "B_Little_Weaver.png"
+    "artworkCandidate": "B_Little_Weaver.png",
+    "description": "A small spider-like enemy in Deepnest that hangs from silk and attacks intruders in its tunnels."
   },
   {
     "game": "hollow",
@@ -1075,7 +1172,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/d0/Loodle_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Loodle_Idle.png",
-    "artworkCandidate": "Loodle_Idle.png"
+    "artworkCandidate": "Loodle_Idle.png",
+    "description": "A small jumping creature found in Queen's Gardens. Its irregular leaps make its movement difficult to predict."
   },
   {
     "game": "hollow",
@@ -1086,7 +1184,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/53/B_Maggot.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Maggot.png",
-    "artworkCandidate": "B_Maggot.png"
+    "artworkCandidate": "B_Maggot.png",
+    "description": "A small, physically weak creature found in Hallownest. The False Knight is a Maggot who uses stolen armour to gain strength."
   },
   {
     "game": "hollow",
@@ -1097,7 +1196,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/ae/B_Mantis_Petra.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mantis_Petra.png",
-    "artworkCandidate": "B_Mantis_Petra.png"
+    "artworkCandidate": "B_Mantis_Petra.png",
+    "description": "A flying Mantis Traitor in Queen's Gardens. It throws a spinning blade that returns towards it."
   },
   {
     "game": "hollow",
@@ -1108,7 +1208,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/da/B_Mantis_Traitor.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mantis_Traitor.png",
-    "artworkCandidate": "B_Mantis_Traitor.png"
+    "artworkCandidate": "B_Mantis_Traitor.png",
+    "description": "A member of the Mantis Tribe who embraced the Infection. It attacks aggressively with its bladed forelimbs in Queen's Gardens."
   },
   {
     "game": "hollow",
@@ -1119,7 +1220,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/ae/B_Mantis_Warrior.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mantis_Warrior.png",
-    "artworkCandidate": "B_Mantis_Warrior.png"
+    "artworkCandidate": "B_Mantis_Warrior.png",
+    "description": "A trained warrior of the Mantis Tribe in the Fungal Wastes. It attacks with quick, long-reaching claw strikes."
   },
   {
     "game": "hollow",
@@ -1130,7 +1232,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6f/B_Mantis_Youth.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mantis_Youth.png",
-    "artworkCandidate": "B_Mantis_Youth.png"
+    "artworkCandidate": "B_Mantis_Youth.png",
+    "description": "A younger flying member of the Mantis Tribe. It dives towards intruders with its pointed claws."
   },
   {
     "game": "hollow",
@@ -1141,7 +1244,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/d5/Marissa.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Marissa.png",
-    "artworkCandidate": "Marissa.png"
+    "artworkCandidate": "Marissa.png",
+    "description": "The spirit of a former singer who performs in the Pleasure House of the City of Tears. Her song echoes through the abandoned establishment."
   },
   {
     "game": "hollow",
@@ -1152,7 +1256,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/ad/Mask_Maker_Mask_1.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Mask_Maker_Mask_1.png",
-    "artworkCandidate": "Mask_Maker_Mask_1.png"
+    "artworkCandidate": "Mask_Maker_Mask_1.png",
+    "description": "A mysterious artisan in Deepnest who discusses masks and identity with the Knight. The mask he wears can be dislodged to reveal another face."
   },
   {
     "game": "hollow",
@@ -1163,7 +1268,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A timid flying insect found in Greenpath and Queen's Gardens. It flees when the Knight approaches."
   },
   {
     "game": "hollow",
@@ -1174,7 +1280,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/cd/B_Mawlurk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mawlurk.png",
-    "artworkCandidate": "B_Mawlurk.png"
+    "artworkCandidate": "B_Mawlurk.png",
+    "description": "A large creature in Ancient Basin that fires repeated globules of Infection. Its barrages create hazardous gaps to cross."
   },
   {
     "game": "hollow",
@@ -1185,7 +1292,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6d/B_Menderbug.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Menderbug.png",
-    "artworkCandidate": "B_Menderbug.png"
+    "artworkCandidate": "B_Menderbug.png",
+    "description": "A rare maintenance worker who repairs damaged signs in the Forgotten Crossroads. It is easily startled and normally remains hidden."
   },
   {
     "game": "hollow",
@@ -1196,7 +1304,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ed/Midwife.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Midwife.png",
-    "artworkCandidate": "Midwife.png"
+    "artworkCandidate": "Midwife.png",
+    "description": "A strange inhabitant of Deepnest who shares information about Herrah and the Weavers. Her apparent helpfulness conceals predatory instincts."
   },
   {
     "game": "hollow",
@@ -1207,7 +1316,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Millibelle.png"
+    "artworkCandidate": "Millibelle.png",
+    "description": "A banker initially found near Queen's Station who offers to store the Knight's Geo. Her later disappearance leads to an encounter in the City of Tears."
   },
   {
     "game": "hollow",
@@ -1218,7 +1328,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/9d/B_Mistake.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mistake.png",
-    "artworkCandidate": "B_Mistake.png"
+    "artworkCandidate": "B_Mistake.png",
+    "description": "A malformed creature associated with the Soul Sanctum's experiments. It moves along the ground and harms the Knight on contact."
   },
   {
     "game": "hollow",
@@ -1229,7 +1340,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/fc/Mister_Mushroom.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Mister_Mushroom.png",
-    "artworkCandidate": "Mister_Mushroom.png"
+    "artworkCandidate": "Mister_Mushroom.png",
+    "description": "A travelling fungal figure who appears at a series of locations after the Dreamers are dealt with. Following his journey unlocks an additional ending scene."
   },
   {
     "game": "hollow",
@@ -1240,7 +1352,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/56/B_Moss_Charger.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Moss_Charger.png",
-    "artworkCandidate": "B_Moss_Charger.png"
+    "artworkCandidate": "B_Moss_Charger.png",
+    "description": "A creature concealed beneath a mound of moss in Greenpath. It rushes along the ground when the Knight approaches."
   },
   {
     "game": "hollow",
@@ -1251,7 +1364,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/19/B_Moss_Knight.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Moss_Knight.png",
-    "artworkCandidate": "B_Moss_Knight.png"
+    "artworkCandidate": "B_Moss_Knight.png",
+    "description": "A green-armoured warrior in Greenpath equipped with a shield and blade. It blocks frontal attacks and counters with powerful strikes."
   },
   {
     "game": "hollow",
@@ -1262,7 +1376,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8b/Moss_Prophet.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Moss_Prophet.png",
-    "artworkCandidate": "Moss_Prophet.png"
+    "artworkCandidate": "Moss_Prophet.png",
+    "description": "A religious figure in the Fungal Wastes who preaches devotion to the Infection. Mossy Vagabonds gather at the secluded shrine."
   },
   {
     "game": "hollow",
@@ -1273,7 +1388,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small moss-covered creature that crawls across surfaces in Greenpath. It blends into the surrounding plant life."
   },
   {
     "game": "hollow",
@@ -1284,7 +1400,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small flying moss-covered creature in Greenpath. It moves through the air above the region's vegetation."
   },
   {
     "game": "hollow",
@@ -1295,7 +1412,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/47/B_Mosskin.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mosskin.png",
-    "artworkCandidate": "B_Mosskin.png"
+    "artworkCandidate": "B_Mosskin.png",
+    "description": "An infected moss-covered inhabitant of Greenpath. It moves along the ground and attacks the Knight at close range."
   },
   {
     "game": "hollow",
@@ -1306,7 +1424,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/86/B_Mossy_Vagabond.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mossy_Vagabond.png",
-    "artworkCandidate": "B_Mossy_Vagabond.png"
+    "artworkCandidate": "B_Mossy_Vagabond.png",
+    "description": "A moss-covered creature associated with the Moss Prophet's followers. It inhabits the secluded religious gathering in the Fungal Wastes."
   },
   {
     "game": "hollow",
@@ -1317,7 +1436,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b0/Myla.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Myla.png",
-    "artworkCandidate": "Myla.png"
+    "artworkCandidate": "Myla.png",
+    "description": "A friendly miner near the entrance to Crystal Peak who sings while working. The Infection gradually affects her as the Knight progresses."
   },
   {
     "game": "hollow",
@@ -1328,7 +1448,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Mato.png"
+    "artworkCandidate": "Mato.png",
+    "description": "A Nailmaster residing in the Howling Cliffs who teaches the Cyclone Slash. He also appears alongside Oro in Godhome."
   },
   {
     "game": "hollow",
@@ -1339,7 +1460,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Oro.png"
+    "artworkCandidate": "Oro.png",
+    "description": "A Nailmaster living in Kingdom's Edge who teaches Dash Slash in exchange for Geo. He is one of the brothers trained in Nail Arts."
   },
   {
     "game": "hollow",
@@ -1350,7 +1472,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/75/Nailmaster_Sheo.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Nailmaster_Sheo.png",
-    "artworkCandidate": "Nailmaster_Sheo.png"
+    "artworkCandidate": "Nailmaster_Sheo.png",
+    "description": "A former Nailmaster living in Greenpath who has devoted himself to painting. He teaches Great Slash and appears as Paintmaster Sheo in Godhome."
   },
   {
     "game": "hollow",
@@ -1361,7 +1484,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f6/Nailsmith_2.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Nailsmith_2.png",
-    "artworkCandidate": "Nailsmith_2.png"
+    "artworkCandidate": "Nailsmith_2.png",
+    "description": "A craftsman in the City of Tears who strengthens the Knight's Nail in exchange for Geo and, for later upgrades, Pale Ore."
   },
   {
     "game": "hollow",
@@ -1372,7 +1496,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4e/Nymm.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Nymm.png",
-    "artworkCandidate": "Nymm.png"
+    "artworkCandidate": "Nymm.png",
+    "description": "A friendly musician who appears in Dirtmouth after the Grimm Troupe is banished. He gives the Knight the Carefree Melody charm."
   },
   {
     "game": "hollow",
@@ -1383,7 +1508,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/73/Obble_Attacking.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Obble_Attacking.png",
-    "artworkCandidate": "Obble_Attacking.png"
+    "artworkCandidate": "Obble_Attacking.png",
+    "description": "A round flying insect that spits projectiles while drifting through the air. It appears in Kingdom's Edge and the Colosseum."
   },
   {
     "game": "hollow",
@@ -1394,7 +1520,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A large floating jellyfish-like creature in Fog Canyon. When struck, its explosive core can launch towards the Knight."
   },
   {
     "game": "hollow",
@@ -1405,7 +1532,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6b/B_Pale_Lurker.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Pale_Lurker.png",
-    "artworkCandidate": "B_Pale_Lurker.png"
+    "artworkCandidate": "B_Pale_Lurker.png",
+    "description": "A strange, solitary creature hiding beyond the Colosseum of Fools. It flees through narrow passages while leaving hazards behind and carries a Simple Key."
   },
   {
     "game": "hollow",
@@ -1416,7 +1544,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b4/B_Pilflip.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Pilflip.png",
-    "artworkCandidate": "B_Pilflip.png"
+    "artworkCandidate": "B_Pilflip.png",
+    "description": "An unusual Waterways creature that changes its movement after being struck, exposing a different side of its body."
   },
   {
     "game": "hollow",
@@ -1427,7 +1556,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a8/B_Primal_Aspid.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Primal_Aspid.png",
-    "artworkCandidate": "B_Primal_Aspid.png"
+    "artworkCandidate": "B_Primal_Aspid.png",
+    "description": "A flying Aspid in Kingdom's Edge that fires three projectiles in a spread. Its ranged attacks make it particularly dangerous around platforms."
   },
   {
     "game": "hollow",
@@ -1438,7 +1568,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/cd/Quirrel_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Quirrel_Idle.png",
-    "artworkCandidate": "Quirrel_Idle.png"
+    "artworkCandidate": "Quirrel_Idle.png",
+    "description": "A curious traveller exploring Hallownest who frequently crosses paths with the Knight. His past is connected with Monomon the Teacher."
   },
   {
     "game": "hollow",
@@ -1449,7 +1580,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Lemm_Desk.png"
+    "artworkCandidate": "Lemm_Desk.png",
+    "description": "A scholar and merchant in the City of Tears who purchases Hallownest relics. He shares historical observations when the Knight sells them."
   },
   {
     "game": "hollow",
@@ -1460,7 +1592,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/96/Revek.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Revek.png",
-    "artworkCandidate": "Revek.png"
+    "artworkCandidate": "Revek.png",
+    "description": "The guardian spirit of the Spirits' Glade in the Resting Grounds. He pursues the Knight if the spirits under his protection are disturbed with the Dream Nail."
   },
   {
     "game": "hollow",
@@ -1471,7 +1604,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/39/B_Royal_Retainer-2.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Royal_Retainer-2.png",
-    "artworkCandidate": "B_Royal_Retainer-2.png"
+    "artworkCandidate": "B_Royal_Retainer-2.png",
+    "description": "A servant of the Pale King encountered inside the White Palace. These figures inhabit the palace's dream recreation."
   },
   {
     "game": "hollow",
@@ -1482,7 +1616,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ee/Seer.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Seer.png",
-    "artworkCandidate": "Seer.png"
+    "artworkCandidate": "Seer.png",
+    "description": "An elderly moth in the Resting Grounds who grants the Dream Nail. Collecting Essence earns increasingly powerful rewards from her."
   },
   {
     "game": "hollow",
@@ -1493,7 +1628,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b9/B_Shade.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shade.png",
-    "artworkCandidate": "B_Shade.png"
+    "artworkCandidate": "B_Shade.png",
+    "description": "A manifestation left behind when the Knight dies. Defeating it restores the Knight's lost Geo and damaged Soul capacity."
   },
   {
     "game": "hollow",
@@ -1504,7 +1640,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/B_Shadow_Creeper.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shadow_Creeper.png",
-    "artworkCandidate": "B_Shadow_Creeper.png"
+    "artworkCandidate": "B_Shadow_Creeper.png",
+    "description": "A small dark creature crawling through the lower regions of Hallownest. It moves along the ground and nearby surfaces."
   },
   {
     "game": "hollow",
@@ -1515,7 +1652,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/ba/B_Shardmite.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shardmite.png",
-    "artworkCandidate": "B_Shardmite.png"
+    "artworkCandidate": "B_Shardmite.png",
+    "description": "A small crystal-covered insect that crawls across surfaces in Crystal Peak. Its pointed mineral growths are a contact hazard."
   },
   {
     "game": "hollow",
@@ -1526,7 +1664,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5e/B_Sharp_Baldur.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Sharp_Baldur.png",
-    "artworkCandidate": "B_Sharp_Baldur.png"
+    "artworkCandidate": "B_Sharp_Baldur.png",
+    "description": "A spiked variant of the Baldur used in Colosseum trials. It rolls across the arena and can rebound from walls."
   },
   {
     "game": "hollow",
@@ -1537,7 +1676,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/38/B_Shielded_Fool.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shielded_Fool.png",
-    "artworkCandidate": "B_Shielded_Fool.png"
+    "artworkCandidate": "B_Shielded_Fool.png",
+    "description": "A Colosseum warrior who carries a shield to block frontal attacks. Finding an opening around its defence is important during combat."
   },
   {
     "game": "hollow",
@@ -1548,7 +1688,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/c8/B_Shrumal_Ogre.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shrumal_Ogre.png",
-    "artworkCandidate": "B_Shrumal_Ogre.png"
+    "artworkCandidate": "B_Shrumal_Ogre.png",
+    "description": "A large fungal creature in the Fungal Wastes. It attacks with powerful head strikes and projectiles."
   },
   {
     "game": "hollow",
@@ -1559,7 +1700,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/ce/B_Shrumal_Warrior.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Shrumal_Warrior.png",
-    "artworkCandidate": "B_Shrumal_Warrior.png"
+    "artworkCandidate": "B_Shrumal_Warrior.png",
+    "description": "A fungal warrior that rolls and leaps towards intruders in the Fungal Wastes. Its rounded body allows it to launch itself across the ground."
   },
   {
     "game": "hollow",
@@ -1570,7 +1712,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small mushroom-like creature in the Fungal Wastes. It moves through the region without the stronger attacks of its larger relatives."
   },
   {
     "game": "hollow",
@@ -1581,7 +1724,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A dark remnant of a discarded Vessel encountered in the Abyss. It floats through the air and pursues the Knight."
   },
   {
     "game": "hollow",
@@ -1592,7 +1736,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/03/B_Slobbering_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Slobbering_Husk.png",
-    "artworkCandidate": "B_Slobbering_Husk.png"
+    "artworkCandidate": "B_Slobbering_Husk.png",
+    "description": "An infected husk in the Infected Crossroads that spits Infection towards the Knight. It is more dangerous than its earlier form."
   },
   {
     "game": "hollow",
@@ -1603,7 +1748,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/d9/Sly_Cashier.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Sly_Cashier.png",
-    "artworkCandidate": "Sly_Cashier.png"
+    "artworkCandidate": "Sly_Cashier.png",
+    "description": "A small merchant rescued in the Forgotten Crossroads who opens a shop in Dirtmouth. His past is connected to the Nailmasters and their training."
   },
   {
     "game": "hollow",
@@ -1614,7 +1760,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/38/Snail_Shaman.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Snail_Shaman.png",
-    "artworkCandidate": "Snail_Shaman.png"
+    "artworkCandidate": "Snail_Shaman.png",
+    "description": "A spellcaster living in the Ancestral Mound who teaches the Knight Vengeful Spirit. He asks for help defeating a creature blocking his passage."
   },
   {
     "game": "hollow",
@@ -1625,7 +1772,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b6/B_Soul_Twister.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Soul_Twister.png",
-    "artworkCandidate": "B_Soul_Twister.png"
+    "artworkCandidate": "B_Soul_Twister.png",
+    "description": "A Soul-wielding enemy in the Soul Sanctum that teleports and fires homing projectiles. Its movement reflects the scholars' experiments with Soul."
   },
   {
     "game": "hollow",
@@ -1636,7 +1784,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6c/B_Spiny_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Spiny_Husk.png",
-    "artworkCandidate": "B_Spiny_Husk.png"
+    "artworkCandidate": "B_Spiny_Husk.png",
+    "description": "An infected husk in Queen's Gardens that launches spines when threatened. Its ranged attacks make approaching dangerous."
   },
   {
     "game": "hollow",
@@ -1647,7 +1796,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Joni.png"
+    "artworkCandidate": "Joni.png",
+    "description": "Echoes of deceased beings encountered throughout Hallownest. Many can be spoken to or struck with the Dream Nail to gather Essence."
   },
   {
     "game": "hollow",
@@ -1658,7 +1808,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/72/B_Sporg.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Sporg.png",
-    "artworkCandidate": "B_Sporg.png"
+    "artworkCandidate": "B_Sporg.png",
+    "description": "A small fungus attached to surfaces in the Fungal Wastes. It releases explosive projectiles when the Knight passes nearby."
   },
   {
     "game": "hollow",
@@ -1669,7 +1820,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A flying insect in Greenpath that lunges towards the Knight with its pointed head."
   },
   {
     "game": "hollow",
@@ -1680,7 +1832,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/09/B_Stalking_Devout.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Stalking_Devout.png",
-    "artworkCandidate": "B_Stalking_Devout.png"
+    "artworkCandidate": "B_Stalking_Devout.png",
+    "description": "A large Deepnest predator that protects its face with armoured claws. It opens its guard briefly to deliver a dangerous close-range attack."
   },
   {
     "game": "hollow",
@@ -1691,7 +1844,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/cb/Steel_Soul_Jinn.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Steel_Soul_Jinn.png",
-    "artworkCandidate": "Steel_Soul_Jinn.png"
+    "artworkCandidate": "Steel_Soul_Jinn.png",
+    "description": "A mechanical-looking resident of Dirtmouth who appears in Steel Soul mode instead of Jiji. She exchanges Rancid Eggs for Geo."
   },
   {
     "game": "hollow",
@@ -1702,7 +1856,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b9/B_Sturdy_Fool.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Sturdy_Fool.png",
-    "artworkCandidate": "B_Sturdy_Fool.png"
+    "artworkCandidate": "B_Sturdy_Fool.png",
+    "description": "A Colosseum fighter equipped for close combat. Its movement and attacks are more deliberate than those of ordinary husks."
   },
   {
     "game": "hollow",
@@ -1713,7 +1868,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Hunter.png"
+    "artworkCandidate": "Hunter.png",
+    "description": "A solitary hunter living in Greenpath who gives the Knight the Hunter's Journal. Completing the required journal entries earns his mark."
   },
   {
     "game": "hollow",
@@ -1724,7 +1880,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Traitors_Child_bow.png"
+    "artworkCandidate": "Traitors_Child_bow.png",
+    "description": "The deceased child of the Traitor Lord, whose grave lies in Queen's Gardens. The Grey Mourner asks the Knight to bring a Delicate Flower to this resting place."
   },
   {
     "game": "hollow",
@@ -1735,7 +1892,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/55/Thistlewind.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Thistlewind.png",
-    "artworkCandidate": "Thistlewind.png"
+    "artworkCandidate": "Thistlewind.png",
+    "description": "A spirit in the Spirits' Glade who shares reflections with the Knight. The glade is protected by Revek."
   },
   {
     "game": "hollow",
@@ -1746,7 +1904,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A small insect that crawls along floors, walls and ceilings in the Forgotten Crossroads. Its route can cross the Knight's path unexpectedly."
   },
   {
     "game": "hollow",
@@ -1757,7 +1916,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e3/Tiso_Bench.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Tiso_Bench.png",
-    "artworkCandidate": "Tiso_Bench.png"
+    "artworkCandidate": "Tiso_Bench.png",
+    "description": "A proud warrior who travels through Hallownest in search of worthy combat. His journey leads towards the Colosseum of Fools."
   },
   {
     "game": "hollow",
@@ -1768,7 +1928,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a1/Tuk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Tuk.png",
-    "artworkCandidate": "Tuk.png"
+    "artworkCandidate": "Tuk.png",
+    "description": "A scavenger hidden in the Royal Waterways who sells Rancid Eggs. Her fate differs in Steel Soul mode."
   },
   {
     "game": "hollow",
@@ -1779,7 +1940,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Moth_ghost.png"
+    "artworkCandidate": "Moth_ghost.png",
+    "description": "A nameless moth in the Dream Realm who stands near the Shrine of Believers. Reached via a statue in Spirits' Glade, they comment on the messages within the shrine."
   },
   {
     "game": "hollow",
@@ -1790,7 +1952,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": null
+    "artworkCandidate": null,
+    "description": "A collection of Hallownest's minor characters without official names, including the hot spring bathers and the deceptive inhabitants of Distant Village. Their encounters reveal small details about the kingdom and its inhabitants."
   },
   {
     "game": "hollow",
@@ -1801,7 +1964,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/88/B_Uoma.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Uoma.png",
-    "artworkCandidate": "B_Uoma.png"
+    "artworkCandidate": "B_Uoma.png",
+    "description": "A small floating jellyfish-like creature in Fog Canyon. Unlike the larger Ooma, it lacks the dangerous explosive core."
   },
   {
     "game": "hollow",
@@ -1812,7 +1976,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e2/B_Vengefly.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Vengefly.png",
-    "artworkCandidate": "B_Vengefly.png"
+    "artworkCandidate": "B_Vengefly.png",
+    "description": "A flying insect found in several early areas of Hallownest. It pursues the Knight in quick horizontal charges."
   },
   {
     "game": "hollow",
@@ -1823,7 +1988,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7d/B_Violent_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Violent_Husk.png",
-    "artworkCandidate": "B_Violent_Husk.png"
+    "artworkCandidate": "B_Violent_Husk.png",
+    "description": "An infected husk that rushes the Knight and can explode. It is encountered in the transformed Infected Crossroads."
   },
   {
     "game": "hollow",
@@ -1834,7 +2000,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b3/B_Void_Tendrils.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Void_Tendrils.png",
-    "artworkCandidate": "B_Void_Tendrils.png"
+    "artworkCandidate": "B_Void_Tendrils.png",
+    "description": "Dark extensions of the Void rising from the sea in the Abyss. They attack intruders who enter their reach."
   },
   {
     "game": "hollow",
@@ -1845,7 +2012,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7b/B_Volatile_Gruzzer.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Volatile_Gruzzer.png",
-    "artworkCandidate": "B_Volatile_Gruzzer.png"
+    "artworkCandidate": "B_Volatile_Gruzzer.png",
+    "description": "An infected Gruzzer whose body bursts with Infection when defeated. It appears in the Infected Crossroads."
   },
   {
     "game": "hollow",
@@ -1856,7 +2024,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/1b/B_Volatile_Mosskin.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Volatile_Mosskin.png",
-    "artworkCandidate": "B_Volatile_Mosskin.png"
+    "artworkCandidate": "B_Volatile_Mosskin.png",
+    "description": "An infected Mosskin that releases explosive Infection. It is a more hazardous version of the moss-covered inhabitants of Greenpath."
   },
   {
     "game": "hollow",
@@ -1867,7 +2036,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/90/Volatile_Zoteling.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Volatile_Zoteling.png",
-    "artworkCandidate": "Volatile_Zoteling.png"
+    "artworkCandidate": "Volatile_Zoteling.png",
+    "description": "An explosive Zoteling summoned by Grey Prince Zote and encountered in the Eternal Ordeal. Its detonation threatens the surrounding area."
   },
   {
     "game": "hollow",
@@ -1878,7 +2048,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/53/B_Volt_Twister.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Volt_Twister.png",
-    "artworkCandidate": "B_Volt_Twister.png"
+    "artworkCandidate": "B_Volt_Twister.png",
+    "description": "A Soul Sanctum-associated opponent encountered in the Colosseum. It teleports and creates electrical hazards."
   },
   {
     "game": "hollow",
@@ -1889,7 +2060,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ec/B_Wandering_Husk.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Wandering_Husk.png",
-    "artworkCandidate": "B_Wandering_Husk.png"
+    "artworkCandidate": "B_Wandering_Husk.png",
+    "description": "An infected former inhabitant of Hallownest that wanders through its ruined passages. It attacks when the Knight approaches."
   },
   {
     "game": "hollow",
@@ -1900,7 +2072,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/55/White_Lady_Cut.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:White_Lady_Cut.png",
-    "artworkCandidate": "White_Lady_Cut.png"
+    "artworkCandidate": "White_Lady_Cut.png",
+    "description": "A powerful, root-like higher being and former queen of Hallownest. She resides in Queen's Gardens and gives the Knight a fragment of Kingsoul."
   },
   {
     "game": "hollow",
@@ -1911,7 +2084,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/43/Willoh.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Willoh.png",
-    "artworkCandidate": "Willoh.png"
+    "artworkCandidate": "Willoh.png",
+    "description": "A long-necked creature living in Queen's Station. She feeds on fungus growing above the station's passageways."
   },
   {
     "game": "hollow",
@@ -1922,7 +2096,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/ad/B_Winged_Fool.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Winged_Fool.png",
-    "artworkCandidate": "B_Winged_Fool.png"
+    "artworkCandidate": "B_Winged_Fool.png",
+    "description": "A flying Colosseum combatant that attacks with a weapon from the air. It is especially threatening during platform-based arena waves."
   },
   {
     "game": "hollow",
@@ -1933,7 +2108,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ec/B_Winged_Sentry.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Winged_Sentry.png",
-    "artworkCandidate": "B_Winged_Sentry.png"
+    "artworkCandidate": "B_Winged_Sentry.png",
+    "description": "An airborne guard of the City of Tears. It approaches the Knight and strikes with its weapon."
   },
   {
     "game": "hollow",
@@ -1944,7 +2120,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/0b/Winged_Zoteling.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Winged_Zoteling.png",
-    "artworkCandidate": "Winged_Zoteling.png"
+    "artworkCandidate": "Winged_Zoteling.png",
+    "description": "A small flying creature resembling Zote, summoned during Grey Prince Zote's battle and the Eternal Ordeal."
   },
   {
     "game": "hollow",
@@ -1955,7 +2132,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/56/Wingmould_Open.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Wingmould_Open.png",
-    "artworkCandidate": "Wingmould_Open.png"
+    "artworkCandidate": "Wingmould_Open.png",
+    "description": "A winged construct encountered in the White Palace. Its durable body can be struck with downward Nail attacks to cross gaps."
   },
   {
     "game": "hollow",
@@ -1966,7 +2144,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "B_Zote.png"
+    "artworkCandidate": "B_Zote.png",
+    "description": "A boastful traveller who claims to be a great warrior. His actual combat ability contrasts sharply with his many self-proclaimed achievements."
   },
   {
     "game": "silksong",
@@ -1988,7 +2167,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/fb/B_Aknid.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Aknid.png",
-    "artworkCandidate": "B_Aknid.png"
+    "artworkCandidate": "B_Aknid.png",
+    "description": "A winged creature that feeds on moss and lichen above Bone Bottom. The Haunting causes it to become aggressive and pursue Hornet in short bursts of flight."
   },
   {
     "game": "silksong",
@@ -2010,7 +2190,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/68/B_Alita.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Alita.png",
-    "artworkCandidate": "B_Alita.png"
+    "artworkCandidate": "B_Alita.png",
+    "description": "A leaping hunter from a bygone age, encountered in memory-related content. Its combat is based around agile movement."
   },
   {
     "game": "silksong",
@@ -2021,7 +2202,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4c/Ballow.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Ballow.png",
-    "artworkCandidate": "Ballow.png"
+    "artworkCandidate": "Ballow.png",
+    "description": "A resident of Deep Docks who supplies the Diving Bell Key during The Dark Below objective. His assistance is needed for Hornet's descent."
   },
   {
     "game": "silksong",
@@ -2032,7 +2214,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/2a/B_Barnak.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Barnak.png",
-    "artworkCandidate": "B_Barnak.png"
+    "artworkCandidate": "B_Barnak.png",
+    "description": "A creature found in the Putrified Ducts that can serve as a moving foothold. Hornet uses these creatures to reach the lost Flea Vog."
   },
   {
     "game": "silksong",
@@ -2758,7 +2941,8 @@
     "iconUrl": null,
     "artworkStatus": "missing",
     "artworkSource": null,
-    "artworkCandidate": "Fleamaster_Mooshka.png"
+    "artworkCandidate": "Fleamaster_Mooshka.png",
+    "description": "A group of wandering Fleas whose members become separated throughout Pharloom. Rescuing them reunites the caravan and opens additional rewards."
   },
   {
     "game": "silksong",
@@ -2769,7 +2953,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/08/Fleamaster_Mooshka.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Fleamaster_Mooshka.png",
-    "artworkCandidate": "Fleamaster_Mooshka.png"
+    "artworkCandidate": "Fleamaster_Mooshka.png",
+    "description": "The leader of the Flea Caravan, whose scattered members Hornet helps reunite. Rescuing lost Fleas advances the caravan's journey."
   },
   {
     "game": "silksong",
@@ -2989,7 +3174,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/db/Grindle_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Grindle_Idle.png",
-    "artworkCandidate": "Grindle_Idle.png"
+    "artworkCandidate": "Grindle_Idle.png",
+    "description": "A merchant encountered in Pharloom who sells various supplies, including items otherwise available from Pebb in Act 3."
   },
   {
     "game": "silksong",
@@ -3099,7 +3285,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/10/Huntress_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Huntress_Idle.png",
-    "artworkCandidate": "Huntress_Idle.png"
+    "artworkCandidate": "Huntress_Idle.png",
+    "description": "A resident of the Putrified Ducts associated with a wish. The Key of Apostate can be found west of her location."
   },
   {
     "game": "silksong",
@@ -3121,7 +3308,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8a/Jubilana.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Jubilana.png",
-    "artworkCandidate": "Jubilana.png"
+    "artworkCandidate": "Jubilana.png",
+    "description": "A wandering merchant associated with the Songclave refuge. Completing the relevant wish opens access to her wares, including the White Key."
   },
   {
     "game": "silksong",
@@ -3495,7 +3683,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/36/B_Mossgrub.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Mossgrub.png",
-    "artworkCandidate": "B_Mossgrub.png"
+    "artworkCandidate": "B_Mossgrub.png",
+    "description": "A spiny, fur-covered larva that crawls over walls and floors in Moss Grotto. Disturbing it causes it to move towards Hornet."
   },
   {
     "game": "silksong",
@@ -3572,7 +3761,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e9/Nuu_Idle.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Nuu_Idle.png",
-    "artworkCandidate": "Nuu_Idle.png"
+    "artworkCandidate": "Nuu_Idle.png",
+    "description": "A character found at Halfway Home in Greymoor who takes interest in Hornet's Hunter's Journal. Completing the required entries earns the Hunter's Memento."
   },
   {
     "game": "silksong",
@@ -3605,7 +3795,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/64/B_Pavo.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:B_Pavo.png",
-    "artworkCandidate": "B_Pavo.png"
+    "artworkCandidate": "B_Pavo.png",
+    "description": "A resident of Bellhart who helps with its restoration and awards the Bellhome Key after the Bellhart's Glory wish."
   },
   {
     "game": "silksong",
@@ -3616,7 +3807,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/33/Pebb.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Pebb.png",
-    "artworkCandidate": "Pebb.png"
+    "artworkCandidate": "Pebb.png",
+    "description": "A merchant in Bone Bottom who sells useful early-game supplies, including a Simple Key, a Mask Shard and Craftmetal."
   },
   {
     "game": "silksong",
@@ -4386,7 +4578,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/22/Sprintmaster_Swift.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Sprintmaster_Swift.png",
-    "artworkCandidate": "Sprintmaster_Swift.png"
+    "artworkCandidate": "Sprintmaster_Swift.png",
+    "description": "A racer who challenges Hornet to a series of contests. Winning all four races earns the Sprintmaster Memento."
   },
   {
     "game": "silksong",
@@ -4573,7 +4766,8 @@
     "iconUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/0b/Twelfth_Architect.png",
     "artworkStatus": "specific-reference",
     "artworkSource": "https://hollowknight.wiki/w/File:Twelfth_Architect.png",
-    "artworkCandidate": "Twelfth_Architect.png"
+    "artworkCandidate": "Twelfth_Architect.png",
+    "description": "A character in Cogwork Core who provides tools and architectural services. Hornet can purchase the Architect's Key after collecting enough tools."
   },
   {
     "game": "silksong",

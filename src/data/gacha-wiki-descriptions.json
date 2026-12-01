@@ -1,0 +1,3782 @@
+{
+  "silksong-enemy-beastfly": {
+    "name": "Beastfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are aggressive flies of Pharloom's lowlands that ram prey with their hardbone mask.",
+    "source": {
+      "kind": "wiki",
+      "title": "Beastfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201437",
+      "revision": 201437,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-bloatroach": {
+    "name": "Bloatroach",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are giant, floating relatives of the Muckroach mutated by the Exhaust Organ's smog.",
+    "source": {
+      "kind": "wiki",
+      "title": "Bloatroach",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194478",
+      "revision": 194478,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-brushflit": {
+    "name": "Brushflit",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small flying creatures who live in flocks and flee at the first sign of danger.",
+    "source": {
+      "kind": "wiki",
+      "title": "Brushflit",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201435",
+      "revision": 201435,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-burning-bug": {
+    "name": "Burning Bug",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are vocal, six-legged, hooded fanatics who learnt to call and guide the scorching Wisps in the Wisp Thicket.",
+    "source": {
+      "kind": "wiki",
+      "title": "Burning Bug",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197628",
+      "revision": 197628,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-caranid": {
+    "name": "Caranid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are weak fliers that are common throughout the lowlands of Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Caranid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201391",
+      "revision": 201391,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-bellbearer": {
+    "name": "Choir Bellbearer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the Choir disciple variants of Winged Pilgrim Bellbearers; veiled devouts carrying a brace of gilded bells as weapons.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Bellbearer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199702",
+      "revision": 199702,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-clapper": {
+    "name": "Choir Clapper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are slow, but powerful members of the Choir wielding a mallet and a Silk spool to enchance their attacks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Clapper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200589",
+      "revision": 200589,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-elder": {
+    "name": "Choir Elder",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Elder Pilgrims who have become part of the Choir, positioning themselves above their enemies to crush them.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Elder",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197650",
+      "revision": 197650,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-flyer": {
+    "name": "Choir Flyer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Winged Pilgrims that have become part of the Choir.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Flyer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199421",
+      "revision": 199421,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-hornhead": {
+    "name": "Choir Hornhead",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are full-grown members of the Choir bearing three horns.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Hornhead",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199419",
+      "revision": 199419,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choir-pouncer": {
+    "name": "Choir Pouncer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Pilgrim Pouncers who have become part of the Choir, bearing a cleaner, decorated white robe.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choir Pouncer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199416",
+      "revision": 199416,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-choristor": {
+    "name": "Choristor",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are disciples of the Choir, cowled behind white veils and proficient in using their pins with Silk.",
+    "source": {
+      "kind": "wiki",
+      "title": "Choristor",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200587",
+      "revision": 200587,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-clawmaiden": {
+    "name": "Clawmaiden",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are basic automatons of the Citadel veiled in a pointed white cloth capable of stealing Silk from nearby sources.",
+    "source": {
+      "kind": "wiki",
+      "title": "Clawmaiden",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200837",
+      "revision": 200837,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cloverstag": {
+    "name": "Cloverstag",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are placid natives of Verdania, with their hide closely mimicking the flora of the land.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cloverstag",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195264",
+      "revision": 195264,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-choirbug": {
+    "name": "Cogwork Choirbug",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are finely forged automatons that work tirelessly to maintain the Cogwork Core.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Choirbug",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201085",
+      "revision": 201085,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-clapper": {
+    "name": "Cogwork Clapper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are rare automatons intended to perform the ringing of bells and cymbals deep within the Cogwork Core.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Clapper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199427",
+      "revision": 199427,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-cleanser": {
+    "name": "Cogwork Cleanser",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are stubby automatons forged to maintain the Cogwork Core and purge infestations.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Cleanser",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199429",
+      "revision": 199429,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-crawler": {
+    "name": "Cogwork Crawler",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small automatons with long retractable pins on their backs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Crawler",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194911",
+      "revision": 194911,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-defender": {
+    "name": "Cogwork Defender",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are tall automatons wielding a shield and poke-pin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Defender",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199428",
+      "revision": 199428,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-hauler": {
+    "name": "Cogwork Hauler",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small automaton Underworkers born and built to carry loads of dangerous flintflame.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Hauler",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200076",
+      "revision": 200076,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-spine": {
+    "name": "Cogwork Spine",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged automatons able to extend spikes in a circular field.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Spine",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200561",
+      "revision": 200561,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogwork-underfly": {
+    "name": "Cogwork Underfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small automaton Underworkers built to work in the scorching heat of the Cauldron.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Underfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194458",
+      "revision": 194458,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cogworker": {
+    "name": "Cogworker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flighted automatons responsible for repairing and extending the Cogwork Core in the Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogworker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194839",
+      "revision": 194839,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-conchfly": {
+    "name": "Conchfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small bugs that craft shells of sharpened coral to drill through their prey.",
+    "source": {
+      "kind": "wiki",
+      "title": "Conchfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194685",
+      "revision": 194685,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-coral-furm": {
+    "name": "Coral Furm",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are dark-furred bugs that protect themselves with spiked coral nuts.",
+    "source": {
+      "kind": "wiki",
+      "title": "Coral Furm",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200651",
+      "revision": 200651,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-corrcrust-karaka": {
+    "name": "Corrcrust Karaka",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are members of the Order of Karak with head and shoulders covered in crust-growth, which they use to shoot out orange bubbles.",
+    "source": {
+      "kind": "wiki",
+      "title": "Corrcrust Karaka",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194767",
+      "revision": 194767,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-covetous-pilgrim": {
+    "name": "Covetous Pilgrim",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are strong pilgrims holding an abundance of strung up Rosaries that they use as a whip.",
+    "source": {
+      "kind": "wiki",
+      "title": "Covetous Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200585",
+      "revision": 200585,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-craggler": {
+    "name": "Craggler",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "It is a large grown Cragglite able to spew searing acid held within its shell.",
+    "source": {
+      "kind": "wiki",
+      "title": "Craggler",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200170",
+      "revision": 200170,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-cragglite": {
+    "name": "Cragglite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are infant forms of the Craggler that appear once it has been defeated.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cragglite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199763",
+      "revision": 199763,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-craw": {
+    "name": "Craw",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are scavenging members of the Craws, roosting high in caverns and preying on passing pilgrims.",
+    "source": {
+      "kind": "wiki",
+      "title": "Craw",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194588",
+      "revision": 194588,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-craw-juror": {
+    "name": "Craw Juror",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Craw scavengers with pelts dyed black, to mourn Pharloom's collapse.",
+    "source": {
+      "kind": "wiki",
+      "title": "Craw Juror",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194867",
+      "revision": 194867,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-crustcrag": {
+    "name": "Crustcrag",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are giant Crustcrawlers that have been bred to immense size by the Citadel's Memorium.",
+    "source": {
+      "kind": "wiki",
+      "title": "Crustcrag",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193397",
+      "revision": 193397,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-crustcrawler": {
+    "name": "Crustcrawler",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are soft-shelled scramblers encased in coral, mimicking their tower's matching crust to survive.",
+    "source": {
+      "kind": "wiki",
+      "title": "Crustcrawler",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197006",
+      "revision": 197006,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-deep-diver": {
+    "name": "Deep Diver",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are bulky, bell-clad workers found throughout the lower depths of the Deep Docks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Deep Diver",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193693",
+      "revision": 193693,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-drapefly": {
+    "name": "Drapefly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are erratic, flying pests that roost in the curtains and rags that litter the dilapidated Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Drapefly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194824",
+      "revision": 194824,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-drapelord": {
+    "name": "Drapelord",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Drapeflies that have grown larger by eating plenty and living longer than their smaller kin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Drapelord",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201031",
+      "revision": 201031,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-drapemite": {
+    "name": "Drapemite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are crawlers covered in cloth that nest in rags and sheets that litter the dilapidated Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Drapemite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194818",
+      "revision": 194818,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-dreg-catcher": {
+    "name": "Dreg Catcher",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Moorbugs charged to catch dregs of Silk that fall from the Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Dreg Catcher",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199444",
+      "revision": 199444,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-dreg-husk": {
+    "name": "Dreg Husk",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are corpses possessed by Silk dregs that lash out with the sharp pins caught inside their thread.",
+    "source": {
+      "kind": "wiki",
+      "title": "Dreg Husk",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194263",
+      "revision": 194263,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-dregwheel": {
+    "name": "Dregwheel",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small, silk-possessed bugs whose bodies stretch to form crude wheels.",
+    "source": {
+      "kind": "wiki",
+      "title": "Dregwheel",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194264",
+      "revision": 194264,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-driftlin": {
+    "name": "Driftlin",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They reside on Mount Fay, where their downy wings and cowl allow them to resist freezing temperatures.",
+    "source": {
+      "kind": "wiki",
+      "title": "Driftlin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198438",
+      "revision": 198438,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-driznarga": {
+    "name": "Driznarga",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Driznargas behave very similiarly to Driznits, burrowing out of ceilings when Hornet gets near and firing off their coral-fused masks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Driznarga",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199685",
+      "revision": 199685,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-driznit": {
+    "name": "Driznit",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small winged creatures with a sharp coral mask that doubles as a weapon.",
+    "source": {
+      "kind": "wiki",
+      "title": "Driznit",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199684",
+      "revision": 199684,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-ductsucker": {
+    "name": "Ductsucker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are large creatures sustained by the thick slime that coats their caves.",
+    "source": {
+      "kind": "wiki",
+      "title": "Ductsucker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201153",
+      "revision": 201153,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-elder-pilgrim": {
+    "name": "Elder Pilgrim",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are older pilgrims consumed by the Haunting who use their solid frame to crush others.",
+    "source": {
+      "kind": "wiki",
+      "title": "Elder Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198296",
+      "revision": 198296,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-envoy": {
+    "name": "Envoy",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are leaders of the Choir often found guiding other choirbugs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Envoy",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199409",
+      "revision": 199409,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-escalion": {
+    "name": "Escalion",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged Verdanian warriors able to launch pointed pinions from their forelimbs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Escalion",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193897",
+      "revision": 193897,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-fertid": {
+    "name": "Fertid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are skittish, defenceless creatures that mimic stalks of grass to survive.",
+    "source": {
+      "kind": "wiki",
+      "title": "Fertid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201432",
+      "revision": 201432,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-flapping-fertid": {
+    "name": "Flapping Fertid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are docile bugs with bulbous bodies and wings that mimic the grasses of the Far Fields.",
+    "source": {
+      "kind": "wiki",
+      "title": "Flapping Fertid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201433",
+      "revision": 201433,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-flintbeetle": {
+    "name": "Flintbeetle",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are rare beetles who hold a Flintgem on their shell required for the Volatile Flintbeetles Wish.",
+    "source": {
+      "kind": "wiki",
+      "title": "Flintbeetle",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200490",
+      "revision": 200490,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-flintflame-flyer": {
+    "name": "Flintflame Flyer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are workers of the Deep Docks that throw highly explosive flintflame.",
+    "source": {
+      "kind": "wiki",
+      "title": "Flintflame Flyer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193691",
+      "revision": 193691,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-flintstone-flyer": {
+    "name": "Flintstone Flyer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged workers of the Deep Docks that throw Flintstone at intruders.",
+    "source": {
+      "kind": "wiki",
+      "title": "Flintstone Flyer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200478",
+      "revision": 200478,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-fluttermite": {
+    "name": "Fluttermite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are airborne pests who are less common than their grounded siblings, the Mites.",
+    "source": {
+      "kind": "wiki",
+      "title": "Fluttermite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200289",
+      "revision": 200289,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-freshfly": {
+    "name": "Freshfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the freshly-hatched young of the Broodmother, who are still soft and blind but will grow up to be the jailers in the Slab.",
+    "source": {
+      "kind": "wiki",
+      "title": "Freshfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199634",
+      "revision": 199634,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-furm": {
+    "name": "Furm",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are burrowers that nest in the Bellvein and use hard bells to protect their soft body.",
+    "source": {
+      "kind": "wiki",
+      "title": "Furm",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193798",
+      "revision": 193798,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-gahlia": {
+    "name": "Gahlia",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are floral foes with mask-like cores that they thrust forward to bludgeon unwary bugs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Gahlia",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197233",
+      "revision": 197233,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-gargant-gloom": {
+    "name": "Gargant Gloom",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are massive, eight-legged beasts that carry the Void within their shells and can weaponise it.",
+    "source": {
+      "kind": "wiki",
+      "title": "Gargant Gloom",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196666",
+      "revision": 196666,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-garpid": {
+    "name": "Garpid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are sightless burrowing bugs found in the Border Caves.",
+    "source": {
+      "kind": "wiki",
+      "title": "Garpid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199539",
+      "revision": 199539,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-giant-drapemite": {
+    "name": "Giant Drapemite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are fully-grown Drapemites garbed in old curtains.",
+    "source": {
+      "kind": "wiki",
+      "title": "Giant Drapemite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200166",
+      "revision": 200166,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-gloomsac": {
+    "name": "Gloomsac",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small, flying creatures native to the Abyss able to suck nutrients out of their prey.",
+    "source": {
+      "kind": "wiki",
+      "title": "Gloomsac",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198353",
+      "revision": 198353,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-grand-reed": {
+    "name": "Grand Reed",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are tall, six-limbed Reeds trained beyond their smaller fellows, wielding a large bow and a spool of Silk.",
+    "source": {
+      "kind": "wiki",
+      "title": "Grand Reed",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200869",
+      "revision": 200869,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-grom": {
+    "name": "Grom",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are adult Gromlings that ceaselessly burrow through bone and rock in aligned groups.",
+    "source": {
+      "kind": "wiki",
+      "title": "Grom",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198893",
+      "revision": 198893,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-gromling": {
+    "name": "Gromling",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are young Groms that ambush intruders within their domain and quickly retreat underground when attacked.",
+    "source": {
+      "kind": "wiki",
+      "title": "Gromling",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200168",
+      "revision": 200168,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-guardfly": {
+    "name": "Guardfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are starved jailers of the Slab bearing a hooked longpin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Guardfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199158",
+      "revision": 199158,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-hardbone-elder": {
+    "name": "Hardbone Elder",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are larger, more powerful Hardbone Hoppers that violently protect their smaller kin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Hardbone Elder",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201426",
+      "revision": 201426,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-hardbone-hopper": {
+    "name": "Hardbone Hopper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are grazing creatures with sharp senses who are not overcome with aggression despite being haunted.",
+    "source": {
+      "kind": "wiki",
+      "title": "Hardbone Hopper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201425",
+      "revision": 201425,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-hoker": {
+    "name": "Hoker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are spine-shooting drifters of Pharloom's lowlands who have fleecy down and a mask.",
+    "source": {
+      "kind": "wiki",
+      "title": "Hoker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194479",
+      "revision": 194479,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-imoba": {
+    "name": "Imoba",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are drifting bugs that are accustomed to their calm environment and react little to threats.",
+    "source": {
+      "kind": "wiki",
+      "title": "Imoba",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196465",
+      "revision": 196465,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-judge": {
+    "name": "Judge",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are adult Squirrms wielding a cymbal and mallet to judge pilgrims on their journey to the Citadel, killing any they deem impure.",
+    "source": {
+      "kind": "wiki",
+      "title": "Judge",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200491",
+      "revision": 200491,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-kai": {
+    "name": "Kai",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are plump floaters that once teemed around the Coral Tower in immense numbers.",
+    "source": {
+      "kind": "wiki",
+      "title": "Kai",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198551",
+      "revision": 198551,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-kakri": {
+    "name": "Kakri",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Dexterous flying scouts wielding blades, they are members of the Order of Karak, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Kakri",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198552",
+      "revision": 198552,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-karak-gor": {
+    "name": "Karak Gor",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Karak Gors cannot walk and can only move via their attacks below:",
+    "source": {
+      "kind": "wiki",
+      "title": "Karak Gor",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200584",
+      "revision": 200584,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-karaka": {
+    "name": "Karaka",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are members of the Order of Karak, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Karaka",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198554",
+      "revision": 198554,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-kilik": {
+    "name": "Kilik",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small bony bugs favouring dark tunnels, capable of expanding their spiked carapace to defend themselves from predators.",
+    "source": {
+      "kind": "wiki",
+      "title": "Kilik",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198555",
+      "revision": 198555,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-kindanir": {
+    "name": "Kindanir",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are Verdanian children who defend their lands from birth.",
+    "source": {
+      "kind": "wiki",
+      "title": "Kindanir",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198482",
+      "revision": 198482,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-lampbearer": {
+    "name": "Lampbearer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are disciples of the Whispering Vaults, tasked to navigate its dark spaces with their lamps to retrieve old scrolls.",
+    "source": {
+      "kind": "wiki",
+      "title": "Lampbearer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197003",
+      "revision": 197003,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-last-claw": {
+    "name": "Last Claw",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They were Skarr who were the last line of defence for Skarrsinger Karmelita, and are only found as enemies in her memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Last Claw",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194288",
+      "revision": 194288,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-lavalarga": {
+    "name": "Lavalarga",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the fully grown form of Lavalugs, capable of expelling a huge amount of burning fluid from their backs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Lavalarga",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200243",
+      "revision": 200243,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-lavalug": {
+    "name": "Lavalug",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small molluscs that spray burning fluid in self-defence.",
+    "source": {
+      "kind": "wiki",
+      "title": "Lavalug",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200244",
+      "revision": 200244,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-leaf-glider": {
+    "name": "Leaf Glider",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are light winged flyers that live in flocks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Leaf Glider",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201082",
+      "revision": 201082,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-leaf-roller": {
+    "name": "Leaf Roller",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are pointed bugs from Verdania that pose as plant life.",
+    "source": {
+      "kind": "wiki",
+      "title": "Leaf Roller",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195263",
+      "revision": 195263,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-maestro": {
+    "name": "Maestro",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are commanders of the Choir, able to summon Cogflies with their batons.",
+    "source": {
+      "kind": "wiki",
+      "title": "Maestro",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199424",
+      "revision": 199424,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-marrowmaw": {
+    "name": "Marrowmaw",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are giant, bulkier variants of Mawlings, able to crush smaller creatures with their ridged hide.",
+    "source": {
+      "kind": "wiki",
+      "title": "Marrowmaw",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=192585",
+      "revision": 192585,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-massive-mossgrub": {
+    "name": "Massive Mossgrub",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are overgrown Mossgrubs, bred by the Memorium to an unnatural size.",
+    "source": {
+      "kind": "wiki",
+      "title": "Massive Mossgrub",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195752",
+      "revision": 195752,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mawling": {
+    "name": "Mawling",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the younger form of Marrowmaws, capable of rolling themselves around surfaces.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mawling",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193439",
+      "revision": 193439,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-memoria": {
+    "name": "Memoria",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are learned disciples of the Choir who were charged to maintain the Memorium in the Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Memoria",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199405",
+      "revision": 199405,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-minister": {
+    "name": "Minister",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged, high ranked disciples of the Choir made aggressive by the Haunting.",
+    "source": {
+      "kind": "wiki",
+      "title": "Minister",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199423",
+      "revision": 199423,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-miremite": {
+    "name": "Miremite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small, crawling bugs with a bulbous green abdomen.",
+    "source": {
+      "kind": "wiki",
+      "title": "Miremite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200610",
+      "revision": 200610,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mite": {
+    "name": "Mite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are pests that are common in the dark corners of Greymoor.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195785",
+      "revision": 195785,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mitemother": {
+    "name": "Mitemother",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are female Mites that have grown especially large and powerful with age.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mitemother",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198548",
+      "revision": 198548,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mnemonid": {
+    "name": "Mnemonid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flying creatures able to reform after being destroyed, because the coldshard they are formed from remembers its former shape.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mnemonid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197041",
+      "revision": 197041,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mnemonord": {
+    "name": "Mnemonord",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are a larger form of Mnemonid, barely able to move due to their weight.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mnemonord",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196157",
+      "revision": 196157,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mortician": {
+    "name": "Mortician",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are altered servants of the Citadel's Whiteward that wield gigantic pairs of scissors.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mortician",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200782",
+      "revision": 200782,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mossmir": {
+    "name": "Mossmir",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the juvenile forms of the Moss Mothers, capable of defending themselves with their stingers despite being soft and clumsy.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mossmir",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196491",
+      "revision": 196491,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-mothleaf-lagnia": {
+    "name": "Mothleaf Lagnia",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are floating bugs that disguise themselves as plants to avoid danger.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mothleaf Lagnia",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194468",
+      "revision": 194468,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-muckmaggot": {
+    "name": "Muckmaggot",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the larval form of the Muckroach living in infested waters, able to cling to Hornet's shell and drain her Silk.",
+    "source": {
+      "kind": "wiki",
+      "title": "Muckmaggot",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200991",
+      "revision": 200991,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-muckroach": {
+    "name": "Muckroach",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are crawling pack bugs, once bred in cages to feed the residents of Greymoor.",
+    "source": {
+      "kind": "wiki",
+      "title": "Muckroach",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196978",
+      "revision": 196978,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-nuphar": {
+    "name": "Nuphar",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are predatory plants from Verdania, with their jaw shaped to resemble a lily pad.",
+    "source": {
+      "kind": "wiki",
+      "title": "Nuphar",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201046",
+      "revision": 201046,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-overgrown-pilgrim": {
+    "name": "Overgrown Pilgrim",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are aged pilgrims capable of spitting moss from within their stomachs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Overgrown Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193488",
+      "revision": 193488,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pendra": {
+    "name": "Pendra",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flighty masked insects from Verdania that live beside still waters.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pendra",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195260",
+      "revision": 195260,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pendragor": {
+    "name": "Pendragor",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are heavy insects from Verdania that live near large bodies of water.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pendragor",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195261",
+      "revision": 195261,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-penitent": {
+    "name": "Penitent",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are prisoners in the Slab who are serving their sentence for sin committed within the Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Penitent",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198516",
+      "revision": 198516,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-phacia": {
+    "name": "Phacia",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are white drifting bugs that disguise themselves as flowers and disperse pollen clouds.",
+    "source": {
+      "kind": "wiki",
+      "title": "Phacia",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200961",
+      "revision": 200961,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pharlid": {
+    "name": "Pharlid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small arachnids driven by instinct which are found throughout Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pharlid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194927",
+      "revision": 194927,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pharlid-diver": {
+    "name": "Pharlid Diver",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are arachnids that nestle within dark holes in the cavern roofs and pounce on prey from above.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pharlid Diver",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198334",
+      "revision": 198334,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-bellbearer": {
+    "name": "Pilgrim Bellbearer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Pilgrim Bellbearers are ranged Pilgrim enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Bellbearer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199700",
+      "revision": 199700,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-groveller": {
+    "name": "Pilgrim Groveller",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are pilgrims that have been taken by the Haunting, capable of little more than prayer and aggression.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Groveller",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201431",
+      "revision": 201431,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-guide": {
+    "name": "Pilgrim Guide",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are old pilgrims who carry a heavy iron bell staff, once the leaders of climbing troupes before becoming Haunted.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Guide",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193682",
+      "revision": 193682,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-hiker": {
+    "name": "Pilgrim Hiker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are hard-shelled bugs who use climber's pins as a weapon.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Hiker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200594",
+      "revision": 200594,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-hornfly": {
+    "name": "Pilgrim Hornfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Pilgrim Hornflies are Pilgrim enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Hornfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201441",
+      "revision": 201441,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-hulk": {
+    "name": "Pilgrim Hulk",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Pilgrim Hulks are rarer, larger Pilgrim Enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Hulk",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201442",
+      "revision": 201442,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pilgrim-pouncer": {
+    "name": "Pilgrim Pouncer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are agile pilgrims with a softer shell than most, their higher functions lost to the Haunting.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Pouncer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201424",
+      "revision": 201424,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-plasmid": {
+    "name": "Plasmid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the plasmified form of Gromlings, displaying a potent regenerative ability.",
+    "source": {
+      "kind": "wiki",
+      "title": "Plasmid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199250",
+      "revision": 199250,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-plasmidas": {
+    "name": "Plasmidas",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the plasmified form of Groms that have become fused to the ceiling and are no longer able to move freely.",
+    "source": {
+      "kind": "wiki",
+      "title": "Plasmidas",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199211",
+      "revision": 199211,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pokenabbin": {
+    "name": "Pokenabbin",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flying creatures with coral masks and hard proboscises.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pokenabbin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200599",
+      "revision": 200599,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pollenica": {
+    "name": "Pollenica",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are stationary floral foes that instinctively react to movement by spitting bursting pollen pellets.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pollenica",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197231",
+      "revision": 197231,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pond-skipper": {
+    "name": "Pond Skipper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are dark-bodied bugs that skim across the surface of the water on all fours.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pond Skipper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199800",
+      "revision": 199800,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-pondcatcher": {
+    "name": "Pondcatcher",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are hunters wearing a hood and wielding a longpin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pondcatcher",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200963",
+      "revision": 200963,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-puny-penitent": {
+    "name": "Puny Penitent",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Puny Penitents start off bound in chains, but break out of them once Hornet comes near.",
+    "source": {
+      "kind": "wiki",
+      "title": "Puny Penitent",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=190871",
+      "revision": 190871,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-reed": {
+    "name": "Reed",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are disciples of the Choir, charged to maintain its perfect order with their sharp pins.",
+    "source": {
+      "kind": "wiki",
+      "title": "Reed",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199417",
+      "revision": 199417,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-rhinogrund": {
+    "name": "Rhinogrund",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Only 3 Rhinogrunds exist in the game, and none of them respawn once killed.",
+    "source": {
+      "kind": "wiki",
+      "title": "Rhinogrund",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201440",
+      "revision": 201440,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-roachcatcher": {
+    "name": "Roachcatcher",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are round, flying Roach Tenders in tattered hoods, wielding spiked bolas.",
+    "source": {
+      "kind": "wiki",
+      "title": "Roachcatcher",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199631",
+      "revision": 199631,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-roachfeeder": {
+    "name": "Roachfeeder",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are thin-necked, hooded Roach Tenders wielding a short double blade.",
+    "source": {
+      "kind": "wiki",
+      "title": "Roachfeeder",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200560",
+      "revision": 200560,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-roachkeeper": {
+    "name": "Roachkeeper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are bulky, hooded Roach Tenders wearing spiked headgear and wielding large chains.",
+    "source": {
+      "kind": "wiki",
+      "title": "Roachkeeper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200165",
+      "revision": 200165,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-roachserver": {
+    "name": "Roachserver",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are brutish Roach Tenders of the Sinner's Road responsible for dicing up Muckroaches.",
+    "source": {
+      "kind": "wiki",
+      "title": "Roachserver",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196600",
+      "revision": 196600,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-sandcarver": {
+    "name": "Sandcarver",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are aggressive shell plated worms that live beneath pools of shifting sand, bursting forth when movement is sensed nearby.",
+    "source": {
+      "kind": "wiki",
+      "title": "Sandcarver",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201197",
+      "revision": 201197,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-scabfly": {
+    "name": "Scabfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are sticky young jailer flies, born and grown in service to the Slab.",
+    "source": {
+      "kind": "wiki",
+      "title": "Scabfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196580",
+      "revision": 196580,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-scrollreader": {
+    "name": "Scrollreader",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are gilded servants of the Whispering Vaults who were born to read and recall scrolls of prayer.",
+    "source": {
+      "kind": "wiki",
+      "title": "Scrollreader",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200971",
+      "revision": 200971,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-servitor-boran": {
+    "name": "Servitor Boran",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Servitors Boran always start deactivated, but light up and begin their confused assault once Hornet gets near.",
+    "source": {
+      "kind": "wiki",
+      "title": "Servitor Boran",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199636",
+      "revision": 199636,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-servitor-ignim": {
+    "name": "Servitor Ignim",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small constructs built by the Weavers, brought to life by Silk runes threaded within them.",
+    "source": {
+      "kind": "wiki",
+      "title": "Servitor Ignim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195159",
+      "revision": 195159,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-shadow-charger": {
+    "name": "Shadow Charger",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the bulkier variants of the Shadow Creepers found deeper within the Abyss beneath Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Shadow Charger",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200252",
+      "revision": 200252,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-shadow-creeper": {
+    "name": "Shadow Creeper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Shadow Creepers are returning enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Shadow Creeper (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200097",
+      "revision": 200097,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-shardillard": {
+    "name": "Shardillard",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flying creatures that disguise themselves as fossils.",
+    "source": {
+      "kind": "wiki",
+      "title": "Shardillard",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201430",
+      "revision": 201430,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-shellwood-gnat": {
+    "name": "Shellwood Gnat",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are tiny, green flying bugs encased in dark Shellwood, with a flying and a crawling variant.",
+    "source": {
+      "kind": "wiki",
+      "title": "Shellwood Gnat",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193790",
+      "revision": 193790,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-silk-snipper": {
+    "name": "Silk Snipper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are scissor-wielding Moorbugs who are charged to cut and spool fallen dregs of Silk for return to the Citadel.",
+    "source": {
+      "kind": "wiki",
+      "title": "Silk Snipper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196790",
+      "revision": 196790,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skarr-scout": {
+    "name": "Skarr Scout",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are young members of the Skarr who sit along the outskirts or join in bands to fight.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skarr Scout",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201434",
+      "revision": 201434,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skarr-stalker": {
+    "name": "Skarr Stalker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are skilled Skarr hunters, wielding a bone blade and helmet.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skarr Stalker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201428",
+      "revision": 201428,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skarrgard": {
+    "name": "Skarrgard",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Bulky defenders of the Skarr's stores and passages, they attack with ferocious might.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skarrgard",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201427",
+      "revision": 201427,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skarrlid": {
+    "name": "Skarrlid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small Skarr that work as finders and foragers for the warriors of their tribe.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skarrlid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198074",
+      "revision": 198074,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skarrwing": {
+    "name": "Skarrwing",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are flying Skarr that hang on ceilings and wait to ambush intruders.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skarrwing",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194607",
+      "revision": 194607,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skrill": {
+    "name": "Skrill",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are skittish, roach-like bugs found solely on the surface of Pharloom, where they remain unaffected by the Haunting.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skrill",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200489",
+      "revision": 200489,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skull-brute": {
+    "name": "Skull Brute",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are large Skull Scuttlers that use huge, horned skulls, charging at intruders to protect their territory and smaller kin.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skull Brute",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194138",
+      "revision": 194138,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skull-scuttler": {
+    "name": "Skull Scuttler",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small, soft bugs using the skulls of the Marrow as protection and disguise.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skull Scuttler",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195755",
+      "revision": 195755,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-skullwing": {
+    "name": "Skullwing",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are airborne relatives of the Skull Scuttlers, only found in the Marrow's deepest and hottest caves.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skullwing",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195756",
+      "revision": 195756,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-slubberlug": {
+    "name": "Slubberlug",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the adolescent form of the Muckroach.",
+    "source": {
+      "kind": "wiki",
+      "title": "Slubberlug",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198236",
+      "revision": 198236,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-smelt-shoveller": {
+    "name": "Smelt Shoveller",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the Dock Workers found shovelling Flintstone.",
+    "source": {
+      "kind": "wiki",
+      "title": "Smelt Shoveller",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201086",
+      "revision": 201086,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-smokerock-sifter": {
+    "name": "Smokerock Sifter",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are short workers of the Deep Docks tasked to sift smokerock with their cymbals.",
+    "source": {
+      "kind": "wiki",
+      "title": "Smokerock Sifter",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193716",
+      "revision": 193716,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-snitchfly": {
+    "name": "Snitchfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Members of the Snitchbug species, they are looters almost always found in pairs all over Pharloom, who prioritise stealing Rosaries from Hornet over fighting her.",
+    "source": {
+      "kind": "wiki",
+      "title": "Snitchfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200400",
+      "revision": 200400,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-spear-skarr": {
+    "name": "Spear Skarr",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged Skarr hunters in bone armour, wielding bone lances.",
+    "source": {
+      "kind": "wiki",
+      "title": "Spear Skarr",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201429",
+      "revision": 201429,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-spinebeak-kai": {
+    "name": "Spinebeak Kai",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are plump floaters with sharp beaks, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Spinebeak Kai",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198557",
+      "revision": 198557,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-spit-squit": {
+    "name": "Spit Squit",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are dexterous Squits adapted to the toxic environment of the Putrified Ducts and able to spit gobs of sizzling bile.",
+    "source": {
+      "kind": "wiki",
+      "title": "Spit Squit",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198480",
+      "revision": 198480,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-splinter": {
+    "name": "Splinter",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are members of the Splinter Tribe that can stay still for long periods but move swiftly once disturbed.",
+    "source": {
+      "kind": "wiki",
+      "title": "Splinter",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200969",
+      "revision": 200969,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-splinterbark": {
+    "name": "Splinterbark",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are winged Splinters with bulging eyes, large arms, and a flaky shell.",
+    "source": {
+      "kind": "wiki",
+      "title": "Splinterbark",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200962",
+      "revision": 200962,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-splinterhorn": {
+    "name": "Splinterhorn",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are members of the Splinter Tribe with retractable horns atop their heads.",
+    "source": {
+      "kind": "wiki",
+      "title": "Splinterhorn",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200970",
+      "revision": 200970,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-squatcraw": {
+    "name": "Squatcraw",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are short, rounded crawbugs with hood-like wings, wielding short pins as throwing weapons.",
+    "source": {
+      "kind": "wiki",
+      "title": "Squatcraw",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195589",
+      "revision": 195589,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-squatcraw-juror": {
+    "name": "Squatcraw Juror",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are stout, elder crawbugs who eagerly serve the Court of Craws.",
+    "source": {
+      "kind": "wiki",
+      "title": "Squatcraw Juror",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194596",
+      "revision": 194596,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-squirrm": {
+    "name": "Squirrm",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the larval form of the Judges of the Blasted Steps, chosen by the Citadel to prevent sinners from entering the city.",
+    "source": {
+      "kind": "wiki",
+      "title": "Squirrm",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=192837",
+      "revision": 192837,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-steelspine-kai": {
+    "name": "Steelspine Kai",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are plump floaters able to extend sharp spikes from within their bodies, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Steelspine Kai",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198556",
+      "revision": 198556,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-stilkin": {
+    "name": "Stilkin",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are members of the Stilkin Tribe who hunt with darts fashioned from stake and bile.",
+    "source": {
+      "kind": "wiki",
+      "title": "Stilkin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193378",
+      "revision": 193378,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-stilkin-trapper": {
+    "name": "Stilkin Trapper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are trap setting members of the Stilkin who carry a pouch of sharpened long-stakes.",
+    "source": {
+      "kind": "wiki",
+      "title": "Stilkin Trapper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199633",
+      "revision": 199633,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-surgeon": {
+    "name": "Surgeon",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are physicians of the Whiteward, responsible for operations and modifications on the Citadel's bugs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Surgeon",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200780",
+      "revision": 200780,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-swamp-squit": {
+    "name": "Swamp Squit",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are plentiful Squits with sharp proboscises and bellies full of bile.",
+    "source": {
+      "kind": "wiki",
+      "title": "Swamp Squit",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200611",
+      "revision": 200611,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-tallcraw": {
+    "name": "Tallcraw",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are lanky, pin-wielding crawbugs with shawl-like wings.",
+    "source": {
+      "kind": "wiki",
+      "title": "Tallcraw",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194602",
+      "revision": 194602,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-tallcraw-juror": {
+    "name": "Tallcraw Juror",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are lanky, elder crawbugs who summon Hornet in service of a sacred ceremony.",
+    "source": {
+      "kind": "wiki",
+      "title": "Tallcraw Juror",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194605",
+      "revision": 194605,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-tarmite": {
+    "name": "Tarmite",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are small, winged bone mites capable of spitting scorching tar at their prey.",
+    "source": {
+      "kind": "wiki",
+      "title": "Tarmite",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201439",
+      "revision": 201439,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-thread-raker": {
+    "name": "Thread Raker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are tall Moorbugs, charged to pile Silk dregs with their rakes to prepare them for respooling by Silk Snippers.",
+    "source": {
+      "kind": "wiki",
+      "title": "Thread Raker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198363",
+      "revision": 198363,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-undercrank": {
+    "name": "Undercrank",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are heavy, hard-shelled Underworkers who have risen above the other workers, tasked with repairing the Underworks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Undercrank",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195550",
+      "revision": 195550,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-underloft": {
+    "name": "Underloft",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are sickly Underworkers, bearing two twistpins that were once tools of repair but now serve as spun projectiles.",
+    "source": {
+      "kind": "wiki",
+      "title": "Underloft",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195800",
+      "revision": 195800,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-underpoke": {
+    "name": "Underpoke",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are extremely drained Underworkers, only kept alive beyond their mortal limits by the Haunting.",
+    "source": {
+      "kind": "wiki",
+      "title": "Underpoke",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195870",
+      "revision": 195870,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-underscrub": {
+    "name": "Underscrub",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the Underworker variant of Pilgrim Grovellers, who wield a coarse steel brush which they use to endlessly clean their domain.",
+    "source": {
+      "kind": "wiki",
+      "title": "Underscrub",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195544",
+      "revision": 195544,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-undersweep": {
+    "name": "Undersweep",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are the Underworker variant of Pilgrim Guides dedicated to scrubbing away soot with their long steel-bristled pins.",
+    "source": {
+      "kind": "wiki",
+      "title": "Undersweep",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195916",
+      "revision": 195916,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-underworker": {
+    "name": "Underworker",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are feeble workers equipped with long twistpins and hard shells which they can retreat into.",
+    "source": {
+      "kind": "wiki",
+      "title": "Underworker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195562",
+      "revision": 195562,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-vaultborn": {
+    "name": "Vaultborn",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are young acolytes raised in the darkest parts of the Whispering Vaults, destined to become Scrollreaders.",
+    "source": {
+      "kind": "wiki",
+      "title": "Vaultborn",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197712",
+      "revision": 197712,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-vaultkeeper": {
+    "name": "Vaultkeeper",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are high caste bugs who are responsible for delivering sermons and leading prayer in the Whispering Vaults.",
+    "source": {
+      "kind": "wiki",
+      "title": "Vaultkeeper",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199522",
+      "revision": 199522,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-verdanir": {
+    "name": "Verdanir",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are darting Verdanian warriors with sharpened forelimbs and heightened senses, always alert for potential danger.",
+    "source": {
+      "kind": "wiki",
+      "title": "Verdanir",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195920",
+      "revision": 195920,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-vicious-caranid": {
+    "name": "Vicious Caranid",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are aggressive winged bugs of Pharloom's lowlands, whipping their bladed tail as a weapon when angered.",
+    "source": {
+      "kind": "wiki",
+      "title": "Vicious Caranid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201438",
+      "revision": 201438,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-void-mass": {
+    "name": "Void Mass",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are dense clumps of husks that are bound together by Void soaked threads and spread corruption to their surroundings.",
+    "source": {
+      "kind": "wiki",
+      "title": "Void Mass",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201030",
+      "revision": 201030,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-void-tendrils": {
+    "name": "Void Tendrils",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Void Tendrils are returning enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Void Tendrils (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200447",
+      "revision": 200447,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-wardenfly": {
+    "name": "Wardenfly",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are large, stout jailers who are responsible for capturing sinners and punishing prisoners in the Slab.",
+    "source": {
+      "kind": "wiki",
+      "title": "Wardenfly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201291",
+      "revision": 201291,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-winged-furm": {
+    "name": "Winged Furm",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are mature Furms that have developed small wings and have grown too large to burrow, hiding their furry bodies beneath heavy bells.",
+    "source": {
+      "kind": "wiki",
+      "title": "Winged Furm",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198313",
+      "revision": 198313,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-winged-lifeseed": {
+    "name": "Winged Lifeseed",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are mindless sacks filled with Plasmium.",
+    "source": {
+      "kind": "wiki",
+      "title": "Winged Lifeseed",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194446",
+      "revision": 194446,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-winged-pilgrim": {
+    "name": "Winged Pilgrim",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are bugs with a short horn and born with small wings that cannot carry them far.",
+    "source": {
+      "kind": "wiki",
+      "title": "Winged Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=193801",
+      "revision": 193801,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-winged-pilgrim-bellbearer": {
+    "name": "Winged Pilgrim Bellbearer",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are pilgrims possessing large wings along with carrying a brace of bells.",
+    "source": {
+      "kind": "wiki",
+      "title": "Winged Pilgrim Bellbearer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199701",
+      "revision": 199701,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-wingmould": {
+    "name": "Wingmould",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Wingmoulds are returning enemies in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Wingmould (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200101",
+      "revision": 200101,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-wisp": {
+    "name": "Wisp",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are short-lived sprites that explode into flames on impact summoned from lanterns.",
+    "source": {
+      "kind": "wiki",
+      "title": "Wisp",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199940",
+      "revision": 199940,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-wood-wasp": {
+    "name": "Wood Wasp",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are tiny, purplish wasps with bulging eyes.",
+    "source": {
+      "kind": "wiki",
+      "title": "Wood Wasp",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198361",
+      "revision": 198361,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-wraith": {
+    "name": "Wraith",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are ghost-like beings made of Silk and the smog of Exhaust Organ.",
+    "source": {
+      "kind": "wiki",
+      "title": "Wraith",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200612",
+      "revision": 200612,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-yago": {
+    "name": "Yago",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "Yagos naturally attempt to maintain a large, diagonal aerial distance from Hornet, and backs away as she moves closer.",
+    "source": {
+      "kind": "wiki",
+      "title": "Yago",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199704",
+      "revision": 199704,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-yuma": {
+    "name": "Yuma",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are gelatinous coral drifters, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Yuma",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195576",
+      "revision": 195576,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-enemy-yumama": {
+    "name": "Yumama",
+    "game": "silksong",
+    "category": "enemy",
+    "description": "They are large gelatinous drifters, long lost to time and living on only in memory.",
+    "source": {
+      "kind": "wiki",
+      "title": "Yumama",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=187973",
+      "revision": 187973,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-aged-pilgrim": {
+    "name": "Aged Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of many pilgrims travelling to the Citadel, and can be found resting at the Halfway Home in Greymoor before continuing their journey.",
+    "source": {
+      "kind": "wiki",
+      "title": "Aged Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196675",
+      "revision": 196675,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-alchemist-zylotol": {
+    "name": "Alchemist Zylotol",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a scientist found within the Wormways, where he researches Plasmium.",
+    "source": {
+      "kind": "wiki",
+      "title": "Alchemist Zylotol",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199567",
+      "revision": 199567,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-bay-hermit-crab": {
+    "name": "Bay Hermit Crab",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Bay Hermit Crab (pre-release internal name) is an upcoming NPC in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Bay Hermit Crab",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201384",
+      "revision": 201384,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-beastlings": {
+    "name": "Beastlings",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Beastlings are supporting NPCs in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Beastlings",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198271",
+      "revision": 198271,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-bell-hermit": {
+    "name": "Bell Hermit",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a disgruntled and unfriendly hermit living beneath the town of Bellhart.",
+    "source": {
+      "kind": "wiki",
+      "title": "Bell Hermit",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195080",
+      "revision": 195080,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-broodling": {
+    "name": "Broodling",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is the spawn of the Broodmother that reveals herself once she has been defeated.",
+    "source": {
+      "kind": "wiki",
+      "title": "Broodling",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201146",
+      "revision": 201146,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-caretaker": {
+    "name": "Caretaker",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Caretaker is a disguised Snail Shaman, as well as the Chapel Maid's brother and the Bell Hermit's nephew.",
+    "source": {
+      "kind": "wiki",
+      "title": "Caretaker",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196866",
+      "revision": 196866,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-chapel-maid": {
+    "name": "Chapel Maid",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is the maid of the Ruined Chapel, and the very first character Hornet meets in Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Chapel Maid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199924",
+      "revision": 199924,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-cogwork-statues": {
+    "name": "Cogwork Statues",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Cogwork Statues are a trio of quest NPCs in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Cogwork Statues",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201042",
+      "revision": 201042,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-conductor-ballador": {
+    "name": "Conductor Ballador",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He gives the Conductor's Melody required for the ASCEND: Pharloom's Crown objective.",
+    "source": {
+      "kind": "wiki",
+      "title": "Conductor Ballador",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199334",
+      "revision": 199334,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-couriers-tipp-pill": {
+    "name": "Couriers Tipp & Pill",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The courier duo in Bellhart who entrust Hornet with fragile packages to deliver across Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Couriers Tipp & Pill",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200974",
+      "revision": 200974,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-creige": {
+    "name": "Creige",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A moorbug who serves nectar to travellers at Halfway Home in Greymoor.",
+    "source": {
+      "kind": "wiki",
+      "title": "Creige",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198601",
+      "revision": 198601,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-crull-and-benjin": {
+    "name": "Crull and Benjin",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are a pair of retired Roach Tenders found within Sinner's Road.",
+    "source": {
+      "kind": "wiki",
+      "title": "Crull and Benjin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=192979",
+      "revision": 192979,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-dejected-pilgrim": {
+    "name": "Dejected Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of the few hardy pilgrims to have reached the Citadel, found resting near the Bench in Songclave in Act 3.",
+    "source": {
+      "kind": "wiki",
+      "title": "Dejected Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=192982",
+      "revision": 192982,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-eva": {
+    "name": "Eva",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She provides upgrades to Crests by giving clarity to Hornet's nature.",
+    "source": {
+      "kind": "wiki",
+      "title": "Eva",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201043",
+      "revision": 201043,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-exhausted-pilgrim": {
+    "name": "Exhausted Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of many pilgrims travelling to the Citadel, and can be found resting at the Halfway Home in Greymoor before continuing their journey.",
+    "source": {
+      "kind": "wiki",
+      "title": "Exhausted Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199611",
+      "revision": 199611,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-fayforn": {
+    "name": "Fayforn",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is known for her fabled and precious feather down, which is considered an exceptionally rare and mighty gift to receive.",
+    "source": {
+      "kind": "wiki",
+      "title": "Fayforn",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201044",
+      "revision": 201044,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-fearful-pilgrim": {
+    "name": "Fearful Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is found meditating in Bone Bottom Bellway station before starting her own pilgrimage.",
+    "source": {
+      "kind": "wiki",
+      "title": "Fearful Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199507",
+      "revision": 199507,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-flick-the-fixer": {
+    "name": "Flick the Fixer",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a resident of Bone Bottom who specialises in construction and repairs.",
+    "source": {
+      "kind": "wiki",
+      "title": "Flick the Fixer",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200399",
+      "revision": 200399,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-forge-daughter": {
+    "name": "Forge Daughter",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A Deep Docks smith who trades tools and other wares for Rosaries and Craftmetal.",
+    "source": {
+      "kind": "wiki",
+      "title": "Forge Daughter",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200920",
+      "revision": 200920,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-frey": {
+    "name": "Frey",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A Bellhart merchant who sells supplies, including a Spool Fragment, after Hornet helps the settlement.",
+    "source": {
+      "kind": "wiki",
+      "title": "Frey",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198261",
+      "revision": 198261,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-gilly": {
+    "name": "Gilly",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Gilly is a wandering NPC in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Gilly",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197507",
+      "revision": 197507,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-great-gourmand": {
+    "name": "Great Gourmand",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Great Gourmand is a connoisseur whose tastes transcend the ages.",
+    "source": {
+      "kind": "wiki",
+      "title": "Great Gourmand",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200686",
+      "revision": 200686,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-green-prince": {
+    "name": "Green Prince",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Green Prince is a wandering NPC in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Green Prince",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199594",
+      "revision": 199594,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-greyroot": {
+    "name": "Greyroot",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are a root-like being residing within the core of Shellwood.",
+    "source": {
+      "kind": "wiki",
+      "title": "Greyroot",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201374",
+      "revision": 201374,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-grishkin": {
+    "name": "Grishkin",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A member of the Flea Caravan who supplies Hornet with Flea Brew.",
+    "source": {
+      "kind": "wiki",
+      "title": "Grishkin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=190106",
+      "revision": 190106,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-horned-pilgrim": {
+    "name": "Horned Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are a pilgrim who arrived in Bone Bottom to start their journey to the Citadel, found resting before setting out.",
+    "source": {
+      "kind": "wiki",
+      "title": "Horned Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199640",
+      "revision": 199640,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-humble-pilgrim": {
+    "name": "Humble Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of the few hardy pilgrims to have reached the Citadel, found in Songclave.",
+    "source": {
+      "kind": "wiki",
+      "title": "Humble Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194952",
+      "revision": 194952,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-loam": {
+    "name": "Loam",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a worker in the Underworks who provides information on the Citadel and its relation to the Underworks.",
+    "source": {
+      "kind": "wiki",
+      "title": "Loam",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196371",
+      "revision": 196371,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-loddie": {
+    "name": "Loddie",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A merchant in the Marrow who challenges Hornet to a pin-throwing minigame for rewards.",
+    "source": {
+      "kind": "wiki",
+      "title": "Loddie",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201142",
+      "revision": 201142,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-loyal-mergwin": {
+    "name": "Loyal Mergwin",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He holds one of the three Pale Oils of Pharloom, only handing it over once his wish, Great Taste of Pharloom is completed.",
+    "source": {
+      "kind": "wiki",
+      "title": "Loyal Mergwin",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197588",
+      "revision": 197588,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-lumble-the-lucky": {
+    "name": "Lumble the Lucky",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A pilgrim merchant who invites Hornet to test her luck in a dice game.",
+    "source": {
+      "kind": "wiki",
+      "title": "Lumble the Lucky",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200975",
+      "revision": 200975,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-mask-maker": {
+    "name": "Mask Maker",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He provides lore on masks and on Pharloom's history.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mask Maker (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201148",
+      "revision": 201148,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-mister-mushroom": {
+    "name": "Mister Mushroom",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Mister Mushroom is a returning NPC found throughout Pharloom after Grand Mother Silk is entrapped with the Soul Snare.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mister Mushroom (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200093",
+      "revision": 200093,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-mort": {
+    "name": "Mort",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The shopkeeper at Pilgrim's Rest, offering equipment and a place to rest during the ascent.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mort",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201143",
+      "revision": 201143,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-moss-druid": {
+    "name": "Moss Druid",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are a crazed druid living in the recesses of the Mosshome above Bone Bottom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Moss Druid",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200998",
+      "revision": 200998,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-mottled-skarr": {
+    "name": "Mottled Skarr",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A Skarr merchant in Hunter's March who offers wares in exchange for Rosaries.",
+    "source": {
+      "kind": "wiki",
+      "title": "Mottled Skarr",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197609",
+      "revision": 197609,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-old-penitent": {
+    "name": "Old Penitent",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He provides lore on the Slab and its penitents and jailers.",
+    "source": {
+      "kind": "wiki",
+      "title": "Old Penitent",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199192",
+      "revision": 199192,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-pilby": {
+    "name": "Pilby",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Pilby can first be found in Bone Bottom and is initially known as Little Pilgrim.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilby",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198238",
+      "revision": 198238,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-pilgrim-preacher": {
+    "name": "Pilgrim Preacher",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of the few hardy pilgrims to have reached the Citadel, found resting in Songclave.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pilgrim Preacher",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200796",
+      "revision": 200796,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-pinmaster-plinney": {
+    "name": "Pinmaster Plinney",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A Bellhart pinmaster who strengthens Hornet's Needle in exchange for Pale Oil and Rosaries.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pinmaster Plinney",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201053",
+      "revision": 201053,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-pious-isamor": {
+    "name": "Pious Isamor",
+    "game": "silksong",
+    "category": "npc",
+    "description": "It is a large rusted statue found abandoned deep within the Whispering Vaults.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pious Isamor",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200493",
+      "revision": 200493,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-pondcatcher-reed": {
+    "name": "Pondcatcher Reed",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They provide information on Bellhart and Shellwood.",
+    "source": {
+      "kind": "wiki",
+      "title": "Pondcatcher Reed",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196809",
+      "revision": 196809,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-quiet-pilgrim": {
+    "name": "Quiet Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is a pilgrim who arrived in Bone Bottom to start her journey to the Citadel, found meditating before setting out.",
+    "source": {
+      "kind": "wiki",
+      "title": "Quiet Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199639",
+      "revision": 199639,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-relic-seeker-scrounge": {
+    "name": "Relic Seeker Scrounge",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A relic collector who pays Hornet Rosaries for valuable artefacts found throughout Pharloom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Relic Seeker Scrounge",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200923",
+      "revision": 200923,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-runt": {
+    "name": "Runt",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They appear in Act 3 and give the Runtfeast wish if the Broodfeast wish was not completed by then.",
+    "source": {
+      "kind": "wiki",
+      "title": "Runt",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196022",
+      "revision": 196022,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-scared-pilgrim": {
+    "name": "Scared Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of the few hardy pilgrims to have reached the Citadel, found resting in Songclave.",
+    "source": {
+      "kind": "wiki",
+      "title": "Scared Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200795",
+      "revision": 200795,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-seamstress": {
+    "name": "Seamstress",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Seamstress is a quest NPC in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Seamstress",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199209",
+      "revision": 199209,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-sherma": {
+    "name": "Sherma",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Sherma is a wandering NPC in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Sherma",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=200603",
+      "revision": 200603,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-skynx": {
+    "name": "Skynx",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Skynx is a Merchant who appears only in Steel Soul Mode in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Skynx",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198850",
+      "revision": 198850,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-snail-shamans": {
+    "name": "Snail Shamans",
+    "game": "silksong",
+    "category": "npc",
+    "description": "The Snail Shamans are three NPCs in Hollow Knight: Silksong.",
+    "source": {
+      "kind": "wiki",
+      "title": "Snail Shamans (Silksong)",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199949",
+      "revision": 199949,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-solemn-pilgrim": {
+    "name": "Solemn Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They carry out Pilby's funeral in Bone Bottom.",
+    "source": {
+      "kind": "wiki",
+      "title": "Solemn Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=195583",
+      "revision": 195583,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-steel-seer-zi": {
+    "name": "Steel Seer Zi",
+    "game": "silksong",
+    "category": "npc",
+    "description": "Steel Seer Zi is an NPC who appears in Hollow Knight: Silksong, exclusively in Steel Soul Mode.",
+    "source": {
+      "kind": "wiki",
+      "title": "Steel Seer Zi",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197180",
+      "revision": 197180,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-styx": {
+    "name": "Styx",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a large bug residing in Sinner's Road seeking a master to serve.",
+    "source": {
+      "kind": "wiki",
+      "title": "Styx",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=201144",
+      "revision": 201144,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-sula": {
+    "name": "Sula",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A runaway vassal of Steel Seer Zi who appears during A Vassal Lost in Steel Soul Mode.",
+    "source": {
+      "kind": "wiki",
+      "title": "Sula",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=197201",
+      "revision": 197201,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-tall-pilgrim": {
+    "name": "Tall Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of many pilgrims travelling to the Citadel, having made it to the final threshold, the Grand Gate.",
+    "source": {
+      "kind": "wiki",
+      "title": "Tall Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=196654",
+      "revision": 196654,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-unnamed-skarr": {
+    "name": "Unnamed Skarr",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They gift the Curvesickle to Hornet in Far Fields.",
+    "source": {
+      "kind": "wiki",
+      "title": "Unnamed Skarr",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199104",
+      "revision": 199104,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-varga": {
+    "name": "Varga",
+    "game": "silksong",
+    "category": "npc",
+    "description": "He is a member of the Flea Caravan.",
+    "source": {
+      "kind": "wiki",
+      "title": "Varga",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=194229",
+      "revision": 194229,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-vaultkeeper-cardinius": {
+    "name": "Vaultkeeper Cardinius",
+    "game": "silksong",
+    "category": "npc",
+    "description": "A surviving Keeper in the Whispering Vaults who collects Psalm Cylinders and preserves their recordings.",
+    "source": {
+      "kind": "wiki",
+      "title": "Vaultkeeper Cardinius",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199263",
+      "revision": 199263,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-weary-pilgrim": {
+    "name": "Weary Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She is one of many pilgrims travelling to the Citadel, found resting at Pilgrim's Rest in Far Fields.",
+    "source": {
+      "kind": "wiki",
+      "title": "Weary Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=189966",
+      "revision": 189966,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-worried-pilgrim": {
+    "name": "Worried Pilgrim",
+    "game": "silksong",
+    "category": "npc",
+    "description": "They are one of the few hardy pilgrims to have reached the Citadel, found resting near the wishwall in Songclave in Act 3.",
+    "source": {
+      "kind": "wiki",
+      "title": "Worried Pilgrim",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=198549",
+      "revision": 198549,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  },
+  "silksong-npc-yarnaby": {
+    "name": "Yarnaby",
+    "game": "silksong",
+    "category": "npc",
+    "description": "She aids Hornet in the removal of the Cursed Crest with her Wish Infestation Operation.",
+    "source": {
+      "kind": "wiki",
+      "title": "Yarnaby",
+      "credit": "Hollow Knight Wiki contributors",
+      "url": "https://hollowknight.wiki/mw/index.php?oldid=199566",
+      "revision": 199566,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": true
+    }
+  }
+}

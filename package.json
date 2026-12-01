@@ -65,7 +65,9 @@
     "audit:gacha-images": "node scripts/audit-gacha-images.mjs",
     "resolve:gacha-artwork": "node scripts/resolve-gacha-artwork-batch.mjs",
     "stage:gacha-catalogue": "node scripts/stage-gacha-music.mjs --catalogue-only",
-    "deploy:gacha-catalogue": "node scripts/stage-gacha-music.mjs --catalogue-only --deploy"
+    "deploy:gacha-catalogue": "node scripts/stage-gacha-music.mjs --catalogue-only --deploy",
+    "audit:gacha-descriptions": "node scripts/audit-gacha-descriptions.mjs",
+    "import:gacha-descriptions": "node scripts/import-gacha-descriptions.mjs"
   },
   "private": true,
   "devDependencies": {
