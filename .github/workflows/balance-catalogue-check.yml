@@ -1,0 +1,39 @@
+name: Balanced catalogue verification
+on:
+  push:
+    branches: [v1-13-0-catalogue-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:gacha-catalogue
+      - run: npm run build:api
+      - run: npm run audit:gacha-descriptions
+      - run: node scripts/check-gacha-rebalance.mjs
+      - run: |
+          git worktree add /tmp/old-guide 843381375f646424b6983afbac75c7058a0f27a9
+          (cd /tmp/old-guide && npm run build:api)
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {rebalanceCatalogue} from './scripts/gacha-balance.mjs';
+          import {validatePreviousPool} from './scripts/gacha-pool-validation.mjs';
+          const read=(root,file)=>JSON.parse(readFileSync(root+'/public/api/gacha/'+file+'.json'));
+          const old=read('/tmp/old-guide','preview-cards'),next=read('.','preview-cards');
+          validatePreviousPool(rebalanceCatalogue(old),next);
+          assert.equal(old.length,next.length);
+          const byId=new Map(next.map(c=>[c.id,c]));
+          for(const c of old){
+            const n=byId.get(c.id);
+            for(const key of ['id','game','category','name','description','descriptionSource','imageUrl','cardFallbackUrl','locations'])assert.deepEqual(n[key],c[key],c.id+' '+key);
+          }
+          const requirements=root=>read(root,'themes').themes.map(t=>[t.id,t.requirement.requiredCardIds]);
+          assert.deepEqual(requirements('.'),requirements('/tmp/old-guide'));
+          console.log('All 1082 original identities, descriptions, artwork and region memberships preserved.');
+          JS
