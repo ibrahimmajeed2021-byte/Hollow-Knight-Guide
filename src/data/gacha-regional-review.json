@@ -1,0 +1,110 @@
+{
+  "hollow-npc-herrah-the-beast": {
+    "areas": [
+      "Beast's Den",
+      "Greenpath",
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Herrah_the_Beast",
+    "reason": "Physical location in Beast's Den; shared projections in Greenpath and Resting Grounds, not the other Dreamers' bodies."
+  },
+  "hollow-npc-lurien-the-watcher": {
+    "areas": [
+      "Watcher's Spire",
+      "Greenpath",
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Lurien_the_Watcher",
+    "reason": "Physical location at Watcher's Spire; shared projections in Greenpath and Resting Grounds."
+  },
+  "hollow-npc-monomon-the-teacher": {
+    "areas": [
+      "Teacher's Archives",
+      "Greenpath",
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Monomon_the_Teacher",
+    "reason": "Physical location in Teacher's Archives; shared projections in Greenpath and Resting Grounds."
+  },
+  "silksong-npc-kratt": {
+    "areas": [
+      "Greymoor",
+      "The Marrow",
+      "Blasted Steps",
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Kratt",
+    "reason": "Rescued in Greymoor, then travels with the caravan; Fleatopia is in Putrified Ducts."
+  },
+  "silksong-npc-vog": {
+    "areas": [
+      "Putrified Ducts",
+      "The Marrow",
+      "Greymoor",
+      "Blasted Steps"
+    ],
+    "source": "https://hollowknight.wiki/w/Vog",
+    "reason": "Initial camp in Putrified Ducts, then caravan stops. Regions whose flea locations she sells are not her own locations."
+  },
+  "silksong-npc-huge-flea": {
+    "areas": [
+      "Memorium",
+      "The Marrow",
+      "Greymoor",
+      "Blasted Steps",
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Huge_Flea",
+    "reason": "Rescued in Memorium and travels with the caravan. Retain the NPC collection identity for the rescued flea."
+  },
+  "hollow-music-hornet": {
+    "areas": [
+      "Greenpath",
+      "Kingdom's Edge"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Used for Hornet Protector and Hornet Sentinel in their original locations."
+  },
+  "hollow-music-greenpath-action": {
+    "areas": [
+      "Greenpath"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Greenpath action segments and early Vengefly King/Massive Moss Charger encounters."
+  },
+  "hollow-music-forgotten-crossroads-bass": {
+    "areas": [
+      "Forgotten Crossroads"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Crossroads theme layer associated with the region; thematic collection association."
+  },
+  "silksong-music-red-maiden": {
+    "areas": [
+      "The Slab"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Used in the Slab enemy gauntlet after Hornet retrieves her equipment, not a Lace encounter."
+  },
+  "silksong-music-strive": {
+    "areas": [
+      "Ruined Chapel",
+      "Greymoor",
+      "Mount Fay"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Moss Mother, Moorwing and Pinstress fights; documented boss locations."
+  },
+  "silksong-music-repose": {
+    "areas": [],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "General bench and Bellway music; keep game-wide rather than requiring it in every region."
+  },
+  "silksong-music-enter-pharloom": {
+    "areas": [
+      "The Abyss"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Used during the Abyss escape, as well as the reveal trailer. This changes region association only, not the agreed track rarity."
+  }
+}

@@ -66,9 +66,9 @@ const endingAreas={
  hollow:{"The Hollow Knight":["Temple of the Black Egg"],"Sealed Siblings":["Temple of the Black Egg"],"Dream No More":["Temple of the Black Egg"],"Embrace the Void":["Godhome"],"Delicate Flower":["Godhome"]},
  silksong:{"Weaver Queen":["The Cradle"],"Twisted Child":["The Cradle"],"Snared Silk":["The Cradle"],"Sister of the Void":["The Abyss"]}
 };
-export function buildRegionalThemes(areas, cards) {
+export function buildRegionalThemes(areas, cards, reviewedLocations = {}) {
   const groups = new Map();
-  const audit = { unassignedCards: [], unmatchedLocations: [], emptyThemes: [] };
+  const audit = { unassignedCards: [], unmatchedLocations: [], emptyThemes: [], reviewedLocations: [] };
   const assigned = new Map();
   for (const area of areas) {
     const key = area.game + ":" + normalize(area.name);
@@ -101,6 +101,16 @@ export function buildRegionalThemes(areas, cards) {
       for (const a of matched) add(a, card.id);
       if (!matched.length) audit.unmatchedLocations.push({cardId:card.id, location:locationText(value), source});
     }
+    const reviewed=reviewedLocations[card.id];
+    if(reviewed){
+      if(!Array.isArray(reviewed.areas)||new Set(reviewed.areas).size!==reviewed.areas.length||!reviewed.reason||!reviewed.source?.startsWith("https://hollowknight.wiki/w/"))throw Error("Invalid reviewed location record: "+card.id);
+      for(const name of reviewed.areas){
+        const group=groups.get(card.game+":"+normalize(name));
+        if(!group)throw Error("Reviewed area not present in same game: "+card.id+" "+name);
+        add(group,card.id);
+      }
+      audit.reviewedLocations.push({cardId:card.id,...reviewed});
+    }else{
     if (card.category === "area") {
       const own = candidates.find(a => a.id === card.id || normalize(a.name) === normalize(card.name));
       if (own) add(own, card.id);
@@ -116,8 +126,10 @@ export function buildRegionalThemes(areas, cards) {
       for (const name of soundtrackAreas[card.game]?.[card.name] || []) matches(name, "soundtrack");
     }
     if(card.category==="ending")for(const name of endingAreas[card.game]?.[card.name]||[])matches(name,"ending");
+    }
     if (!assigned.has(card.id)) audit.unassignedCards.push({id:card.id,name:card.name,game:card.game,category:card.category});
   }
+  for(const id of Object.keys(reviewedLocations))if(!unique.has(id))throw Error("Reviewed regional card missing: "+id);
   const themes = [...groups.values()].map(area => {
     const requiredCardIds = [...area.required].sort();
     if (!requiredCardIds.length) audit.emptyThemes.push(area.id);

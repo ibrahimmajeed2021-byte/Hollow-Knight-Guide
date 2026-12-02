@@ -26,3 +26,5 @@ jobs:
             public/api/gacha/definitive-catalogue-review.csv
             review-output/full-rarity-screening.json
             review-output/full-rarity-screening.csv
+            public/api/gacha/regional-review-report.json
+            public/api/gacha/theme-audit.json

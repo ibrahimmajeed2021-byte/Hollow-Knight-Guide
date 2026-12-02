@@ -245,7 +245,21 @@ for(const c of catalog.filter(c=>c.legacyCategory))writeFileSync(join(out,"gacha
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
 const releaseCards = catalog.filter(card => card.packEligible);
-const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards);
+const regionalReview=JSON.parse(readFileSync(join(root,"src/data/gacha-regional-review.json"),"utf8"));
+const baselineRegionalThemes=buildRegionalThemes([...hollowAreas,...silksongAreas],previewCards);
+const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards,regionalReview);
+const oldRegionalById=new Map(baselineRegionalThemes.themes.map(t=>[t.id,t]));
+const regionalChanges=regionalThemes.themes.flatMap(t=>{
+ const previous=oldRegionalById.get(t.id);
+ if(!previous)throw Error("Unexpected regional theme identity: "+t.id);
+ const old=previous.requirement.requiredCardIds,next=t.requirement.requiredCardIds;
+ const added=next.filter(id=>!old.includes(id)),removed=old.filter(id=>!next.includes(id));
+ return added.length||removed.length?[{themeId:t.id,name:t.name,game:t.game,previousCount:old.length,currentCount:next.length,added,removed}]:[];
+});
+const legacyRegionalRequirements=Object.fromEntries(regionalChanges.filter(t=>t.added.length).map(t=>[t.themeId,oldRegionalById.get(t.themeId).requirement.requiredCardIds]));
+write("gacha/regional-review-report.json",{schemaVersion:1,reviewedCards:regionalReview,changes:regionalChanges,legacyRegionalRequirements});
+console.log("REGIONAL_REVIEW_SUMMARY "+JSON.stringify({reviewed:Object.keys(regionalReview).length,changedThemes:regionalChanges.length,added:regionalChanges.reduce((n,t)=>n+t.added.length,0),removed:regionalChanges.reduce((n,t)=>n+t.removed.length,0),unassigned:regionalThemes.audit.unassignedCards.length}));
+console.log("REGIONAL_LEGACY_REQUIREMENTS "+JSON.stringify(legacyRegionalRequirements));
 const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityConfig.rarities,regionalThemes);
 const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
 const previewCounts = counts(previewCards);
