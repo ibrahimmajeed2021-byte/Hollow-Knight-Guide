@@ -23,3 +23,5 @@ Added 23 location-specific in-game screenshots. Each thumbnail was opened and in
 
 ### Third artwork batch
 Ten additional verified screenshots: Eternal Ordeal, Dreamers, Unnamed Moth, Zote arena encounter, Tipp & Pill, Weavenest Absolom entrance, Cindril bench, Murglin interior, Cogwork Statues, and Silksong Mister Mushroom. Expected remaining symbolic cards: 28. Rights review still required.
+
+Lake of Unn shrine and Teacher's Archives lore tablet screenshots inspected and added. Expected remaining symbolic cards: 26.
