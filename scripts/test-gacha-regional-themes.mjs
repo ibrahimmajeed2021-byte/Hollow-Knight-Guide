@@ -28,3 +28,15 @@ test("deduplicates cards and multiple location evidence",()=>{
  const result=buildRegionalThemes(areas,[...cards,...cards,{...cards[1],encounterEvidence:{areas:["Soul Sanctum","City of Tears"]}}]);
  assert.equal(result.themes.find(t=>t.id==="hollow-theme-city-of-tears").requiredCardCount,3);
 });
+
+test("reviewed associations replace polluted shared article locations, inherit parents and allow game-wide cards",()=>{
+ const rule={boss:{areas:["Soul Sanctum"],reason:"Actual encounter",source:"https://hollowknight.wiki/w/Soul_Master"},music:{areas:[],reason:"Game-wide soundtrack",source:"https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"}};
+ const result=buildRegionalThemes(areas,[...cards,{...cards[1],encounterEvidence:{areas:["The Abyss","City of Tears"]}}],rule);
+ const ids=id=>result.themes.find(t=>t.id===id).requirement.requiredCardIds;
+ assert.deepEqual(ids("hollow-theme-city-of-tears"),["boss","hollow-area-city-of-tears"]);
+ assert.deepEqual(ids("hollow-theme-soul-sanctum"),["boss"]);
+ assert.deepEqual(ids("hollow-theme-the-abyss"),[]);
+ assert.ok(result.audit.unassignedCards.some(c=>c.id==="music"));
+ assert.throws(()=>buildRegionalThemes(areas,cards,{boss:{...rule.boss,areas:["Nonexistent area"]}}),/Reviewed area/);
+ assert.throws(()=>buildRegionalThemes(areas,cards,{absent:rule.boss}),/missing/);
+});

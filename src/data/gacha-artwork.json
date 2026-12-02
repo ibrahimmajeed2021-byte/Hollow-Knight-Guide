@@ -400,5 +400,389 @@
     "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a3/Achievement_SS_Twisted_Child.png/64px-Achievement_SS_Twisted_Child.png",
     "status": "specific-reference",
     "source": "https://hollowknight.wiki/w/File:Achievement_SS_Twisted_Child.png"
+  },
+  "hollow-npc-blue-child-joni": {
+    "file": "Screenshot HK Joni 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/4/42/Screenshot_HK_Joni_01.png/800px-Screenshot_HK_Joni_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Joni_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-boss-the-hunter": {
+    "file": "Screenshot HK The Hunter 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/8f/Screenshot_HK_The_Hunter_01.png/800px-Screenshot_HK_The_Hunter_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_The_Hunter_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-relic-seeker-lemm": {
+    "file": "Screenshot HK Lemm 03.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/af/Screenshot_HK_Lemm_03.png/800px-Screenshot_HK_Lemm_03.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Lemm_03.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-nailmaster-oro": {
+    "file": "Screenshot HK Nailmaster Oro 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/e/e6/Screenshot_HK_Nailmaster_Oro_04.png/800px-Screenshot_HK_Nailmaster_Oro_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Nailmaster_Oro_04.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-millibelle-the-banker": {
+    "file": "Screenshot HK Millibelle 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/16/Screenshot_HK_Millibelle_01.png/800px-Screenshot_HK_Millibelle_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Millibelle_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-charm-lover-salubra": {
+    "file": "Screenshot HK Salubra 02.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/6/63/Screenshot_HK_Salubra_02.png/800px-Screenshot_HK_Salubra_02.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Salubra_02.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-grubfather": {
+    "file": "Screenshot HK Grubfather 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/f/fd/Screenshot_HK_Grubfather_01.png/800px-Screenshot_HK_Grubfather_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Grubfather_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-flea-caravan": {
+    "file": "Screenshot SS Flea Caravan 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/09/Screenshot_SS_Flea_Caravan_01.png/800px-Screenshot_SS_Flea_Caravan_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Flea_Caravan_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-city-storerooms": {
+    "file": "City of Tears Storerooms Platforms.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/bd/City_of_Tears_Storerooms_Platforms.png/800px-City_of_Tears_Storerooms_Platforms.png",
+    "source": "https://hollowknight.wiki/w/File:City_of_Tears_Storerooms_Platforms.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-crystallised-mound": {
+    "file": "Crystallized Mound First Room.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/c2/Crystallized_Mound_First_Room.png/800px-Crystallized_Mound_First_Room.png",
+    "source": "https://hollowknight.wiki/w/File:Crystallized_Mound_First_Room.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-distant-village": {
+    "file": "Distant Village Lake.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/b1/Distant_Village_Lake.png/800px-Distant_Village_Lake.png",
+    "source": "https://hollowknight.wiki/w/File:Distant_Village_Lake.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-fungal-core": {
+    "file": "Fungal Core Lore Tablet.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/e/e6/Fungal_Core_Lore_Tablet.png/800px-Fungal_Core_Lore_Tablet.png",
+    "source": "https://hollowknight.wiki/w/File:Fungal_Core_Lore_Tablet.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-hallownests-crown": {
+    "file": "Hallownest's Crown East.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/5f/Hallownest%27s_Crown_East.png/800px-Hallownest%27s_Crown_East.png",
+    "source": "https://hollowknight.wiki/w/File:Hallownest%27s_Crown_East.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-infected-crossroads": {
+    "file": "Infected Crossroads Ancestral Mound Area.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/53/Infected_Crossroads_Ancestral_Mound_Area.png/800px-Infected_Crossroads_Ancestral_Mound_Area.png",
+    "source": "https://hollowknight.wiki/w/File:Infected_Crossroads_Ancestral_Mound_Area.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-junk-pit": {
+    "file": "Junk Pit North.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a8/Junk_Pit_North.png/800px-Junk_Pit_North.png",
+    "source": "https://hollowknight.wiki/w/File:Junk_Pit_North.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-mantis-village": {
+    "file": "Mantis Village Northern Area.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/05/Mantis_Village_Northern_Area.png/800px-Mantis_Village_Northern_Area.png",
+    "source": "https://hollowknight.wiki/w/File:Mantis_Village_Northern_Area.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-tower-of-love": {
+    "file": "Tower of Love Interior.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/06/Tower_of_Love_Interior.png/800px-Tower_of_Love_Interior.png",
+    "source": "https://hollowknight.wiki/w/File:Tower_of_Love_Interior.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-weavers-den": {
+    "file": "Weavers' Den exterior.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/ce/Weavers%27_Den_exterior.png/800px-Weavers%27_Den_exterior.png",
+    "source": "https://hollowknight.wiki/w/File:Weavers%27_Den_exterior.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-beasts-den": {
+    "file": "Beast's Den Interior.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/94/Beast%27s_Den_Interior.png/800px-Beast%27s_Den_Interior.png",
+    "source": "https://hollowknight.wiki/w/File:Beast%27s_Den_Interior.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-kings-station": {
+    "file": "King's Station Stagway.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/1e/King%27s_Station_Stagway.png/800px-King%27s_Station_Stagway.png",
+    "source": "https://hollowknight.wiki/w/File:King%27s_Station_Stagway.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-queens-station": {
+    "file": "Queen's Station Stagway.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/7/71/Queen%27s_Station_Stagway.png/800px-Queen%27s_Station_Stagway.png",
+    "source": "https://hollowknight.wiki/w/File:Queen%27s_Station_Stagway.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-overgrown-mound": {
+    "file": "Screenshot HK Howling Wraiths 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/f/fb/Screenshot_HK_Howling_Wraiths_01.png/800px-Screenshot_HK_Howling_Wraiths_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Howling_Wraiths_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-pleasure-house": {
+    "file": "Screenshot HK Defender's Crest 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/e/eb/Screenshot_HK_Defender%27s_Crest_01.png/800px-Screenshot_HK_Defender%27s_Crest_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Defender%27s_Crest_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-chapel-of-the-architect": {
+    "file": "Screenshot SS Underworks 13.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/1c/Screenshot_SS_Underworks_13.png/800px-Screenshot_SS_Underworks_13.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Underworks_13.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-chapel-of-the-witch": {
+    "file": "Screenshot SS Shellwood 10.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/e/e7/Screenshot_SS_Shellwood_10.png/800px-Screenshot_SS_Shellwood_10.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Shellwood_10.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-bilehaven": {
+    "file": "Screenshot SS Bilewater 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/6/60/Screenshot_SS_Bilewater_01.png/800px-Screenshot_SS_Bilewater_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Bilewater_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-craw-lake": {
+    "file": "Screenshot SS Craw Summons 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/5b/Screenshot_SS_Craw_Summons_01.png/800px-Screenshot_SS_Craw_Summons_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Craw_Summons_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-ruined-chapel": {
+    "file": "Screenshot SS Moss Grotto 11.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/54/Screenshot_SS_Moss_Grotto_11.png/800px-Screenshot_SS_Moss_Grotto_11.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Moss_Grotto_11.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-exhaust-organ": {
+    "file": "Screenshot SS Bilewater 09.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/3/33/Screenshot_SS_Bilewater_09.png/800px-Screenshot_SS_Bilewater_09.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Bilewater_09.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-the-stage": {
+    "file": "Screenshot SS Dark Mirror 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/b0/Screenshot_SS_Dark_Mirror_01.png/800px-Screenshot_SS_Dark_Mirror_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Dark_Mirror_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-pilgrims-rest": {
+    "file": "Screenshot SS Far Fields 07.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/51/Screenshot_SS_Far_Fields_07.png/800px-Screenshot_SS_Far_Fields_07.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Far_Fields_07.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; exact subarea documented in file title or caption",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-challenge-the-eternal-ordeal": {
+    "file": "Screenshot HK The Eternal Ordeal 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/ce/Screenshot_HK_The_Eternal_Ordeal_04.png/800px-Screenshot_HK_The_Eternal_Ordeal_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_The_Eternal_Ordeal_04.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-dreamers": {
+    "file": "Screenshot HK Dreamers 12.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/08/Screenshot_HK_Dreamers_12.png/800px-Screenshot_HK_Dreamers_12.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Dreamers_12.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-unnamed-moth": {
+    "file": "Screenshot HK Unnamed Moth 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/6/6b/Screenshot_HK_Unnamed_Moth_01.png/800px-Screenshot_HK_Unnamed_Moth_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Unnamed_Moth_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-boss-zote-the-mighty": {
+    "file": "Screenshot HK Zote 06.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/3/33/Screenshot_HK_Zote_06.png/800px-Screenshot_HK_Zote_06.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Zote_06.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-couriers-tipp-pill": {
+    "file": "Screenshot SS Tipp & Pill 06.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/ab/Screenshot_SS_Tipp_%26_Pill_06.png/800px-Screenshot_SS_Tipp_%26_Pill_06.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Tipp_%26_Pill_06.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-weavenest-absolom": {
+    "file": "Screenshot SS The Abyss 08.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/8f/Screenshot_SS_The_Abyss_08.png/800px-Screenshot_SS_The_Abyss_08.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_The_Abyss_08.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-weavenest-cindril": {
+    "file": "Screenshot SS Far Fields 12.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/3/3b/Screenshot_SS_Far_Fields_12.png/800px-Screenshot_SS_Far_Fields_12.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Far_Fields_12.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-weavenest-murglin": {
+    "file": "Screenshot SS Ruined Tool 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/98/Screenshot_SS_Ruined_Tool_01.png/800px-Screenshot_SS_Ruined_Tool_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Ruined_Tool_01.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-cogwork-statues": {
+    "file": "Screenshot SS Cogwork Core 17.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a6/Screenshot_SS_Cogwork_Core_17.png/800px-Screenshot_SS_Cogwork_Core_17.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Cogwork_Core_17.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-mister-mushroom": {
+    "file": "Screenshot SS Mister Mushroom 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/d/d8/Screenshot_SS_Mister_Mushroom_04.png/800px-Screenshot_SS_Mister_Mushroom_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Mister_Mushroom_04.png",
+    "status": "specific-reference",
+    "visualReview": "800px preview inspected; source file identifies subject or precise location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-lake-of-unn": {
+    "file": "Lake of Unn Shrine Interior.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/7/72/Lake_of_Unn_Shrine_Interior.png/800px-Lake_of_Unn_Shrine_Interior.png",
+    "source": "https://hollowknight.wiki/w/File:Lake_of_Unn_Shrine_Interior.png",
+    "status": "specific-reference",
+    "visualReview": "Preview inspected; caption confirms exact location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-teachers-archives": {
+    "file": "Lore Teachers Archives 2.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/d/d9/Lore_Teachers_Archives_2.png/719px-Lore_Teachers_Archives_2.png",
+    "source": "https://hollowknight.wiki/w/File:Lore_Teachers_Archives_2.png",
+    "status": "specific-reference",
+    "visualReview": "Preview inspected; caption confirms exact location",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-temple-of-the-black-egg": {
+    "file": "Temple Of The Black Egg Bench.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/c0/Temple_Of_The_Black_Egg_Bench.png/800px-Temple_Of_The_Black_Egg_Bench.png",
+    "source": "https://hollowknight.wiki/w/File:Temple_Of_The_Black_Egg_Bench.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-kings-pass": {
+    "file": "Lore Kings Pass 1.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6a/Lore_Kings_Pass_1.png",
+    "source": "https://hollowknight.wiki/w/File:Lore_Kings_Pass_1.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-vog": {
+    "file": "Screenshot SS Vog 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/ba/Screenshot_SS_Vog_04.png/800px-Screenshot_SS_Vog_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Vog_04.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-hive-queen-vespa": {
+    "file": "Screenshot HK Hive 06.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a4/Screenshot_HK_Hive_06.png/800px-Screenshot_HK_Hive_06.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Hive_06.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-songclave": {
+    "file": "Save SS Songclave.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a6/Save_SS_Songclave.png",
+    "source": "https://hollowknight.wiki/w/File:Save_SS_Songclave.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
   }
 }

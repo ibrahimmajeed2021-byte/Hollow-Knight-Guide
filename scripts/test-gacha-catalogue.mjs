@@ -97,3 +97,29 @@ test("public wiki HTML requires article metadata, license and actual prose",()=>
  assert.equal(chooseExcerpt(result.text),"They crawl across walls and floors with their protective spines.");
  assert.equal(articleFromHtml(html.replace("by-sa/3.0/","by-nc/3.0/")),null);
 });
+
+import {applyRelatedArtwork} from "./gacha-related-artwork.mjs";
+test("contextual substitutes retain identity and fallback, disclose provenance, and reject wrong-game donors",()=>{
+ const target={id:"hollow-area-a",game:"hollow",category:"area",rarity:"rare",name:"A",needsSpecificArtwork:true,artworkDesign:"reference",imageUrl:"https://example.org/a.svg",cardFallbackUrl:"https://example.org/a.svg",artworkComposition:{mode:"standalone"}};
+ const donor={id:"hollow-area-b",game:"hollow",name:"B",artworkStatus:"specific",imageUrl:"https://example.org/b.png",artworkSource:"https://example.org/source"};
+ const rules={[target.id]:{sourceCardId:donor.id,note:"Parent region"}};
+ const [next]=applyRelatedArtwork([target,donor],rules);
+ assert.equal(next.id,target.id);assert.equal(next.rarity,target.rarity);assert.equal(next.cardFallbackUrl,target.cardFallbackUrl);
+ assert.equal(next.artworkStatus,"related-reference");assert.equal(next.needsSpecificArtwork,true);assert.equal(next.artworkRelation.name,"B");assert.equal(next.imageUrl,donor.imageUrl);
+ assert.equal(next.artworkComposition,undefined);assert.equal(target.imageUrl,"https://example.org/a.svg");
+ assert.throws(()=>applyRelatedArtwork([target,{...donor,game:"silksong"}],rules),/Invalid contextual artwork donor/);
+ assert.throws(()=>applyRelatedArtwork([target,{...donor,needsSpecificArtwork:true}],rules),/Invalid contextual artwork donor/);
+});
+
+import {screenCard,screenCatalogue} from "./audit-gacha-rarity-screening.mjs";
+test("catalogue screening distinguishes source-linked decisions from unresolved encounter evidence",()=>{
+ const card={id:"silksong-objective-example",name:"Example",game:"silksong",category:"objective",rarity:"common",firstEncounter:{act:3,location:"Bone Bottom",status:"needs-review"},description:"An objective",sourceEntries:["Example"]};
+ const row={id:card.id,originalRarity:"rare",originalBasis:"location estimate",basis:"location-estimate"};
+ const result=screenCard(card,row);
+ assert.equal(result.decision,"needs-targeted-review");
+ assert.ok(result.flags.includes("act-three-low-tier"));assert.ok(result.flags.includes("verify-actual-objective-act"));
+ assert.equal(result.rarity,"common");assert.equal(card.rarity,"common");
+ const corrected={...card,rarity:"rare",catalogueReview:{reviewStatus:"source-reviewed-tier-adjustment",source:"https://hollowknight.wiki/w/Acts",reason:"Act 3 task",rarity:"rare"}};
+ assert.equal(screenCard(corrected,row).decision,"source-linked-decision");
+ assert.throws(()=>screenCatalogue([card],[row]),/Incomplete/);
+});

@@ -1,3 +1,5 @@
+import {applyRelatedArtwork} from "./gacha-related-artwork.mjs";
+import {applyDefinitiveReviews} from "./gacha-definitive-review.mjs";
 import {rebalanceCatalogue,BALANCE_POLICY,LEGACY_REVISION,TARGET_COUNTS} from "./gacha-balance.mjs";
 // Generates the static JSON API into public/api from the data files in src/data.
 // Run with: npm run build:api
@@ -11,7 +13,7 @@ import {applyWikiDescription} from "./gacha-wiki-descriptions.mjs";
 import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
-import {addReferenceArtwork,mappedArtwork} from "./gacha-reference-artwork.mjs";
+import {addReferenceArtwork,mappedArtwork,referenceSvg} from "./gacha-reference-artwork.mjs";
 import {validatePlayableCatalogue} from "./gacha-pool-validation.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -238,11 +240,31 @@ const originalCatalog = rawCatalog.map(card => {
       assignment.approvedImageUrl === card.imageUrl &&
       (!card.artworkComposition?.backgroundImageUrl || assignment.approvedBackgroundImageUrl === card.artworkComposition.backgroundImageUrl)};
 });
-const catalog = rebalanceCatalogue(originalCatalog);
+const catalog = applyRelatedArtwork(applyDefinitiveReviews(rebalanceCatalogue(originalCatalog)));
+for(const c of catalog.filter(c=>c.legacyCategory))writeFileSync(join(out,"gacha/fallback-artwork",c.id+".svg"),referenceSvg(c));
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
 const releaseCards = catalog.filter(card => card.packEligible);
-const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards);
+const regionalReview=JSON.parse(readFileSync(join(root,"src/data/gacha-regional-review.json"),"utf8"));
+const baselineRegionalThemes=buildRegionalThemes([...hollowAreas,...silksongAreas],previewCards);
+const regionalThemes = buildRegionalThemes([...hollowAreas, ...silksongAreas], previewCards,regionalReview);
+const oldRegionalById=new Map(baselineRegionalThemes.themes.map(t=>[t.id,t]));
+const regionalChanges=regionalThemes.themes.flatMap(t=>{
+ const previous=oldRegionalById.get(t.id);
+ if(!previous)throw Error("Unexpected regional theme identity: "+t.id);
+ const old=previous.requirement.requiredCardIds,next=t.requirement.requiredCardIds;
+ const added=next.filter(id=>!old.includes(id)),removed=old.filter(id=>!next.includes(id));
+ return added.length||removed.length?[{themeId:t.id,name:t.name,game:t.game,previousCount:old.length,currentCount:next.length,added,removed}]:[];
+});
+const legacyRegionalRequirements=Object.fromEntries(regionalChanges.filter(t=>t.added.length).map(t=>[t.themeId,oldRegionalById.get(t.themeId).requirement.requiredCardIds]));
+const reviewedUnassigned=JSON.parse(readFileSync(join(root,"src/data/gacha-unassigned-review.json"),"utf8"));
+for(const [id,entry] of Object.entries(reviewedUnassigned)){
+ if(!previewCards.some(c=>c.id===id))throw Error("Unassigned review identity missing: "+id);
+ if((entry.status==="assigned")===regionalThemes.audit.unassignedCards.some(c=>c.id===id))throw Error("Unassigned review result mismatch: "+id);
+}
+write("gacha/regional-review-report.json",{schemaVersion:1,reviewedCards:regionalReview,reviewedUnassigned,changes:regionalChanges,legacyRegionalRequirements});
+console.log("REGIONAL_REVIEW_SUMMARY "+JSON.stringify({reviewed:Object.keys(regionalReview).length,changedThemes:regionalChanges.length,added:regionalChanges.reduce((n,t)=>n+t.added.length,0),removed:regionalChanges.reduce((n,t)=>n+t.removed.length,0),unassigned:regionalThemes.audit.unassignedCards.length}));
+console.log("REGIONAL_LEGACY_REQUIREMENTS "+JSON.stringify(legacyRegionalRequirements));
 const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityConfig.rarities,regionalThemes);
 const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
 const previewCounts = counts(previewCards);
@@ -260,7 +282,8 @@ const needsArtwork = catalog.filter(entry => !mappedArtwork(entry));
 write("gacha/catalog-audit.json", {
   total: catalog.length,
   catalogueRevision,
-  referenceArtwork: catalog.filter(c=>c.needsSpecificArtwork).length,
+  referenceArtwork: catalog.filter(c=>c.artworkDesign==="reference").length,
+  relatedArtwork:catalog.filter(c=>c.artworkStatus==="related-reference").length,
   needsSpecificArtwork:catalog.filter(c=>c.needsSpecificArtwork).map(({id,name,game,category})=>({id,name,game,category})),
   sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
   artworkMapped: catalog.length - needsArtwork.length,
@@ -281,7 +304,7 @@ write("gacha/catalog-audit.json", {
   encounterEvidenceCount: catalog.filter(c=>c.encounterEvidence).length,
   needsRarityReview: catalog.filter(c=>c.rarityStatus!=="reviewed").length,
 });
-console.log(`Gacha catalogue: ${previewCards.length}/${catalog.length} playable; ${catalog.filter(c=>c.needsSpecificArtwork).length} use symbolic reference artwork; ${needsArtwork.length} lack a mapped image`);
+console.log(`Gacha catalogue: ${previewCards.length}/${catalog.length} playable; ${catalog.filter(c=>c.artworkDesign==="reference").length} use symbolic reference artwork; ${catalog.filter(c=>c.artworkStatus==="related-reference").length} use contextual related artwork; ${needsArtwork.length} lack a mapped image`);
 
 // Optional, explicitly licensed streaming sources. Never upload the existing
 // copyrighted game soundtracks to the public site without redistribution rights.
