@@ -1,0 +1,12 @@
+# v1.14.0 — The Definitive Catalogue (stage 1)
+
+Start with the exact v1.13.0 catalogue. Run `npm run build:api && node scripts/audit-definitive-catalogue.mjs`. The audit generates JSON and CSV review queues under public/api/gacha. These are developer reports, not new gameplay endpoints, and must not be treated as evidence of completed manual review. Each card's current tier, original tier, original rationale, encounter metadata, region membership and artwork provenance are shown.
+
+Review order:
+1. Replace symbolic artwork only with exact-subject, correct-game, sourced images whose use is permitted. Preserve fallbacks; don't assign unrelated art, or describe an original symbolic illustration as a screenshot. Review low-resolution originals separately.
+2. Verify first access, route gates, encounter difficulty and source identity against actual games or authoritative references. Music and endings require separate thematic/acquisition reasoning. Category-only estimates and large tier shifts are priorities, not automatic errors.
+3. Review region membership using actual encounter/acquisition evidence; no cross-game names. Some tracks, epilogues and global items properly have no region.
+4. If a tier swap is needed, preserve the agreed 370/250/210/155/84/13 totals and all card IDs; retain the thirteen original Mythics unless explicitly approved. Do not adjust runtime odds merely to accommodate a source correction. The v1.13.0 build pins both old and new catalogue fingerprints; any real rarity correction requires a coordinated new revision, explicit transition guard, new save entitlement migration and game-side validation. Likewise a regional requirement change must preserve existing earned rewards.
+5. Verify all previous card IDs, descriptions, soundtrack IDs, theme design tiers, scores, statistics, Normal and Endless saves, older backups and partially revealed packs. Test iPhone PWA update, accessibility and physical-device energy use.
+
+Stage 1 only inventories and flags cards for evidence-based review. It does not approve or change any card, bump the game version, or deploy either site.

@@ -1,0 +1,25 @@
+name: Definitive catalogue baseline audit
+on:
+  push:
+    branches: [v1-14-0-definitive-catalogue]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:gacha-catalogue
+      - run: npm run build:api
+      - run: npm run audit:gacha-descriptions
+      - run: node scripts/audit-definitive-catalogue.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: definitive-catalogue-review
+          path: |
+            public/api/gacha/definitive-catalogue-review.json
+            public/api/gacha/definitive-catalogue-review.csv
