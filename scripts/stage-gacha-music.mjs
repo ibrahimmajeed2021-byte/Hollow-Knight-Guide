@@ -1,3 +1,4 @@
+import {validateDefinitiveTransition,BASELINE_REVISION} from "./gacha-definitive-review.mjs";
 import {rebalanceCatalogue,LEGACY_REVISION} from "./gacha-balance.mjs";
 import {catalogueFingerprint} from "./gacha-pool-validation.mjs";
 // Build and publish the Gacha site separately from the original Guide.
@@ -69,8 +70,10 @@ try {
     // Only the exact approved legacy catalogue may cross this one-time
     // rarity boundary. All subsequent builds keep the normal strict guard.
     if(catalogueFingerprint(oldPool)===LEGACY_REVISION){
-      validatePreviousPool(rebalanceCatalogue(oldPool),preview);
+      validateDefinitiveTransition(rebalanceCatalogue(oldPool),preview);
       if(oldPool.length!==preview.length)throw Error("Rebalance cannot change card count.");
+    }else if(catalogueFingerprint(oldPool)===BASELINE_REVISION){
+      validateDefinitiveTransition(oldPool,preview);
     }else validatePreviousPool(oldPool,preview);
   }
   if(playable.size!==catalogue.length||preview.length!==catalogue.length)throw Error("Not every catalogue card is playable.");

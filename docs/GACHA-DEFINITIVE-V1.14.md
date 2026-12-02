@@ -28,3 +28,7 @@ Lake of Unn shrine and Teacher's Archives lore tablet screenshots inspected and 
 
 ## Remaining artwork batch
 Five further subject/local-landmark images and 21 explicitly labelled contextual substitutes. The latter retain `needsSpecificArtwork:true` for future refinement but use a related item, parent region, NPC location, or grave image as their primary art. Contextual donors are explicit, same-game and already mapped, not chosen randomly. No cards or region requirements change. The original symbolic SVG remains a network-failure fallback. Public reuse permission remains unresolved.
+
+## Encounter-based review batch 1
+
+17 explicit tier adjustments across both games, with 12 retained assignments documented. The six promoted enemies are more restricted or later than their initial classification. Five fixed earlier progression acquisitions move Rare to Uncommon, and six early soundtrack cards move Uncommon to Common. These are design judgments supported by source-linked encounter/acquisition facts, not objective game-native rarity ratings. Totals remain 370/250/210/155/84/13, including each game's tier totals. All thirteen Mythics remain unchanged. Zote's two legacy IDs remain pending identity review. Audit coverage is partial; other cards remain candidates, not source-reviewed. A coordinated save reward migration is required before release.

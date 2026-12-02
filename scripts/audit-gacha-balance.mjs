@@ -1,3 +1,5 @@
+import {baselineCatalogue,BASELINE_REVISION} from "./gacha-definitive-review.mjs";
+import {catalogueFingerprint} from "./gacha-pool-validation.mjs";
 // Reproduce the agreed simulation with existing and approved pack rules.
 // Seeded runs measure median and 90th percentile packs; not guaranteed timings.
 import {readFileSync} from "node:fs";
@@ -6,7 +8,7 @@ const cards=read("preview-cards.json"),config=read("rarities.json");
 const tiers=config.rarities.map(r=>r.id),proposedWeights=config.rarities.map(r=>r.weight);
 const oldCounts=[160,208,329,263,109,13],oldWeights=[5000,2500,1500,700,250,50];
 const newCounts=tiers.map(t=>cards.filter(c=>c.rarity===t).length);
-if(config.catalogueRevision!=="1082-fe8e64b2"||newCounts.join(",")!=="370,250,210,155,84,13"||proposedWeights.join(",")!=="5000,2500,1500,730,255,15")throw Error("Unexpected balanced catalogue");
+if(catalogueFingerprint(baselineCatalogue(cards))!==BASELINE_REVISION||config.catalogueRevision!==catalogueFingerprint(cards)||newCounts.join(",")!=="370,250,210,155,84,13"||proposedWeights.join(",")!=="5000,2500,1500,730,255,15")throw Error("Unexpected balanced catalogue");
 const trials=4096,milestones=[.25,.5,.75,.9,1];
 function trial(counts,weights,caps,seed){
  let x=seed>>>0;

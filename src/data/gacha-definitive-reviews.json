@@ -13,14 +13,198 @@
   },
   "hollow-enemy-battle-obble": {
     "source": "https://hollowknight.wiki/w/Battle_Obble",
-    "reason": "Restricted to the second and third Colosseum trials, with tougher group combat. Common is likely too low.",
-    "recommendedRarity": "rare",
-    "reviewStatus": "pending-paired-rarity-rebalance"
+    "reason": "Colosseum-restricted combat enemy in trials two and three; more difficult and later than ordinary Obbles.",
+    "reviewStatus": "source-reviewed-tier-adjustment",
+    "previousRarity": "common",
+    "rarity": "rare"
   },
   "hollow-enemy-boofly": {
     "source": "https://hollowknight.wiki/w/Boofly",
-    "reason": "Found in Kingdom's Edge but passive and does not retaliate. Later access alone does not make it a challenging encounter.",
-    "recommendedRarity": "uncommon",
-    "reviewStatus": "pending-paired-rarity-rebalance"
+    "reason": "Kingdom's Edge access is later, but the creature is passive; not a difficult combat encounter.",
+    "reviewStatus": "source-reviewed-tier-adjustment",
+    "previousRarity": "common",
+    "rarity": "uncommon"
+  },
+  "hollow-enemy-menderbug": {
+    "source": "https://hollowknight.wiki/w/Menderbug",
+    "reason": "Conditional 2% spawn after breaking the entrance sign and re-entering; rare encounter despite early region.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-key-item-shopkeepers-key": {
+    "source": "https://hollowknight.wiki/w/Shopkeeper%27s_Key",
+    "reason": "Fixed key pickup in Crystal Peak, not a random, high-difficulty or endgame reward.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-ability-dream-nail": {
+    "source": "https://hollowknight.wiki/w/Dream_Nail",
+    "reason": "Standard progression ability obtained in Resting Grounds; distinguish from Awoken Dream Nail and advanced Essence rewards.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-shaman-theme": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Associated with mounds including the early Ancestral Mound; available on the normal early route.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-greenpath-action": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Early Greenpath action segments and early encounters; not a late-game exclusive theme.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-greenpath-bass": {
+    "source": "https://hollowknight.wiki/w/Greenpath",
+    "reason": "Instrumental variant of the early Greenpath region soundtrack.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-enemy-corrcrust-karaka": {
+    "source": "https://hollowknight.wiki/w/Corrcrust_Karaka",
+    "reason": "Only in Crust King Khann's Act 3 Coral Tower memory; dangerous area-denial enemy.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-enemy-karaka": {
+    "source": "https://hollowknight.wiki/w/Karaka",
+    "reason": "Only in Crust King Khann's Act 3 Coral Tower memory; restricted encounter rather than an everyday early enemy.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-enemy-last-claw": {
+    "source": "https://hollowknight.wiki/w/Last_Claw",
+    "reason": "Hostile encounters are restricted to Skarrsinger Karmelita's memory; elite guards with challenging attacks.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-ability-cling-grip": {
+    "source": "https://hollowknight.wiki/w/Cling_Grip",
+    "reason": "Act 1 progression pickup at a Weaver spire in Shellwood; no endgame gate.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-ability-needolin": {
+    "source": "https://hollowknight.wiki/w/Needolin",
+    "reason": "Acquired through the normal Act 1 Widow encounter; important progression ability, not an optional late-game reward.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-silk-skill-thread-storm": {
+    "source": "https://hollowknight.wiki/w/Thread_Storm",
+    "reason": "Act 1 skill acquired at Craw Lake in Greymoor after an enemy encounter; earlier than Citadel and Act 3 rewards.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-strive": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Heard at Moss Mother in the starting region, regardless of later reuse.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-repose": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Ordinary bench and Bellway music available from early progression.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-bonebottom-silksong-sample": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Preview version of the early Bone Bottom area theme; no rare encounter implied.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-boss-false-knight": {
+    "source": "https://hollowknight.wiki/w/False_Knight",
+    "reason": "Early main boss; common is acceptable for first encounters.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-gruz-mother": {
+    "source": "https://hollowknight.wiki/w/Gruz_Mother",
+    "reason": "Early Forgotten Crossroads boss.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-hornet-protector": {
+    "source": "https://hollowknight.wiki/w/Hornet_Protector",
+    "reason": "Early Greenpath boss; distinguish the later Sentinel variant.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-massive-moss-charger": {
+    "source": "https://hollowknight.wiki/w/Massive_Moss_Charger",
+    "reason": "Early Greenpath encounter; limited attack variety.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-vengefly-king": {
+    "source": "https://hollowknight.wiki/w/Vengefly_King",
+    "reason": "Early optional Greenpath encounter.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-zote-the-mighty": {
+    "source": "https://hollowknight.wiki/w/Zote_the_Mighty",
+    "reason": "Cannot damage the Knight in the Colosseum; low combat difficulty offsets later access.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "silksong-boss-moss-mother": {
+    "source": "https://hollowknight.wiki/w/Bosses_(Silksong)",
+    "reason": "Initial Ruined Chapel encounter in Act 1; merged card uses earliest encounter.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "silksong-boss-bell-beast": {
+    "source": "https://hollowknight.wiki/w/Bosses_(Silksong)",
+    "reason": "Early Act 1 boss associated with traversal.",
+    "confirmedRarity": "common",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "silksong-boss-grand-mother-silk": {
+    "source": "https://hollowknight.wiki/w/Bosses_(Silksong)",
+    "reason": "Act 2 final boss; major encounter.",
+    "confirmedRarity": "legendary",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "silksong-boss-lost-lace": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Act 3 final boss; protected Mythic.",
+    "confirmedRarity": "mythic",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-absolute-radiance": {
+    "source": "https://hollowknight.wiki/w/Bosses_(Hollow_Knight)",
+    "reason": "Godhome endgame boss; protected Mythic.",
+    "confirmedRarity": "mythic",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-pure-vessel": {
+    "source": "https://hollowknight.wiki/w/Bosses_(Hollow_Knight)",
+    "reason": "Godhome advanced boss; protected Mythic.",
+    "confirmedRarity": "mythic",
+    "reviewStatus": "source-reviewed-retain"
+  },
+  "hollow-boss-zote": {
+    "source": "https://hollowknight.wiki/w/Zote_the_Mighty",
+    "reason": "Both Zote labels may refer to the same base-game character. Review source records for variant identity before making a category change; stable IDs must not be removed.",
+    "reviewStatus": "identity-review-pending"
   }
 }
