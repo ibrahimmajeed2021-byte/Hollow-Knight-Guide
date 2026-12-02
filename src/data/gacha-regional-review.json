@@ -372,5 +372,82 @@
     ],
     "source": "https://hollowknight.wiki/w/Sands_of_Karak",
     "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "hollow-enemy-lifeseed": {
+    "areas": [
+      "King's Pass",
+      "Ancestral Mound",
+      "Greenpath",
+      "Fog Canyon",
+      "Fungal Wastes",
+      "Failed Tramway",
+      "Deepnest",
+      "Kingdom's Edge",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Lifeblood_Cocoon",
+    "reason": "Documented cocoon sites, including optional Pantheon cocoons."
+  },
+  "hollow-music-decisive-battle": {
+    "areas": [
+      "Forgotten Crossroads",
+      "Tower of Love",
+      "Teacher's Archives",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Associated with Gruz Mother, Brooding Mawlek, Collector, Uumuu and Godhome variants."
+  },
+  "hollow-music-dream-battle": {
+    "areas": [
+      "Resting Grounds",
+      "Howling Cliffs",
+      "Fungal Wastes",
+      "Queen's Gardens",
+      "Deepnest",
+      "Kingdom's Edge"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Original arena locations of the six listed warrior dreams."
+  },
+  "hollow-music-dreamers": {
+    "areas": [
+      "Greenpath",
+      "Resting Grounds",
+      "Beast's Den",
+      "Watcher's Spire",
+      "Teacher's Archives"
+    ],
+    "source": "https://hollowknight.wiki/w/Dreamers",
+    "reason": "Thematic collection association with the group projections and individual bodies."
+  },
+  "hollow-music-mage-under-glass": {
+    "areas": [
+      "Soul Sanctum"
+    ],
+    "source": "https://hollowknight.wiki/w/Soul_Master",
+    "reason": "Second phase of Soul Master and Soul Tyrant."
+  },
+  "silksong-music-cut-through": {
+    "areas": [
+      "Sinner's Road",
+      "Bilewater",
+      "Craw Lake",
+      "The Slab"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Four documented named boss encounters; not an exhaustive list of gauntlet uses."
+  },
+  "silksong-music-incisive-battle": {
+    "areas": [
+      "The Marrow",
+      "Bone Bottom",
+      "Hunter's March",
+      "Far Fields",
+      "Blasted Steps",
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Regional associations of the five listed boss encounters."
   }
 }

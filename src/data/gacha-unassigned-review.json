@@ -30,9 +30,20 @@
     "source": "https://hollowknight.wiki/w/Endings_(Hollow_Knight)"
   },
   "hollow-enemy-lifeseed": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": "https://hollowknight.wiki/w/Lifeseed"
+    "status": "assigned",
+    "areas": [
+      "King's Pass",
+      "Ancestral Mound",
+      "Greenpath",
+      "Fog Canyon",
+      "Fungal Wastes",
+      "Failed Tramway",
+      "Deepnest",
+      "Kingdom's Edge",
+      "Godhome"
+    ],
+    "reason": "Documented cocoon sites, including optional Pantheon cocoons.",
+    "source": "https://hollowknight.wiki/w/Lifeblood_Cocoon"
   },
   "hollow-enemy-revek": {
     "status": "assigned",
@@ -56,9 +67,15 @@
     "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
   },
   "hollow-music-decisive-battle": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Forgotten Crossroads",
+      "Tower of Love",
+      "Teacher's Archives",
+      "Godhome"
+    ],
+    "reason": "Associated with Gruz Mother, Brooding Mawlek, Collector, Uumuu and Godhome variants.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
   },
   "hollow-music-dream": {
     "status": "game-wide",
@@ -66,9 +83,17 @@
     "source": null
   },
   "hollow-music-dream-battle": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Resting Grounds",
+      "Howling Cliffs",
+      "Fungal Wastes",
+      "Queen's Gardens",
+      "Deepnest",
+      "Kingdom's Edge"
+    ],
+    "reason": "Original arena locations of the six listed warrior dreams.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
   },
   "hollow-music-dream-cello": {
     "status": "needs-source-review",
@@ -76,9 +101,16 @@
     "source": null
   },
   "hollow-music-dreamers": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Greenpath",
+      "Resting Grounds",
+      "Beast's Den",
+      "Watcher's Spire",
+      "Teacher's Archives"
+    ],
+    "reason": "Thematic collection association with the group projections and individual bodies.",
+    "source": "https://hollowknight.wiki/w/Dreamers"
   },
   "hollow-music-enter-hallownest": {
     "status": "game-wide",
@@ -91,9 +123,12 @@
     "source": null
   },
   "hollow-music-mage-under-glass": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Soul Sanctum"
+    ],
+    "reason": "Second phase of Soul Master and Soul Tyrant.",
+    "source": "https://hollowknight.wiki/w/Soul_Master"
   },
   "hollow-music-nightmare-king": {
     "status": "assigned",
@@ -384,9 +419,15 @@
     "source": "https://hollowknight.wiki/w/Bell_Beast"
   },
   "silksong-music-cut-through": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Sinner's Road",
+      "Bilewater",
+      "Craw Lake",
+      "The Slab"
+    ],
+    "reason": "Four documented named boss encounters; not an exhaustive list of gauntlet uses.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
   },
   "silksong-music-dark-descent": {
     "status": "assigned",
@@ -406,9 +447,17 @@
     "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
   },
   "silksong-music-incisive-battle": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "The Marrow",
+      "Bone Bottom",
+      "Hunter's March",
+      "Far Fields",
+      "Blasted Steps",
+      "Sands of Karak"
+    ],
+    "reason": "Regional associations of the five listed boss encounters.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
   },
   "silksong-music-lace": {
     "status": "assigned",

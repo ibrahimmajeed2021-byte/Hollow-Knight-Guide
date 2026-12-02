@@ -45,3 +45,6 @@ Explicit same-game location overrides for thirteen cards, including individual D
 
 ## Remaining unassigned cards — second batch
 All 75 previously unassigned IDs inventoried. {"assigned":37,"game-wide":22,"needs-source-review":11,"unrepresented-region":4,"upcoming-content":1}. Exact supported associations added without forcing game-wide tracks, travelling encounters, aggregate cards, unrepresented surface locations or upcoming content into unrelated collections. Bay Hermit Crab remains a collectible with an existing ID pending future content review. Remaining uncertain cards explicitly marked for source review. The old regional snapshot must be regenerated and compared against v1.13 production before release.
+
+### Additional source checks
+Seven further unassigned cards mapped: Lifeseed, five Hollow Knight/Silksong music associations and Incisive Battle. Forty-four of the 75 original unassigned IDs now have regional requirements; 22 game-wide, four unrepresented locations, one upcoming-content card and four uncertain audio variants remain unassigned. Source-backed thematic music associations are distinguished from exact encounter locations.
