@@ -20,3 +20,6 @@ The Hunter and Tiso are corrected to NPCs after the pinned rarity manifest is ap
 ## Second artwork batch
 
 Added 23 location-specific in-game screenshots. Each thumbnail was opened and inspected, and its file title or caption identifies the subarea. In-game scenes are not marked as original artwork. All fallback SVGs and the catalogue fingerprint are preserved. Remaining gaps expected: 38. Permission for public reuse remains unresolved.
+
+### Third artwork batch
+Ten additional verified screenshots: Eternal Ordeal, Dreamers, Unnamed Moth, Zote arena encounter, Tipp & Pill, Weavenest Absolom entrance, Cindril bench, Murglin interior, Cogwork Statues, and Silksong Mister Mushroom. Expected remaining symbolic cards: 28. Rights review still required.
