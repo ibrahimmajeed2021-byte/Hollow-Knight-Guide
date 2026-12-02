@@ -106,5 +106,271 @@
     ],
     "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
     "reason": "Used during the Abyss escape, as well as the reveal trailer. This changes region association only, not the agreed track rarity."
+  },
+  "hollow-ability-world-sense": {
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "source": "https://hollowknight.wiki/w/World_Sense",
+    "reason": "Acquired from the lore tablet beside the bench."
+  },
+  "hollow-boss-brothers-oro-mato": {
+    "areas": [
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Brothers_Oro_and_Mato",
+    "reason": "Final encounter of Pantheon of the Master."
+  },
+  "hollow-boss-traitor-lord": {
+    "areas": [
+      "Queen's Gardens",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Traitor_Lord",
+    "reason": "Garden encounter and Godhome rematches; correct singular Garden spelling."
+  },
+  "hollow-enemy-revek": {
+    "areas": [
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Resting_Grounds",
+    "reason": "Guardian of Spirits' Glade."
+  },
+  "hollow-npc-unnamed-moth": {
+    "areas": [
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Resting_Grounds",
+    "reason": "Shrine of Believers reached through Spirits' Glade."
+  },
+  "hollow-music-daughter-of-hallownest": {
+    "areas": [
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Godhome Hornet rematch arrangement."
+  },
+  "hollow-music-nightmare-lantern-interlude": {
+    "areas": [
+      "Howling Cliffs"
+    ],
+    "source": "https://hollowknight.wiki/w/Howling_Cliffs",
+    "reason": "The Grimm Troupe summoning lantern is here."
+  },
+  "hollow-music-npc-room-optional": {
+    "areas": [
+      "Beast's Den"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Documented distorted use in Beast's Den."
+  },
+  "hollow-music-pale-court": {
+    "areas": [
+      "White Palace"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Thematic association only: album-exclusive White Palace arrangement."
+  },
+  "hollow-music-radiance": {
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "source": "https://hollowknight.wiki/w/The_Radiance",
+    "reason": "Encounter accessed during the Hollow Knight battle."
+  },
+  "hollow-music-nightmare-king": {
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Nightmare King encounter and Godhome rematch."
+  },
+  "hollow-music-the-grimm-troupe": {
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Grimm encounter and Godhome rematch."
+  },
+  "hollow-music-truth-beauty-and-hatred": {
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Grey Prince Zote encounter and Godhome rematch."
+  },
+  "silksong-boss-crust-king-khann": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Crust_King_Khann",
+    "reason": "Coral Tower memory within Sands of Karak."
+  },
+  "silksong-boss-summoned-saviour": {
+    "areas": [
+      "Bone Bottom"
+    ],
+    "source": "https://hollowknight.wiki/w/Summoned_Saviour",
+    "reason": "Steel Soul encounter southwest of Bonegrave."
+  },
+  "silksong-boss-voltvyrm": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Voltvyrm",
+    "reason": "Voltnest lies in northern Sands of Karak."
+  },
+  "silksong-memento-guardians-memento": {
+    "areas": [
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Putrified_Ducts",
+    "reason": "Awarded by Seth at Fleatopia after beating his game records."
+  },
+  "silksong-music-awakening": {
+    "areas": [
+      "The Cradle"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Major use in the Cradle and Grand Mother Silk fight; other Silk Heart sequences are not exhaustive regional requirements."
+  },
+  "silksong-music-bell-beast": {
+    "areas": [
+      "The Marrow"
+    ],
+    "source": "https://hollowknight.wiki/w/Bell_Beast",
+    "reason": "First fixed Bell Beast encounter. Bell Eater location varies."
+  },
+  "silksong-music-dark-descent": {
+    "areas": [
+      "The Abyss",
+      "Bone Bottom"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Abyss theme and Summoned Saviour use; also used in other Act 3 fights."
+  },
+  "silksong-music-fleatopia": {
+    "areas": [
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Fleatopia settlement theme."
+  },
+  "silksong-music-lace": {
+    "areas": [
+      "Deep Docks",
+      "The Cradle"
+    ],
+    "source": "https://hollowknight.wiki/w/Lace",
+    "reason": "Two principal boss encounters."
+  },
+  "silksong-music-lace-silksong-sample": {
+    "areas": [
+      "Deep Docks",
+      "The Cradle"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Thematic association with the early release of Lace's battle track."
+  },
+  "silksong-music-last-dive": {
+    "areas": [
+      "The Abyss"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Final descent sequence."
+  },
+  "silksong-music-lost-lace": {
+    "areas": [
+      "The Abyss"
+    ],
+    "source": "https://hollowknight.wiki/w/Lost_Lace",
+    "reason": "Act 3 final encounter."
+  },
+  "silksong-music-nyleth": {
+    "areas": [
+      "Grand Gate"
+    ],
+    "source": "https://hollowknight.wiki/w/Nyleth",
+    "reason": "Nyleth's encounter is in Grand Gate; also used for Shrine Guardian Seth."
+  },
+  "silksong-enemy-alita": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-corrcrust-karaka": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-kai": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-kakri": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-karak-gor": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-karaka": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-spinebeak-kai": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-steelspine-kai": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-yago": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-yuma": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
+  },
+  "silksong-enemy-yumama": {
+    "areas": [
+      "Sands of Karak"
+    ],
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak",
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak."
   }
 }

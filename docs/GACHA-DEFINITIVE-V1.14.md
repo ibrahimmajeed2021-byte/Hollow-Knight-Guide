@@ -42,3 +42,6 @@ Run `npm run build:api && node scripts/audit-definitive-catalogue.mjs && node sc
 
 ## Regional evidence review — first batch
 Explicit same-game location overrides for thirteen cards, including individual Dreamers, named fleas and soundtrack usage. Real shared encounters and parent inheritance remain. General music may remain game-wide. No cards, rarities, scores or theme designs change. The build reports every membership addition/removal, and exact old requirements for themes with added cards. Before deployment, bundle that verified v1.13 snapshot in the game, migrate earned regional rewards once, and verify old/new requirements against the production baseline. Further regional and rarity source checks remain open.
+
+## Remaining unassigned cards — second batch
+All 75 previously unassigned IDs inventoried. {"assigned":37,"game-wide":22,"needs-source-review":11,"unrepresented-region":4,"upcoming-content":1}. Exact supported associations added without forcing game-wide tracks, travelling encounters, aggregate cards, unrepresented surface locations or upcoming content into unrelated collections. Bay Hermit Crab remains a collectible with an existing ID pending future content review. Remaining uncertain cards explicitly marked for source review. The old regional snapshot must be regenerated and compared against v1.13 production before release.

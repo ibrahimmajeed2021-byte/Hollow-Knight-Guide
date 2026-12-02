@@ -257,7 +257,12 @@ const regionalChanges=regionalThemes.themes.flatMap(t=>{
  return added.length||removed.length?[{themeId:t.id,name:t.name,game:t.game,previousCount:old.length,currentCount:next.length,added,removed}]:[];
 });
 const legacyRegionalRequirements=Object.fromEntries(regionalChanges.filter(t=>t.added.length).map(t=>[t.themeId,oldRegionalById.get(t.themeId).requirement.requiredCardIds]));
-write("gacha/regional-review-report.json",{schemaVersion:1,reviewedCards:regionalReview,changes:regionalChanges,legacyRegionalRequirements});
+const reviewedUnassigned=JSON.parse(readFileSync(join(root,"src/data/gacha-unassigned-review.json"),"utf8"));
+for(const [id,entry] of Object.entries(reviewedUnassigned)){
+ if(!previewCards.some(c=>c.id===id))throw Error("Unassigned review identity missing: "+id);
+ if((entry.status==="assigned")===regionalThemes.audit.unassignedCards.some(c=>c.id===id))throw Error("Unassigned review result mismatch: "+id);
+}
+write("gacha/regional-review-report.json",{schemaVersion:1,reviewedCards:regionalReview,reviewedUnassigned,changes:regionalChanges,legacyRegionalRequirements});
 console.log("REGIONAL_REVIEW_SUMMARY "+JSON.stringify({reviewed:Object.keys(regionalReview).length,changedThemes:regionalChanges.length,added:regionalChanges.reduce((n,t)=>n+t.added.length,0),removed:regionalChanges.reduce((n,t)=>n+t.removed.length,0),unassigned:regionalThemes.audit.unassignedCards.length}));
 console.log("REGIONAL_LEGACY_REQUIREMENTS "+JSON.stringify(legacyRegionalRequirements));
 const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityConfig.rarities,regionalThemes);

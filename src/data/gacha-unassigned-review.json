@@ -1,0 +1,495 @@
+{
+  "hollow-ability-world-sense": {
+    "status": "assigned",
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "reason": "Acquired from the lore tablet beside the bench.",
+    "source": "https://hollowknight.wiki/w/World_Sense"
+  },
+  "hollow-boss-brothers-oro-mato": {
+    "status": "assigned",
+    "areas": [
+      "Godhome"
+    ],
+    "reason": "Final encounter of Pantheon of the Master.",
+    "source": "https://hollowknight.wiki/w/Brothers_Oro_and_Mato"
+  },
+  "hollow-boss-traitor-lord": {
+    "status": "assigned",
+    "areas": [
+      "Queen's Gardens",
+      "Godhome"
+    ],
+    "reason": "Garden encounter and Godhome rematches; correct singular Garden spelling.",
+    "source": "https://hollowknight.wiki/w/Traitor_Lord"
+  },
+  "hollow-ending-passing-of-the-age": {
+    "status": "game-wide",
+    "reason": "Cross-region Mister Mushroom journey and epilogue; no single decisive encounter.",
+    "source": "https://hollowknight.wiki/w/Endings_(Hollow_Knight)"
+  },
+  "hollow-enemy-lifeseed": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": "https://hollowknight.wiki/w/Lifeseed"
+  },
+  "hollow-enemy-revek": {
+    "status": "assigned",
+    "areas": [
+      "Resting Grounds"
+    ],
+    "reason": "Guardian of Spirits' Glade.",
+    "source": "https://hollowknight.wiki/w/Resting_Grounds"
+  },
+  "hollow-music-abandoned-temple": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-daughter-of-hallownest": {
+    "status": "assigned",
+    "areas": [
+      "Godhome"
+    ],
+    "reason": "Godhome Hornet rematch arrangement.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-music-decisive-battle": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-dream": {
+    "status": "game-wide",
+    "reason": "General dream cue.",
+    "source": null
+  },
+  "hollow-music-dream-battle": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-dream-cello": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-dreamers": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-enter-hallownest": {
+    "status": "game-wide",
+    "reason": "Trailer music.",
+    "source": null
+  },
+  "hollow-music-hollow-knight": {
+    "status": "game-wide",
+    "reason": "Main menu theme.",
+    "source": null
+  },
+  "hollow-music-mage-under-glass": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-nightmare-king": {
+    "status": "assigned",
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "reason": "Nightmare King encounter and Godhome rematch.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-music-nightmare-lantern-interlude": {
+    "status": "assigned",
+    "areas": [
+      "Howling Cliffs"
+    ],
+    "reason": "The Grimm Troupe summoning lantern is here.",
+    "source": "https://hollowknight.wiki/w/Howling_Cliffs"
+  },
+  "hollow-music-npc-room-optional": {
+    "status": "assigned",
+    "areas": [
+      "Beast's Den"
+    ],
+    "reason": "Documented distorted use in Beast's Den.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-music-pale-court": {
+    "status": "assigned",
+    "areas": [
+      "White Palace"
+    ],
+    "reason": "Thematic association only: album-exclusive White Palace arrangement.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-music-radiance": {
+    "status": "assigned",
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "reason": "Encounter accessed during the Hollow Knight battle.",
+    "source": "https://hollowknight.wiki/w/The_Radiance"
+  },
+  "hollow-music-reflection": {
+    "status": "game-wide",
+    "reason": "General resting cue.",
+    "source": null
+  },
+  "hollow-music-reflection-gramophone-bench": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-shade-approach": {
+    "status": "game-wide",
+    "reason": "Shade approach cue is not confined to a fixed area.",
+    "source": null
+  },
+  "hollow-music-suspense": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "hollow-music-the-grimm-troupe": {
+    "status": "assigned",
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "reason": "Grimm encounter and Godhome rematch.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-music-the-shade": {
+    "status": "game-wide",
+    "reason": "Shade encounter can occur throughout Hallownest.",
+    "source": null
+  },
+  "hollow-music-truth-beauty-and-hatred": {
+    "status": "assigned",
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "reason": "Grey Prince Zote encounter and Godhome rematch.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
+  },
+  "hollow-npc-grub": {
+    "status": "game-wide",
+    "reason": "Aggregate NPC card; existing separate item card represents regional grub pickups.",
+    "source": "https://hollowknight.wiki/w/Grub"
+  },
+  "hollow-npc-last-stag": {
+    "status": "game-wide",
+    "reason": "Travelling NPC rather than one fixed habitat.",
+    "source": "https://hollowknight.wiki/w/Last_Stag"
+  },
+  "hollow-npc-spirits": {
+    "status": "game-wide",
+    "reason": "Aggregate of spirits across Hallownest.",
+    "source": "https://hollowknight.wiki/w/Spirits"
+  },
+  "hollow-npc-unnamed-moth": {
+    "status": "assigned",
+    "areas": [
+      "Resting Grounds"
+    ],
+    "reason": "Shrine of Believers reached through Spirits' Glade.",
+    "source": "https://hollowknight.wiki/w/Resting_Grounds"
+  },
+  "hollow-npc-unnamed-npcs": {
+    "status": "game-wide",
+    "reason": "Aggregate of unrelated minor NPCs.",
+    "source": "https://hollowknight.wiki/w/Unnamed_NPCs_(Hollow_Knight)"
+  },
+  "silksong-ability-beastling-call": {
+    "status": "game-wide",
+    "reason": "Acquired after variable Bellway encounter.",
+    "source": "https://hollowknight.wiki/w/Beastling_Call"
+  },
+  "silksong-ability-bind": {
+    "status": "game-wide",
+    "reason": "Starting ability.",
+    "source": "https://hollowknight.wiki/w/Bind"
+  },
+  "silksong-boss-bell-eater": {
+    "status": "game-wide",
+    "reason": "Act 3 encounter location depends on player's Bellway choice.",
+    "source": null
+  },
+  "silksong-boss-crust-king-khann": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Coral Tower memory within Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Crust_King_Khann"
+  },
+  "silksong-boss-summoned-saviour": {
+    "status": "assigned",
+    "areas": [
+      "Bone Bottom"
+    ],
+    "reason": "Steel Soul encounter southwest of Bonegrave.",
+    "source": "https://hollowknight.wiki/w/Summoned_Saviour"
+  },
+  "silksong-boss-voltvyrm": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Voltnest lies in northern Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Voltvyrm"
+  },
+  "silksong-ending-passing-of-the-age": {
+    "status": "game-wide",
+    "reason": "Cross-region epilogue.",
+    "source": "https://hollowknight.wiki/w/Endings_(Silksong)"
+  },
+  "silksong-enemy-alita": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-corrcrust-karaka": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-garpid": {
+    "status": "unrepresented-region",
+    "reason": "Border Caves is not a current regional theme.",
+    "source": "https://hollowknight.wiki/w/Garpid"
+  },
+  "silksong-enemy-imoba": {
+    "status": "unrepresented-region",
+    "reason": "Border Caves is not a current regional theme.",
+    "source": "https://hollowknight.wiki/w/Imoba"
+  },
+  "silksong-enemy-kai": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-kakri": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-karak-gor": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-karaka": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-skrill": {
+    "status": "unrepresented-region",
+    "reason": "Surface of Pharloom is not a current regional theme.",
+    "source": "https://hollowknight.wiki/w/Skrill"
+  },
+  "silksong-enemy-spinebeak-kai": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-steelspine-kai": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-yago": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-yuma": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-enemy-yumama": {
+    "status": "assigned",
+    "areas": [
+      "Sands of Karak"
+    ],
+    "reason": "Listed inhabitant of Coral Tower memory, which belongs to Sands of Karak.",
+    "source": "https://hollowknight.wiki/w/Sands_of_Karak"
+  },
+  "silksong-memento-guardians-memento": {
+    "status": "assigned",
+    "areas": [
+      "Putrified Ducts"
+    ],
+    "reason": "Awarded by Seth at Fleatopia after beating his game records.",
+    "source": "https://hollowknight.wiki/w/Putrified_Ducts"
+  },
+  "silksong-memento-surface-memento": {
+    "status": "unrepresented-region",
+    "reason": "Nameless Town is not a current regional theme.",
+    "source": "https://hollowknight.wiki/w/Surface_Memento"
+  },
+  "silksong-music-awakening": {
+    "status": "assigned",
+    "areas": [
+      "The Cradle"
+    ],
+    "reason": "Major use in the Cradle and Grand Mother Silk fight; other Silk Heart sequences are not exhaustive regional requirements.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
+  },
+  "silksong-music-bell-beast": {
+    "status": "assigned",
+    "areas": [
+      "The Marrow"
+    ],
+    "reason": "First fixed Bell Beast encounter. Bell Eater location varies.",
+    "source": "https://hollowknight.wiki/w/Bell_Beast"
+  },
+  "silksong-music-cut-through": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "silksong-music-dark-descent": {
+    "status": "assigned",
+    "areas": [
+      "The Abyss",
+      "Bone Bottom"
+    ],
+    "reason": "Abyss theme and Summoned Saviour use; also used in other Act 3 fights.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
+  },
+  "silksong-music-fleatopia": {
+    "status": "assigned",
+    "areas": [
+      "Putrified Ducts"
+    ],
+    "reason": "Fleatopia settlement theme.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
+  },
+  "silksong-music-incisive-battle": {
+    "status": "needs-source-review",
+    "reason": "Available evidence does not yet establish a safe regional requirement.",
+    "source": null
+  },
+  "silksong-music-lace": {
+    "status": "assigned",
+    "areas": [
+      "Deep Docks",
+      "The Cradle"
+    ],
+    "reason": "Two principal boss encounters.",
+    "source": "https://hollowknight.wiki/w/Lace"
+  },
+  "silksong-music-lace-silksong-sample": {
+    "status": "assigned",
+    "areas": [
+      "Deep Docks",
+      "The Cradle"
+    ],
+    "reason": "Thematic association with the early release of Lace's battle track.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
+  },
+  "silksong-music-last-dive": {
+    "status": "assigned",
+    "areas": [
+      "The Abyss"
+    ],
+    "reason": "Final descent sequence.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)"
+  },
+  "silksong-music-lost-lace": {
+    "status": "assigned",
+    "areas": [
+      "The Abyss"
+    ],
+    "reason": "Act 3 final encounter.",
+    "source": "https://hollowknight.wiki/w/Lost_Lace"
+  },
+  "silksong-music-nyleth": {
+    "status": "assigned",
+    "areas": [
+      "Grand Gate"
+    ],
+    "reason": "Nyleth's encounter is in Grand Gate; also used for Shrine Guardian Seth.",
+    "source": "https://hollowknight.wiki/w/Nyleth"
+  },
+  "silksong-music-repose": {
+    "status": "game-wide",
+    "reason": "General rest music.",
+    "source": null
+  },
+  "silksong-music-reprieve": {
+    "status": "game-wide",
+    "reason": "Act 3 rest music.",
+    "source": null
+  },
+  "silksong-music-silksong": {
+    "status": "game-wide",
+    "reason": "Main menu theme.",
+    "source": null
+  },
+  "silksong-music-sister-of-the-void": {
+    "status": "game-wide",
+    "reason": "Act 3 credits.",
+    "source": null
+  },
+  "silksong-npc-bay-hermit-crab": {
+    "status": "upcoming-content",
+    "reason": "Source describes an upcoming NPC in Pharloom Bay; retain card ID and rarity for compatibility. No claim of a base-game living NPC encounter.",
+    "source": "https://hollowknight.wiki/w/Bay_Hermit_Crab"
+  },
+  "silksong-npc-beastlings": {
+    "status": "game-wide",
+    "reason": "Travel companions summoned throughout Pharloom.",
+    "source": "https://hollowknight.wiki/w/Beastlings"
+  },
+  "silksong-objective-defeat-beast-in-the-bells": {
+    "status": "game-wide",
+    "reason": "Variable Bellway objective.",
+    "source": "https://hollowknight.wiki/w/Acts"
+  },
+  "silksong-tool-compass": {
+    "status": "game-wide",
+    "reason": "Purchased from travelling merchant Shakra.",
+    "source": "https://hollowknight.wiki/w/Compass"
+  }
+}
