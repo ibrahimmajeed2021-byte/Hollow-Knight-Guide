@@ -206,5 +206,152 @@
     "source": "https://hollowknight.wiki/w/Zote_the_Mighty",
     "reason": "Both Zote labels may refer to the same base-game character. Review source records for variant identity before making a category change; stable IDs must not be removed.",
     "reviewStatus": "identity-review-pending"
+  },
+  "hollow-enemy-flukemunga": {
+    "source": "https://hollowknight.wiki/w/Flukemunga",
+    "reason": "Large dangerous enemy on the route to the Junk Pit, not a routine starting-region encounter.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-nail-art-cyclone-slash": {
+    "source": "https://hollowknight.wiki/w/Cyclone_Slash",
+    "reason": "Taught by Mato in Howling Cliffs; early optional exploration and training rather than endgame acquisition.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-crossroads": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Ordinary soundtrack of the initial Forgotten Crossroads region.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-enemy-grimmkin-master": {
+    "source": "https://hollowknight.wiki/w/Grimmkin_Master",
+    "reason": "Ritual-specific encounter with Grimmchild equipped; stronger than the Novice, less advanced than Nightmare.",
+    "previousRarity": "common",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-hornet": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Heard at Hornet Protector in Greenpath, even though reused for the later fight.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-enemy-gorgeous-husk": {
+    "source": "https://hollowknight.wiki/w/Gorgeous_Husk",
+    "reason": "Single non-respawning enemy in a hidden City of Tears room; uncommon discovery, relatively simple combat.",
+    "previousRarity": "common",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "hollow-music-forgotten-crossroads-bass": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Variant of the early Forgotten Crossroads soundtrack, not an independent late-game encounter.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-claim-heart-of-the-wild": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Act 3 objective requiring Karmelita and Hunter's Heart; align with Heart of the Woods.",
+    "previousRarity": "common",
+    "rarity": "epic",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-claim-heart-of-might": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "One of the parallel Old Heart objectives; align with Heart of the Wild and Heart of the Woods.",
+    "previousRarity": "legendary",
+    "rarity": "epic",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-seek-the-old-hearts": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Act 3 multi-boss quest requiring three Old Hearts; substantially later and more involved than introductory objectives.",
+    "previousRarity": "common",
+    "rarity": "legendary",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-seek-awaiting-the-end": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Only available after entering Act 3, despite the destination being an early region.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-seek-the-dark-below": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Act 3 objective involving the descent into the Abyss; the early Deep Docks location does not determine access.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-objective-seek-spell-seeker": {
+    "source": "https://hollowknight.wiki/w/Acts",
+    "reason": "Requires the Act 3 Abyss sequence before returning to the Snail Shamans.",
+    "previousRarity": "common",
+    "rarity": "rare",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-tool-warding-bell": {
+    "source": "https://hollowknight.wiki/w/Tools",
+    "reason": "Fixed pickup in Far Fields, an early route; no late-game quest gate.",
+    "previousRarity": "rare",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-tool-pimpillo": {
+    "source": "https://hollowknight.wiki/w/Pimpillo",
+    "reason": "Hidden Greymoor crafting station and Craftmetal requirement, available in Act 1.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-tool-pollip-pouch": {
+    "source": "https://hollowknight.wiki/w/Rite_of_the_Pollip",
+    "reason": "Gathering quest in Shellwood; optional Act 1 acquisition rather than late-game combat reward.",
+    "previousRarity": "rare",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-tool-druids-eyes": {
+    "source": "https://hollowknight.wiki/w/Tools",
+    "reason": "Moss Druid upgrades the early Druid's Eye for four more Mossberries after Berry Picking.",
+    "previousRarity": "epic",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-tool-magnetite-dice": {
+    "source": "https://hollowknight.wiki/w/Tools",
+    "reason": "Can be won from Lumble the Lucky in Act 1; alternate later acquisition exists.",
+    "previousRarity": "epic",
+    "rarity": "uncommon",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-hunters-trail": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Ordinary regional music of Hunter's March, an Act 1 area.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-lace": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "First heard during Lace's early encounter; distinguish the protected Lost Lace track.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
+  },
+  "silksong-music-lace-silksong-sample": {
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
+    "reason": "Released on the same official two-track preview album as the Common Bonebottom sample; early encounter theme.",
+    "previousRarity": "uncommon",
+    "rarity": "common",
+    "reviewStatus": "source-reviewed-tier-adjustment"
   }
 }

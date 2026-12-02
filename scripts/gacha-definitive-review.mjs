@@ -22,7 +22,10 @@ export function applyDefinitiveReviews(cards){
   if(!review)return card;
   return {...card,...(review.category?{category:review.category,legacyCategory:review.previousCategory,packEligible:false}:{}),...(review.rarity?{rarity:review.rarity,rarityBasis:review.reason,rarityMethod:"definitive-encounter-review",rarityStatus:"reviewed",packEligible:false}:{}),catalogueReview:review};
  });
- for(const [tier,count] of Object.entries(TARGET_COUNTS))if(next.filter(c=>c.rarity===tier).length!==count)throw Error("Definitive rarity count changed: "+tier);
+ for(const [tier,count] of Object.entries(TARGET_COUNTS)){
+  if(next.filter(c=>c.rarity===tier).length!==count)throw Error("Definitive rarity count changed: "+tier);
+  for(const game of ["hollow","silksong"])if(next.filter(c=>c.game===game&&c.rarity===tier).length!==cards.filter(c=>c.game===game&&c.rarity===tier).length)throw Error("Game rarity count changed: "+game+" "+tier);
+ }
  if(catalogueFingerprint(baselineCatalogue(next))!==BASELINE_REVISION)throw Error("Unexpected identity change");
  return next;
 }

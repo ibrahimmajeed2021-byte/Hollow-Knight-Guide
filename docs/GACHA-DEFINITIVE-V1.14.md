@@ -32,3 +32,7 @@ Five further subject/local-landmark images and 21 explicitly labelled contextual
 ## Encounter-based review batch 1
 
 17 explicit tier adjustments across both games, with 12 retained assignments documented. The six promoted enemies are more restricted or later than their initial classification. Five fixed earlier progression acquisitions move Rare to Uncommon, and six early soundtrack cards move Uncommon to Common. These are design judgments supported by source-linked encounter/acquisition facts, not objective game-native rarity ratings. Totals remain 370/250/210/155/84/13, including each game's tier totals. All thirteen Mythics remain unchanged. Zote's two legacy IDs remain pending identity review. Audit coverage is partial; other cards remain candidates, not source-reviewed. A coordinated save reward migration is required before release.
+
+## Full-catalogue screening: second adjustment batch
+
+The complete ID/tier manifest was inspected by game and category, including bosses, enemies, NPCs, areas, equipment, upgrades, music, endings, and quests. Twenty-one further source-linked adjustments are explicit in gacha-definitive-reviews.json. Keep all per-game and combined tier counts identical to v1.13.0. This is a catalogue-wide screening and targeted source-verification pass, not 1,082 independently sourced encounters; unresolved entries remain marked for review. No automatic tier assignments based on alphabetical order or unsupported assumptions.
