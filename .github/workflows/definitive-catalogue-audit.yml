@@ -18,6 +18,20 @@ jobs:
       - run: npm run audit:gacha-descriptions
       - run: node scripts/audit-definitive-catalogue.mjs
       - run: node scripts/audit-gacha-rarity-screening.mjs
+      - run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          const read=n=>JSON.parse(readFileSync('public/api/gacha/'+n+'.json'));
+          const cards=read('preview-cards'), audit=read('theme-audit'),themes=read('themes').themes;
+          const byId=new Map(cards.map(c=>[c.id,c]));
+          for(const {id} of audit.unassignedCards){
+            const c=byId.get(id);
+            console.log('UNASSIGNED '+JSON.stringify({id,name:c.name,description:c.description,location:c.firstEncounter?.location,areas:c.encounterEvidence?.areas,locations:c.locations,source:c.wikiUrl||c.encounterEvidence?.sourceUrl||c.descriptionSource?.url}));
+          }
+          const counts=new Map();
+          for(const t of themes)for(const id of t.requirement.requiredCardIds)counts.set(id,[...(counts.get(id)||[]),t.name]);
+          for(const [id,regions] of counts)if(regions.length>=8)console.log('BROAD '+JSON.stringify({id,regions}));
+          JS
       - uses: actions/upload-artifact@v4
         with:
           name: definitive-catalogue-review
