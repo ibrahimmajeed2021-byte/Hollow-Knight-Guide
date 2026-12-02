@@ -25,3 +25,6 @@ Added 23 location-specific in-game screenshots. Each thumbnail was opened and in
 Ten additional verified screenshots: Eternal Ordeal, Dreamers, Unnamed Moth, Zote arena encounter, Tipp & Pill, Weavenest Absolom entrance, Cindril bench, Murglin interior, Cogwork Statues, and Silksong Mister Mushroom. Expected remaining symbolic cards: 28. Rights review still required.
 
 Lake of Unn shrine and Teacher's Archives lore tablet screenshots inspected and added. Expected remaining symbolic cards: 26.
+
+## Remaining artwork batch
+Five further subject/local-landmark images and 21 explicitly labelled contextual substitutes. The latter retain `needsSpecificArtwork:true` for future refinement but use a related item, parent region, NPC location, or grave image as their primary art. Contextual donors are explicit, same-game and already mapped, not chosen randomly. No cards or region requirements change. The original symbolic SVG remains a network-failure fallback. Public reuse permission remains unresolved.

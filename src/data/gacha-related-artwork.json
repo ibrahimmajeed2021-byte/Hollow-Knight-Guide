@@ -1,0 +1,88 @@
+{
+  "hollow-area-cast-off-shell": {
+    "sourceCardId": "hollow-key-item-kings-brand",
+    "note": "King's Brand is acquired inside the Cast-Off Shell."
+  },
+  "hollow-area-failed-tramway": {
+    "sourceCardId": "hollow-key-item-tram-pass",
+    "note": "The Tram Pass is acquired from a wreck in the Failed Tramway."
+  },
+  "hollow-area-hidden-station": {
+    "sourceCardId": "hollow-area-ancient-basin",
+    "note": "Hidden Station is a subarea of Ancient Basin."
+  },
+  "hollow-area-palace-grounds": {
+    "sourceCardId": "hollow-area-ancient-basin",
+    "note": "Palace Grounds lies within Ancient Basin."
+  },
+  "hollow-challenge-unlock-godhome": {
+    "sourceCardId": "hollow-npc-godseeker",
+    "note": "Freeing the Godseeker enables access to Godhome."
+  },
+  "hollow-npc-little-fool": {
+    "sourceCardId": "hollow-area-colosseum-of-fools",
+    "note": "Little Fool collects trial fees at the Colosseum."
+  },
+  "hollow-npc-nailmaster-mato": {
+    "sourceCardId": "hollow-nail-art-cyclone-slash",
+    "note": "Mato teaches Cyclone Slash."
+  },
+  "hollow-npc-spirits": {
+    "sourceCardId": "hollow-area-resting-grounds",
+    "note": "Resting Grounds contains Spirits' Glade; represents the group, not every spirit."
+  },
+  "hollow-npc-unnamed-npcs": {
+    "sourceCardId": "hollow-npc-unnamed-moth",
+    "note": "An example of an unnamed NPC, not a portrait of the whole group."
+  },
+  "silksong-area-chapel-of-the-reaper": {
+    "sourceCardId": "silksong-crest-reaper-crest",
+    "note": "The Reaper Crest is obtained at this chapel."
+  },
+  "silksong-area-chapel-of-the-wanderer": {
+    "sourceCardId": "silksong-crest-wanderer-crest",
+    "note": "The Wanderer Crest is obtained at this chapel."
+  },
+  "silksong-area-citadel-spa": {
+    "sourceCardId": "silksong-area-choral-chambers",
+    "note": "Citadel Spa is a subarea of Choral Chambers."
+  },
+  "silksong-area-first-shrine": {
+    "sourceCardId": "silksong-area-songclave",
+    "note": "First Shrine is the sanctuary in Songclave."
+  },
+  "silksong-area-grand-bellway": {
+    "sourceCardId": "silksong-area-choral-chambers",
+    "note": "Grand Bellway is in Choral Chambers."
+  },
+  "silksong-area-mosshome": {
+    "sourceCardId": "silksong-area-bone-bottom",
+    "note": "Mosshome is associated with Bone Bottom and its pilgrims."
+  },
+  "silksong-area-the-forum": {
+    "sourceCardId": "silksong-area-high-halls",
+    "note": "The Forum is a subarea of High Halls."
+  },
+  "silksong-area-weavenest-karn": {
+    "sourceCardId": "silksong-area-wormways",
+    "note": "Weavenest Karn is a subarea of Wormways."
+  },
+  "silksong-npc-beastlings": {
+    "sourceCardId": "silksong-ability-beastling-call",
+    "note": "The Beastling Call summons the Beastlings."
+  },
+  "silksong-npc-humble-pilgrim": {
+    "sourceCardId": "silksong-area-songclave",
+    "note": "Humble Pilgrim is found in Songclave; this is location art."
+  },
+  "silksong-npc-scared-pilgrim": {
+    "sourceCardId": "silksong-area-songclave",
+    "note": "Scared Pilgrim rests in Songclave; this is location art."
+  },
+  "hollow-npc-the-traitors-child": {
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/87/Screenshot_HK_Grey_Mourner_04.png/800px-Screenshot_HK_Grey_Mourner_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Grey_Mourner_04.png",
+    "name": "Traitors' Child's grave",
+    "note": "The screenshot depicts the grave with flowers, not the spirit."
+  }
+}

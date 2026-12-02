@@ -97,3 +97,16 @@ test("public wiki HTML requires article metadata, license and actual prose",()=>
  assert.equal(chooseExcerpt(result.text),"They crawl across walls and floors with their protective spines.");
  assert.equal(articleFromHtml(html.replace("by-sa/3.0/","by-nc/3.0/")),null);
 });
+
+import {applyRelatedArtwork} from "./gacha-related-artwork.mjs";
+test("contextual substitutes retain identity and fallback, disclose provenance, and reject wrong-game donors",()=>{
+ const target={id:"hollow-area-a",game:"hollow",category:"area",rarity:"rare",name:"A",needsSpecificArtwork:true,artworkDesign:"reference",imageUrl:"https://example.org/a.svg",cardFallbackUrl:"https://example.org/a.svg",artworkComposition:{mode:"standalone"}};
+ const donor={id:"hollow-area-b",game:"hollow",name:"B",artworkStatus:"specific",imageUrl:"https://example.org/b.png",artworkSource:"https://example.org/source"};
+ const rules={[target.id]:{sourceCardId:donor.id,note:"Parent region"}};
+ const [next]=applyRelatedArtwork([target,donor],rules);
+ assert.equal(next.id,target.id);assert.equal(next.rarity,target.rarity);assert.equal(next.cardFallbackUrl,target.cardFallbackUrl);
+ assert.equal(next.artworkStatus,"related-reference");assert.equal(next.needsSpecificArtwork,true);assert.equal(next.artworkRelation.name,"B");assert.equal(next.imageUrl,donor.imageUrl);
+ assert.equal(next.artworkComposition,undefined);assert.equal(target.imageUrl,"https://example.org/a.svg");
+ assert.throws(()=>applyRelatedArtwork([target,{...donor,game:"silksong"}],rules),/Invalid contextual artwork donor/);
+ assert.throws(()=>applyRelatedArtwork([target,{...donor,needsSpecificArtwork:true}],rules),/Invalid contextual artwork donor/);
+});

@@ -2,7 +2,7 @@
 // distinguished from actual screenshots/portraits, and never called reviewed.
 import {mkdirSync,writeFileSync} from "node:fs";
 import {join} from "node:path";
-export const mappedArtwork=card=>Boolean(card.imageUrl)&&["specific","specific-reference","shared-item","composed"].includes(card.artworkStatus);
+export const mappedArtwork=card=>Boolean(card.imageUrl)&&["specific","specific-reference","shared-item","composed","related-reference"].includes(card.artworkStatus);
 const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"})[ch]);
 const hash=value=>{let h=2166136261;for(const c of value){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return h>>>0;};
 const palettes={hollow:[["#0b1830","#7895b5"],["#101c20","#87b8a5"],["#21162d","#b8a2dc"],["#231e15","#dfc078"]],silksong:[["#31131d","#e6a4a3"],["#292419","#e2c17e"],["#11282b","#9dc7b8"],["#292035","#ccb5dd"]]};

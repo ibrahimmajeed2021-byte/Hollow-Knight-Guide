@@ -744,5 +744,45 @@
     "status": "specific-reference",
     "visualReview": "Preview inspected; caption confirms exact location",
     "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-temple-of-the-black-egg": {
+    "file": "Temple Of The Black Egg Bench.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/c0/Temple_Of_The_Black_Egg_Bench.png/800px-Temple_Of_The_Black_Egg_Bench.png",
+    "source": "https://hollowknight.wiki/w/File:Temple_Of_The_Black_Egg_Bench.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-area-kings-pass": {
+    "file": "Lore Kings Pass 1.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/6/6a/Lore_Kings_Pass_1.png",
+    "source": "https://hollowknight.wiki/w/File:Lore_Kings_Pass_1.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-vog": {
+    "file": "Screenshot SS Vog 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/ba/Screenshot_SS_Vog_04.png/800px-Screenshot_SS_Vog_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Vog_04.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-hive-queen-vespa": {
+    "file": "Screenshot HK Hive 06.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a4/Screenshot_HK_Hive_06.png/800px-Screenshot_HK_Hive_06.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Hive_06.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-area-songclave": {
+    "file": "Save SS Songclave.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/a/a6/Save_SS_Songclave.png",
+    "source": "https://hollowknight.wiki/w/File:Save_SS_Songclave.png",
+    "status": "specific-reference",
+    "visualReview": "Image opened and visually checked against file page; subject or local landmark.",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
   }
 }

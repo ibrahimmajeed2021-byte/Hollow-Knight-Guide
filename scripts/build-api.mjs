@@ -1,3 +1,4 @@
+import {applyRelatedArtwork} from "./gacha-related-artwork.mjs";
 import {applyDefinitiveReviews} from "./gacha-definitive-review.mjs";
 import {rebalanceCatalogue,BALANCE_POLICY,LEGACY_REVISION,TARGET_COUNTS} from "./gacha-balance.mjs";
 // Generates the static JSON API into public/api from the data files in src/data.
@@ -239,7 +240,7 @@ const originalCatalog = rawCatalog.map(card => {
       assignment.approvedImageUrl === card.imageUrl &&
       (!card.artworkComposition?.backgroundImageUrl || assignment.approvedBackgroundImageUrl === card.artworkComposition.backgroundImageUrl)};
 });
-const catalog = applyDefinitiveReviews(rebalanceCatalogue(originalCatalog));
+const catalog = applyRelatedArtwork(applyDefinitiveReviews(rebalanceCatalogue(originalCatalog)));
 for(const c of catalog.filter(c=>c.legacyCategory))writeFileSync(join(out,"gacha/fallback-artwork",c.id+".svg"),referenceSvg(c));
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
@@ -262,7 +263,8 @@ const needsArtwork = catalog.filter(entry => !mappedArtwork(entry));
 write("gacha/catalog-audit.json", {
   total: catalog.length,
   catalogueRevision,
-  referenceArtwork: catalog.filter(c=>c.needsSpecificArtwork).length,
+  referenceArtwork: catalog.filter(c=>c.artworkDesign==="reference").length,
+  relatedArtwork:catalog.filter(c=>c.artworkStatus==="related-reference").length,
   needsSpecificArtwork:catalog.filter(c=>c.needsSpecificArtwork).map(({id,name,game,category})=>({id,name,game,category})),
   sourceRecordCount: catalogSources.reduce((total, source) => total + source.entries.length, 0),
   artworkMapped: catalog.length - needsArtwork.length,
@@ -283,7 +285,7 @@ write("gacha/catalog-audit.json", {
   encounterEvidenceCount: catalog.filter(c=>c.encounterEvidence).length,
   needsRarityReview: catalog.filter(c=>c.rarityStatus!=="reviewed").length,
 });
-console.log(`Gacha catalogue: ${previewCards.length}/${catalog.length} playable; ${catalog.filter(c=>c.needsSpecificArtwork).length} use symbolic reference artwork; ${needsArtwork.length} lack a mapped image`);
+console.log(`Gacha catalogue: ${previewCards.length}/${catalog.length} playable; ${catalog.filter(c=>c.artworkDesign==="reference").length} use symbolic reference artwork; ${catalog.filter(c=>c.artworkStatus==="related-reference").length} use contextual related artwork; ${needsArtwork.length} lack a mapped image`);
 
 // Optional, explicitly licensed streaming sources. Never upload the existing
 // copyrighted game soundtracks to the public site without redistribution rights.
