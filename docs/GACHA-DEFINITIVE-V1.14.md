@@ -10,3 +10,9 @@ Review order:
 5. Verify all previous card IDs, descriptions, soundtrack IDs, theme design tiers, scores, statistics, Normal and Endless saves, older backups and partially revealed packs. Test iPhone PWA update, accessibility and physical-device energy use.
 
 Stage 1 only inventories and flags cards for evidence-based review. It does not approve or change any card, bump the game version, or deploy either site.
+
+## First implementation batch
+
+Eight previously symbolic cards now reference visually inspected 800px wiki screenshots, with fallback SVGs retained. The wiki identifies these images as Team Cherry copyrighted material under its own fair-use rationale; permission to publish them in this web game is not established. Review usage rights before merging or deploying; the draft does not copy or rehost images. The wiki FAQ for game-related media is https://www.teamcherry.com.au/faq.
+
+The Hunter and Tiso are corrected to NPCs after the pinned rarity manifest is applied. Both keep their old IDs and exact rarity; the revised category fingerprint requires a matched app update. The other two initial encounter reviews (Battle Obble and Boofly) record source-backed proposed tiers only. A future rarity-changing batch must pair swaps and preserve previously earned rewards.

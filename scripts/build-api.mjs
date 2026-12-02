@@ -1,3 +1,4 @@
+import {applyDefinitiveReviews} from "./gacha-definitive-review.mjs";
 import {rebalanceCatalogue,BALANCE_POLICY,LEGACY_REVISION,TARGET_COUNTS} from "./gacha-balance.mjs";
 // Generates the static JSON API into public/api from the data files in src/data.
 // Run with: npm run build:api
@@ -11,7 +12,7 @@ import {applyWikiDescription} from "./gacha-wiki-descriptions.mjs";
 import { buildRegionalThemes } from "./gacha-regional-themes.mjs";
 import { proposeRarity } from "./gacha-rarity-proposals.mjs";
 import { composeGachaArtwork } from "./compose-gacha-artwork.mjs";
-import {addReferenceArtwork,mappedArtwork} from "./gacha-reference-artwork.mjs";
+import {addReferenceArtwork,mappedArtwork,referenceSvg} from "./gacha-reference-artwork.mjs";
 import {validatePlayableCatalogue} from "./gacha-pool-validation.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -238,7 +239,8 @@ const originalCatalog = rawCatalog.map(card => {
       assignment.approvedImageUrl === card.imageUrl &&
       (!card.artworkComposition?.backgroundImageUrl || assignment.approvedBackgroundImageUrl === card.artworkComposition.backgroundImageUrl)};
 });
-const catalog = rebalanceCatalogue(originalCatalog);
+const catalog = applyDefinitiveReviews(rebalanceCatalogue(originalCatalog));
+for(const c of catalog.filter(c=>c.legacyCategory))writeFileSync(join(out,"gacha/fallback-artwork",c.id+".svg"),referenceSvg(c));
 const unmatchedAssignments = Object.keys(assignments).filter(id => !catalog.some(card => card.id === id));
 const previewCards = catalog.filter(card => card.rarity && mappedArtwork(card));
 const releaseCards = catalog.filter(card => card.packEligible);

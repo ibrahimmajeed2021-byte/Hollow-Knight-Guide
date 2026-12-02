@@ -1,3 +1,4 @@
+import {baselineCatalogue} from "./gacha-definitive-review.mjs";
 import {readFileSync,writeFileSync} from "node:fs";
 import {resolve,join} from "node:path";
 import {fileURLToPath} from "node:url";
@@ -11,12 +12,12 @@ const legacy=JSON.parse(readFileSync(join(root,"src/data/gacha-balanced-rarities
 const overrides=JSON.parse(readFileSync(join(root,"src/data/gacha-rarity-assignments.json"),"utf8"));
 const tiers=config.rarities.map(r=>r.id);
 const expected=new Map(Object.entries(legacy.assigned).flatMap(([r,ids])=>ids.map(id=>[id,r])));
-if(validatePlayableCatalogue(cards,cards,config.rarities,regional)!==legacy.catalogueRevision||config.catalogueRevision!==legacy.catalogueRevision||regional.catalogueRevision!==legacy.catalogueRevision||expected.size!==cards.length||cards.some(c=>expected.get(c.id)!==c.rarity))throw Error("Baseline changed; audit requires the exact v1.13.0 catalogue.");
+if(validatePlayableCatalogue(cards,cards,config.rarities,regional)!==config.catalogueRevision||catalogueFingerprint(baselineCatalogue(cards))!==legacy.catalogueRevision||regional.catalogueRevision!==config.catalogueRevision||expected.size!==cards.length||cards.some(c=>expected.get(c.id)!==c.rarity))throw Error("Baseline changed; audit requires the exact v1.13.0 catalogue.");
 const memberships=new Map(cards.map(c=>[c.id,[]]));
 for(const t of regional.themes)for(const id of t.requirement.requiredCardIds)memberships.get(id).push(t.name);
 const counts=(items,key)=>Object.fromEntries([...new Set(items.map(key))].sort().map(k=>[k,items.filter(x=>key(x)===k).length]));
 const rows=cards.map(c=>{
- const original=overrides[c.id]||proposeRarity(c,c.encounterEvidence||{});
+ const original=overrides[c.id]||proposeRarity({...c,category:c.legacyCategory||c.category},c.encounterEvidence||{});
  const basis=overrides[c.id]?"explicit-override":original.method;
  const shift=tiers.indexOf(c.rarity)-tiers.indexOf(original.rarity);
  const flags=[];
@@ -26,7 +27,7 @@ const rows=cards.map(c=>{
  if(c.category==="boss"&&c.rarity==="common")flags.push("common-boss-review");
  if(c.category==="enemy"&&["legendary","mythic"].includes(c.rarity))flags.push("high-tier-enemy-review");
  if(!memberships.get(c.id).length)flags.push("no-region-membership-review");
- return {id:c.id,name:c.name,game:c.game,category:c.category,rarity:c.rarity,originalRarity:original.rarity,shift,basis,originalBasis:original.basis,firstEncounter:c.firstEncounter||null,encounterEvidence:c.encounterEvidence||null,locations:c.locations||[],regions:memberships.get(c.id),wikiUrl:c.wikiUrl||c.descriptionSource?.url||null,artworkStatus:c.artworkStatus,imageUrl:c.imageUrl,artworkSource:c.artworkSource||null,flags,reviewStatus:"pending-human-or-source-review"};
+ return {id:c.id,name:c.name,game:c.game,category:c.category,rarity:c.rarity,originalRarity:original.rarity,shift,basis,originalBasis:original.basis,firstEncounter:c.firstEncounter||null,encounterEvidence:c.encounterEvidence||null,locations:c.locations||[],regions:memberships.get(c.id),wikiUrl:c.wikiUrl||c.descriptionSource?.url||null,artworkStatus:c.artworkStatus,imageUrl:c.imageUrl,artworkSource:c.artworkSource||null,flags,reviewStatus:c.catalogueReview?.category?"category-source-reviewed":"pending-human-or-source-review",catalogueReview:c.catalogueReview||null};
 });
 const summary={revision:catalogueFingerprint(cards),cards:cards.length,games:counts(rows,r=>r.game),rarities:counts(rows,r=>r.rarity),originalBasis:counts(rows,r=>r.basis),symbolicArtwork:rows.filter(r=>r.flags.includes("symbolic-artwork")).length,withEncounterEvidence:rows.filter(r=>r.encounterEvidence).length,withoutRegion:rows.filter(r=>!r.regions.length).length,regions:regional.themes.length,flagCounts:counts(rows.flatMap(r=>r.flags),x=>x)};
 const report={summary,notes:["Flags identify review candidates, not proven mistakes.","A wiki location is not proof of first access; difficulty is a design judgement.","No rarity or region assignments are changed by this report."],rows};

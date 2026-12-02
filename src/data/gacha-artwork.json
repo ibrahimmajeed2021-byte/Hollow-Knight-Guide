@@ -400,5 +400,69 @@
     "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a3/Achievement_SS_Twisted_Child.png/64px-Achievement_SS_Twisted_Child.png",
     "status": "specific-reference",
     "source": "https://hollowknight.wiki/w/File:Achievement_SS_Twisted_Child.png"
+  },
+  "hollow-npc-blue-child-joni": {
+    "file": "Screenshot HK Joni 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/4/42/Screenshot_HK_Joni_01.png/800px-Screenshot_HK_Joni_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Joni_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-boss-the-hunter": {
+    "file": "Screenshot HK The Hunter 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/8f/Screenshot_HK_The_Hunter_01.png/800px-Screenshot_HK_The_Hunter_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_The_Hunter_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-relic-seeker-lemm": {
+    "file": "Screenshot HK Lemm 03.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/af/Screenshot_HK_Lemm_03.png/800px-Screenshot_HK_Lemm_03.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Lemm_03.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-nailmaster-oro": {
+    "file": "Screenshot HK Nailmaster Oro 04.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/e/e6/Screenshot_HK_Nailmaster_Oro_04.png/800px-Screenshot_HK_Nailmaster_Oro_04.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Nailmaster_Oro_04.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-millibelle-the-banker": {
+    "file": "Screenshot HK Millibelle 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/16/Screenshot_HK_Millibelle_01.png/800px-Screenshot_HK_Millibelle_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Millibelle_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-charm-lover-salubra": {
+    "file": "Screenshot HK Salubra 02.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/6/63/Screenshot_HK_Salubra_02.png/800px-Screenshot_HK_Salubra_02.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Salubra_02.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "hollow-npc-grubfather": {
+    "file": "Screenshot HK Grubfather 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/f/fd/Screenshot_HK_Grubfather_01.png/800px-Screenshot_HK_Grubfather_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_HK_Grubfather_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
+  },
+  "silksong-npc-flea-caravan": {
+    "file": "Screenshot SS Flea Caravan 01.png",
+    "url": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/09/Screenshot_SS_Flea_Caravan_01.png/800px-Screenshot_SS_Flea_Caravan_01.png",
+    "source": "https://hollowknight.wiki/w/File:Screenshot_SS_Flea_Caravan_01.png",
+    "status": "specific-reference",
+    "visualReview": "subject visible in 800px preview",
+    "rights": "Team Cherry; wiki fair-use file; separate webapp permission not established; draft only"
   }
 }

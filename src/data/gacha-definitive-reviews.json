@@ -1,0 +1,26 @@
+{
+  "hollow-boss-the-hunter": {
+    "category": "npc",
+    "previousCategory": "boss",
+    "source": "https://hollowknight.wiki/w/The_Hunter",
+    "reason": "Quest NPC in Greenpath; the Hunter's Mark scene is a fake boss introduction, not a fight."
+  },
+  "hollow-boss-tiso": {
+    "category": "npc",
+    "previousCategory": "boss",
+    "source": "https://hollowknight.wiki/w/Tiso",
+    "reason": "Travelling NPC encountered after Mothwing Cloak; no actual base-game fight, including the Godhome fake-out."
+  },
+  "hollow-enemy-battle-obble": {
+    "source": "https://hollowknight.wiki/w/Battle_Obble",
+    "reason": "Restricted to the second and third Colosseum trials, with tougher group combat. Common is likely too low.",
+    "recommendedRarity": "rare",
+    "reviewStatus": "pending-paired-rarity-rebalance"
+  },
+  "hollow-enemy-boofly": {
+    "source": "https://hollowknight.wiki/w/Boofly",
+    "reason": "Found in Kingdom's Edge but passive and does not retaliate. Later access alone does not make it a challenging encounter.",
+    "recommendedRarity": "uncommon",
+    "reviewStatus": "pending-paired-rarity-rebalance"
+  }
+}
