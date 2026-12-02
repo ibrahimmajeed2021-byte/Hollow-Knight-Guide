@@ -17,9 +17,12 @@ jobs:
       - run: npm run build:api
       - run: npm run audit:gacha-descriptions
       - run: node scripts/audit-definitive-catalogue.mjs
+      - run: node scripts/audit-gacha-rarity-screening.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: definitive-catalogue-review
           path: |
             public/api/gacha/definitive-catalogue-review.json
             public/api/gacha/definitive-catalogue-review.csv
+            review-output/full-rarity-screening.json
+            review-output/full-rarity-screening.csv

@@ -36,3 +36,6 @@ Five further subject/local-landmark images and 21 explicitly labelled contextual
 ## Full-catalogue screening: second adjustment batch
 
 The complete ID/tier manifest was inspected by game and category, including bosses, enemies, NPCs, areas, equipment, upgrades, music, endings, and quests. Twenty-one further source-linked adjustments are explicit in gacha-definitive-reviews.json. Keep all per-game and combined tier counts identical to v1.13.0. This is a catalogue-wide screening and targeted source-verification pass, not 1,082 independently sourced encounters; unresolved entries remain marked for review. No automatic tier assignments based on alphabetical order or unsupported assumptions.
+
+### Whole-catalogue evidence report
+Run `npm run build:api && node scripts/audit-definitive-catalogue.mjs && node scripts/audit-gacha-rarity-screening.mjs`. The new report has exactly one row per card, with category-specific evaluation criteria, current/previous rarity, known location/act/acquisition data, source record, evidence status, and decision or unresolved flags. The CSV and JSON are downloadable from the Guide audit run. It does not claim that every wiki page has been individually inspected. Provisional retains are not source approvals. The catalogue remains unchanged except for the explicit reviewed adjustments.
