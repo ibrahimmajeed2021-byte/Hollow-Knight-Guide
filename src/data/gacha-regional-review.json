@@ -466,5 +466,55 @@
     ],
     "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
     "reason": "False Knight and Failed Champion in Forgotten Crossroads, Watcher Knights in Watcher's Spire, and the scripted brief Hunter encounter in Greenpath. City of Tears inherits Watcher's Spire."
+  },
+  "hollow-boss-elder-hu": {
+    "areas": [
+      "Fungal Wastes",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Elder_Hu",
+    "reason": "Warrior Dream encounter in Fungal Wastes and Godhome rematch. Mantis Village is background lore; City of Tears and Mantis Village entrances are nearby, not arenas."
+  },
+  "hollow-boss-grey-prince-zote": {
+    "areas": [
+      "Dirtmouth",
+      "Godhome"
+    ],
+    "source": "https://hollowknight.wiki/w/Grey_Prince_Zote",
+    "reason": "Dream encounter in Bretta's basement and Godhome rematch. Defeating ordinary Zote in the Colosseum is an access prerequisite, not a Grey Prince encounter."
+  },
+  "hollow-npc-cornifer": {
+    "areas": [
+      "Ancient Basin",
+      "City of Tears",
+      "Crystal Peak",
+      "Deepnest",
+      "Dirtmouth",
+      "Fog Canyon",
+      "Forgotten Crossroads",
+      "Fungal Wastes",
+      "Greenpath",
+      "Howling Cliffs",
+      "Kingdom's Edge",
+      "Queen's Gardens",
+      "Royal Waterways"
+    ],
+    "source": "https://hollowknight.wiki/w/Cornifer",
+    "reason": "Twelve documented mapping locations plus the Dirtmouth shop where he sleeps. The Abyss and Hive have no encounters, and Resting Grounds only has his letter."
+  },
+  "hollow-npc-quirrel": {
+    "areas": [
+      "Temple of the Black Egg",
+      "Lake of Unn",
+      "Queen's Station",
+      "Mantis Village",
+      "City of Tears",
+      "Deepnest",
+      "Crystal Peak",
+      "Teacher's Archives",
+      "Resting Grounds"
+    ],
+    "source": "https://hollowknight.wiki/w/Quirrel",
+    "reason": "Documented encounters at the Black Egg, Unn's temple, Queen's Station, Mantis Village, City of Tears, Deepnest hot spring, Crystal Peak, Teacher's Archives and Blue Lake. He overlooks Dirtmouth from Crystal Peak; that is not a Dirtmouth encounter. Parent regions inherit subarea encounters."
   }
 }
