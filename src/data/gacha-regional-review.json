@@ -449,5 +449,12 @@
     ],
     "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
     "reason": "Regional associations of the five listed boss encounters."
+  },
+  "hollow-music-suspense": {
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "Suspence segment of Sealed Vessel is used before the Hollow Knight battle; the card is titled Suspense."
   }
 }
