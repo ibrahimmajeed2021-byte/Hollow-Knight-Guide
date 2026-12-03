@@ -1,0 +1,44 @@
+name: Regional accuracy V2 validation
+on:
+  push:
+    branches: [theme-regional-accuracy-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:gacha-catalogue
+      - run: npm run build:api
+      - run: npm run audit:gacha-descriptions
+      - name: Report every regional requirement change
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          import assert from 'node:assert/strict';
+          const read=n=>JSON.parse(readFileSync('public/api/gacha/'+n+'.json','utf8'));
+          const diff=read('regional-release-diff'),cards=read('preview-cards'),themes=read('themes'),config=read('rarities');
+          const byId=new Map(cards.map(c=>[c.id,c]));
+          assert.equal(diff.themes.length,themes.themes.length);
+          assert.equal(config.catalogueRevision,themes.catalogueRevision);
+          for(const t of diff.themes){
+            assert.equal(t.currentCount,t.previousCount+t.added.length-t.removed.length,t.themeId);
+            console.log('REGION '+JSON.stringify({...t,added:t.added.map(id=>({id,name:byId.get(id)?.name,rarity:byId.get(id)?.rarity})),removed:t.removed.map(id=>({id,name:byId.get(id)?.name,rarity:byId.get(id)?.rarity}))}));
+          }
+          console.log('FULL_DIFF_SUMMARY '+JSON.stringify({...diff.summary,cardCount:cards.length,revision:config.catalogueRevision,rarityCounts:config.previewCounts}));
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regional-accuracy-v2-report
+          path: |
+            public/api/gacha/regional-release-diff.json
+            public/api/gacha/theme-audit.json
+            public/api/gacha/themes.json
+            public/api/gacha/preview-cards.json
+            public/api/gacha/rarities.json
