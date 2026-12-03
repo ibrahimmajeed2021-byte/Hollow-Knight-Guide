@@ -684,5 +684,44 @@
     "areas": [],
     "source": "https://hollowknight.wiki/w/Focus",
     "reason": "Starting ability already available before the King's Pass tutorial; game-wide collection requirement, consistent with Silksong Bind."
+  },
+  "silksong-enemy-skarr-scout": {
+    "areas": [
+      "Hunter's March",
+      "Far Fields",
+      "Deep Docks",
+      "Halfway Home"
+    ],
+    "source": "https://hollowknight.wiki/w/Skarr_Scout",
+    "reason": "Actual encounters in Hunter's March, Far Fields, upper Deep Docks and Halfway Home cellar; visiting Songclave is a spawn condition in Far Fields, not a local encounter."
+  },
+  "silksong-enemy-spear-skarr": {
+    "areas": [
+      "Hunter's March",
+      "Far Fields",
+      "Deep Docks",
+      "The Marrow",
+      "Halfway Home"
+    ],
+    "source": "https://hollowknight.wiki/w/Spear_Skarr",
+    "reason": "Actual encounters including the Marrow in Act 3 and Halfway Home cellar; Songclave visit is only a Far Fields spawn condition."
+  },
+  "silksong-enemy-skarrgard": {
+    "areas": [
+      "Hunter's March",
+      "Halfway Home",
+      "Far Fields"
+    ],
+    "source": "https://hollowknight.wiki/w/Skarrgard",
+    "reason": "Four nonrespawning encounters mapped to Hunter's March (including the Marrow passage), Halfway Home cellar and Far Fields in Act 3."
+  },
+  "silksong-enemy-rhinogrund": {
+    "areas": [
+      "Pilgrim's Rest",
+      "Far Fields",
+      "Memorium"
+    ],
+    "source": "https://hollowknight.wiki/w/Rhinogrund",
+    "reason": "Three live individuals: Pilgrim's Rest encounter, Memorium and the Far Fields tunnel in Act 3. Entering the Citadel is an event condition; Deep Docks is the adjacent region, not the mapped spawn."
   }
 }
