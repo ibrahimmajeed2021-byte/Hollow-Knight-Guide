@@ -826,5 +826,69 @@
     ],
     "source": "https://hollowknight.wiki/w/Clawline",
     "reason": "Obtained in the Cauldron within Underworks; Whiteward is an access route."
+  },
+  "silksong-crest-cloakless-crest": {
+    "areas": [
+      "The Slab"
+    ],
+    "source": "https://hollowknight.wiki/w/Cloakless_Crest",
+    "reason": "Automatically equipped when transported to the Slab; Wardenfly capture locations are triggers, not the crest's region."
+  },
+  "silksong-crest-cursed-crest": {
+    "areas": [
+      "Chapel of the Witch"
+    ],
+    "source": "https://hollowknight.wiki/w/Cursed_Crest",
+    "reason": "Greyroot infests Hornet in Shellwood during Rite of Rebirth and takes her to the Chapel of the Witch; the Twisted Bud acquisition and access routes are prerequisites."
+  },
+  "silksong-crest-shaman-crest": {
+    "areas": [
+      "Ruined Chapel"
+    ],
+    "source": "https://hollowknight.wiki/w/Shaman_Crest",
+    "reason": "Obtained within the Ruined Chapel in Moss Grotto during Act 3; Red Memory is not the acquisition site."
+  },
+  "silksong-crest-hunter-crest": {
+    "areas": [
+      "Weavenest Atla"
+    ],
+    "source": "https://hollowknight.wiki/w/Hunter_Crest",
+    "reason": "Starting crest with meaningful regional evolution by Eva in Weavenest Atla; retain that upgrade association, not the starting area."
+  },
+  "silksong-tool-curveclaw": {
+    "areas": [
+      "Hunter's March"
+    ],
+    "source": "https://hollowknight.wiki/w/Curveclaw",
+    "reason": "Purchased from Mottled Skarr or recovered above his corpse in Hunter's March; Far Fields is the separate Curvesickle upgrade."
+  },
+  "silksong-tool-curvesickle": {
+    "areas": [
+      "Far Fields"
+    ],
+    "source": "https://hollowknight.wiki/w/Curvesickle",
+    "reason": "Obtained in the target practice room above Far Fields Bellway during Act 3; Hunter's March supplies the prerequisite Curveclaw."
+  },
+  "silksong-tool-longpin": {
+    "areas": [
+      "Shellwood"
+    ],
+    "source": "https://hollowknight.wiki/w/Longpin",
+    "reason": "Found in Shellwood above the Bellhart entrance; the entrance is a landmark."
+  },
+  "silksong-tool-flintslate": {
+    "areas": [
+      "Deep Docks"
+    ],
+    "source": "https://hollowknight.wiki/w/Flintslate",
+    "reason": "Workbench in Deep Docks west of the Far Fields entrance; Far Fields is a landmark."
+  },
+  "silksong-item-pale-oil": {
+    "areas": [
+      "Choral Chambers",
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Pale_Oil",
+    "reason": "Two oil glands in Choral Chambers including Mergwin's reward, and one from the Flea Caravan in Putrified Ducts. Bellhart is where oil is used, and Whispering Vaults is an access route."
   }
 }
