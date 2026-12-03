@@ -620,5 +620,69 @@
     ],
     "source": "https://hollowknight.wiki/w/Husk_Guard",
     "reason": "Both living guards are in Crossroads; one survives infection. Fog Canyon has corpses only and Crystal Peak is a nearby entrance."
+  },
+  "hollow-key-item-city-crest": {
+    "areas": [
+      "Forgotten Crossroads"
+    ],
+    "source": "https://hollowknight.wiki/w/City_Crest",
+    "reason": "Dropped by False Knight in Forgotten Crossroads. The City of Tears gate is the use location, not the source."
+  },
+  "hollow-key-item-love-key": {
+    "areas": [
+      "Queen's Gardens"
+    ],
+    "source": "https://hollowknight.wiki/w/Love_Key",
+    "reason": "Acquired on a corpse in southeastern Queen's Gardens; Tower of Love is the destination, not the source."
+  },
+  "hollow-key-item-godtuner": {
+    "areas": [
+      "Junk Pit"
+    ],
+    "source": "https://hollowknight.wiki/w/Godtuner",
+    "reason": "Dropped by Godseeker when her coffin is opened in Junk Pit; inherits Royal Waterways."
+  },
+  "hollow-item-vessel-fragment": {
+    "areas": [
+      "Dirtmouth",
+      "Greenpath",
+      "Forgotten Crossroads",
+      "City of Tears",
+      "Deepnest",
+      "Howling Cliffs",
+      "Resting Grounds",
+      "Ancient Basin"
+    ],
+    "source": "https://hollowknight.wiki/w/Vessel_Fragment",
+    "reason": "All nine fragments: two at Sly, one each in Greenpath, Crossroads, City, Deepnest, Stag Nest in Howling Cliffs, Seer and Ancient Basin. Queen's Gardens and the City lift are access landmarks; the City's fragment is above King's Station, not established inside the station."
+  },
+  "hollow-item-grub": {
+    "areas": [
+      "Forgotten Crossroads",
+      "Greenpath",
+      "Fungal Wastes",
+      "City of Tears",
+      "Watcher's Spire",
+      "Tower of Love",
+      "Crystal Peak",
+      "Crystallised Mound",
+      "Resting Grounds",
+      "Royal Waterways",
+      "Howling Cliffs",
+      "Kingdom's Edge",
+      "Fog Canyon",
+      "Queen's Gardens",
+      "Deepnest",
+      "Beast's Den",
+      "Ancient Basin",
+      "The Hive"
+    ],
+    "source": "https://hollowknight.wiki/w/Grub",
+    "reason": "Aggregate rescue card includes actual listed rescue regions, including explicit subareas Watcher's Spire, Tower of Love, Crystallised Mound and Beast's Den. Access corridors do not alone establish membership."
+  },
+  "hollow-ability-focus": {
+    "areas": [],
+    "source": "https://hollowknight.wiki/w/Focus",
+    "reason": "Starting ability already available before the King's Pass tutorial; game-wide collection requirement, consistent with Silksong Bind."
   }
 }
