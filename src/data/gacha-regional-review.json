@@ -516,5 +516,75 @@
     ],
     "source": "https://hollowknight.wiki/w/Quirrel",
     "reason": "Documented encounters at the Black Egg, Unn's temple, Queen's Station, Mantis Village, City of Tears, Deepnest hot spring, Crystal Peak, Teacher's Archives and Blue Lake. He overlooks Dirtmouth from Crystal Peak; that is not a Dirtmouth encounter. Parent regions inherit subarea encounters."
+  },
+  "hollow-charm-dashmaster": {
+    "areas": [
+      "Fungal Wastes"
+    ],
+    "source": "https://hollowknight.wiki/w/Dashmaster",
+    "reason": "Acquired below Mantis Village in Fungal Wastes; the nearby Royal Waterways entrance is not the acquisition site."
+  },
+  "hollow-charm-spore-shroom": {
+    "areas": [
+      "Fungal Wastes"
+    ],
+    "source": "https://hollowknight.wiki/w/Spore_Shroom",
+    "reason": "Acquired in Fungal Wastes near the entrances to Deepnest and Queen's Gardens, not inside either region."
+  },
+  "hollow-charm-heavy-blow": {
+    "areas": [
+      "Dirtmouth"
+    ],
+    "source": "https://hollowknight.wiki/w/Heavy_Blow",
+    "reason": "Purchased from Sly in Dirtmouth. Crystal Peak is the source of the prerequisite Shopkeeper's Key."
+  },
+  "hollow-charm-grimm-child": {
+    "areas": [
+      "Dirtmouth"
+    ],
+    "source": "https://hollowknight.wiki/w/Grimmchild",
+    "reason": "Given and upgraded by Grimm in Dirtmouth. Flame collection and Brumm encounters are prerequisites, not acquisition sites."
+  },
+  "hollow-charm-fragile-heart": {
+    "areas": [
+      "Fungal Wastes"
+    ],
+    "source": "https://hollowknight.wiki/w/Fragile_Heart",
+    "reason": "Purchased from Leg Eater in Fungal Wastes; the separate Unbreakable card represents Divine's upgrade."
+  },
+  "hollow-charm-unbreakable-heart": {
+    "areas": [
+      "Dirtmouth"
+    ],
+    "source": "https://hollowknight.wiki/w/Divine",
+    "reason": "Upgraded by Divine in Dirtmouth; the separate Fragile card represents the prerequisite from Leg Eater."
+  },
+  "hollow-charm-fragile-greed": {
+    "areas": [
+      "Fungal Wastes"
+    ],
+    "source": "https://hollowknight.wiki/w/Fragile_Greed",
+    "reason": "Purchased from Leg Eater in Fungal Wastes; the separate Unbreakable card represents Divine's upgrade."
+  },
+  "hollow-charm-unbreakable-greed": {
+    "areas": [
+      "Dirtmouth"
+    ],
+    "source": "https://hollowknight.wiki/w/Divine",
+    "reason": "Upgraded by Divine in Dirtmouth; the separate Fragile card represents the prerequisite from Leg Eater."
+  },
+  "hollow-charm-fragile-strength": {
+    "areas": [
+      "Fungal Wastes"
+    ],
+    "source": "https://hollowknight.wiki/w/Fragile_Strength",
+    "reason": "Purchased from Leg Eater in Fungal Wastes; the separate Unbreakable card represents Divine's upgrade."
+  },
+  "hollow-charm-unbreakable-strength": {
+    "areas": [
+      "Dirtmouth"
+    ],
+    "source": "https://hollowknight.wiki/w/Divine",
+    "reason": "Upgraded by Divine in Dirtmouth; the separate Fragile card represents the prerequisite from Leg Eater."
   }
 }
