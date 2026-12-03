@@ -120,3 +120,24 @@ test("charms use acquisition regions and enemies use actual encounter regions", 
  const result=buildRegionalThemes(hollowAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
  for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
 });
+
+
+test("keys and shared collectibles use verified acquisition locations rather than travel instructions", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const read=p=>readFileSync(new URL("../src/data/"+p,import.meta.url),"utf8");
+ const manifest=JSON.parse(read("gacha-regional-review.json"));
+ const {hollowAreas}=await import("data:text/javascript;base64,"+Buffer.from(read("areas.js")).toString("base64"));
+ const expected={
+  "hollow-key-item-city-crest":["Forgotten Crossroads"],
+  "hollow-key-item-love-key":["Queen's Gardens"],
+  "hollow-key-item-godtuner":["Junk Pit","Royal Waterways"],
+  "hollow-item-vessel-fragment":["Dirtmouth","Greenpath","Forgotten Crossroads","City of Tears","Deepnest","Howling Cliffs","Resting Grounds","Ancient Basin"],
+  "hollow-item-grub":["Forgotten Crossroads","Greenpath","Fungal Wastes","City of Tears","Watcher's Spire","Tower of Love","Crystal Peak","Crystallised Mound","Resting Grounds","Royal Waterways","Howling Cliffs","Kingdom's Edge","Fog Canyon","Queen's Gardens","Deepnest","Beast's Den","Ancient Basin","The Hive"],
+  "hollow-ability-focus":[],
+ };
+ const ids=Object.keys(expected);
+ const cards=ids.map(id=>({id,game:"hollow",category:"item",locations:["King's Pass — near Queen's Gardens and City of Tears"],encounterEvidence:{areas:["The Abyss"]}}));
+ const result=buildRegionalThemes(hollowAreas,cards,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
+ assert.ok(result.audit.unassignedCards.some(c=>c.id==="hollow-ability-focus"));
+});
