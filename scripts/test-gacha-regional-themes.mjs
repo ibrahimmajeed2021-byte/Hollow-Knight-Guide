@@ -93,3 +93,30 @@ test("reviewed boss and NPC mappings exclude lore, access prerequisites and near
  assert.deepEqual(membership(ids[2]),["Ancient Basin","City of Tears","Crystal Peak","Deepnest","Dirtmouth","Fog Canyon","Forgotten Crossroads","Fungal Wastes","Greenpath","Howling Cliffs","Kingdom's Edge","Queen's Gardens","Royal Waterways"].sort());
  assert.deepEqual(membership(ids[3]),["Temple of the Black Egg","Lake of Unn","Queen's Station","Mantis Village","City of Tears","Deepnest","Crystal Peak","Teacher's Archives","Resting Grounds","Forgotten Crossroads","Greenpath","Fungal Wastes","Fog Canyon"].sort());
 });
+
+
+test("charms use acquisition regions and enemies use actual encounter regions", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const read=p=>readFileSync(new URL("../src/data/"+p,import.meta.url),"utf8");
+ const manifest=JSON.parse(read("gacha-regional-review.json"));
+ const encounters=JSON.parse(read("gacha-encounters.json"));
+ const {hollowAreas}=await import("data:text/javascript;base64,"+Buffer.from(read("areas.js")).toString("base64"));
+ const expected={
+  "hollow-charm-dashmaster":["Fungal Wastes"],
+  "hollow-charm-spore-shroom":["Fungal Wastes"],
+  "hollow-charm-heavy-blow":["Dirtmouth"],
+  "hollow-charm-grimm-child":["Dirtmouth"],
+  "hollow-enemy-fungling":["Fungal Wastes","Fungal Core","Junk Pit","Royal Waterways"],
+  "hollow-enemy-fungoon":["Fungal Wastes","Fungal Core"],
+  "hollow-enemy-goam":["Deepnest","Forgotten Crossroads","Infected Crossroads"],
+  "hollow-enemy-husk-guard":["Forgotten Crossroads","Infected Crossroads"],
+ };
+ for(const v of ["heart","greed","strength"]){
+  expected["hollow-charm-fragile-"+v]=["Fungal Wastes"];
+  expected["hollow-charm-unbreakable-"+v]=["Dirtmouth"];
+ }
+ const ids=Object.keys(expected);
+ const fixtures=ids.map(id=>({id,game:"hollow",category:id.split("-")[1],encounterEvidence:encounters[id]}));
+ const result=buildRegionalThemes(hollowAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
+});
