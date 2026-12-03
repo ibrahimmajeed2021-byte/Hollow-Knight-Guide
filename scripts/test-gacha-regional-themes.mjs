@@ -141,3 +141,45 @@ test("keys and shared collectibles use verified acquisition locations rather tha
  for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
  assert.ok(result.audit.unassignedCards.some(c=>c.id==="hollow-ability-focus"));
 });
+
+
+test("Silksong shared enemy requirements exclude unrelated spawn triggers and adjacent regions", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const read=p=>readFileSync(new URL("../src/data/"+p,import.meta.url),"utf8");
+ const manifest=JSON.parse(read("gacha-regional-review.json"));
+ const encounters=JSON.parse(read("gacha-encounters.json"));
+ const {silksongAreas}=await import("data:text/javascript;base64,"+Buffer.from(read("areas.js")).toString("base64"));
+ const expected={
+  "silksong-enemy-skarr-scout": [
+    "Deep Docks",
+    "Far Fields",
+    "Greymoor",
+    "Halfway Home",
+    "Hunter's March"
+  ],
+  "silksong-enemy-spear-skarr": [
+    "Deep Docks",
+    "Far Fields",
+    "Greymoor",
+    "Halfway Home",
+    "Hunter's March",
+    "The Marrow"
+  ],
+  "silksong-enemy-skarrgard": [
+    "Far Fields",
+    "Greymoor",
+    "Halfway Home",
+    "Hunter's March"
+  ],
+  "silksong-enemy-rhinogrund": [
+    "Far Fields",
+    "Memorium",
+    "Pilgrim's Rest",
+    "The Citadel"
+  ]
+};
+ const ids=Object.keys(expected);
+ const fixtures=ids.map(id=>({id,game:"silksong",category:"enemy",encounterEvidence:encounters[id]}));
+ const result=buildRegionalThemes(silksongAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
+});
