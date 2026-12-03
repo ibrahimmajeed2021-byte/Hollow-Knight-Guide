@@ -751,5 +751,80 @@
     ],
     "source": "https://hollowknight.wiki/w/Savage_Beastfly",
     "reason": "First encounter at Chapel of the Beast within Hunter's March, second in Far Fields. Chapel of the Beast has no separate registered theme. Bellhart is the wish location and Memorium has a corpse only."
+  },
+  "silksong-ability-architects-melody": {
+    "areas": [
+      "Cogwork Core"
+    ],
+    "source": "https://hollowknight.wiki/w/Threefold_Melody",
+    "reason": "Learned from cogwork constructs after the local puzzle; other melody locations do not apply."
+  },
+  "silksong-ability-conductors-melody": {
+    "areas": [
+      "High Halls"
+    ],
+    "source": "https://hollowknight.wiki/w/Threefold_Melody",
+    "reason": "Learned from Conductor Ballador in High Halls; the Forum gauntlet is a prerequisite."
+  },
+  "silksong-ability-vaultkeepers-melody": {
+    "areas": [
+      "Whispering Vaults"
+    ],
+    "source": "https://hollowknight.wiki/w/Threefold_Melody",
+    "reason": "Learned from Vaultkeeper Cardinius in Whispering Vaults."
+  },
+  "silksong-tool-silkshot-original": {
+    "areas": [
+      "Mount Fay"
+    ],
+    "source": "https://hollowknight.wiki/w/Silkshot",
+    "reason": "Original variant is restored by Hornet at Mount Fay; other repairs are separate cards."
+  },
+  "silksong-tool-silkshot-forge-daughter": {
+    "areas": [
+      "Deep Docks"
+    ],
+    "source": "https://hollowknight.wiki/w/Silkshot",
+    "reason": "Forge Daughter variant is repaired in Deep Docks."
+  },
+  "silksong-tool-silkshot-twelfth-architect": {
+    "areas": [
+      "Underworks"
+    ],
+    "source": "https://hollowknight.wiki/w/Silkshot",
+    "reason": "Twelfth Architect variant is repaired in Underworks."
+  },
+  "silksong-key-item-diving-bell-key": {
+    "areas": [
+      "Deep Docks"
+    ],
+    "source": "https://hollowknight.wiki/w/Diving_Bell_Key",
+    "reason": "Received from Ballow in Deep Docks; the Abyss is the travel destination."
+  },
+  "silksong-key-item-white-key": {
+    "areas": [
+      "Songclave"
+    ],
+    "source": "https://hollowknight.wiki/w/White_Key",
+    "reason": "Obtained in Songclave; Whiteward is the destination unlocked by the key."
+  },
+  "silksong-key-item-craw-summons": {
+    "areas": [
+      "Bellhart",
+      "Bilewater",
+      "Far Fields",
+      "Shellwood",
+      "Sinner's Road",
+      "Wisp Thicket"
+    ],
+    "source": "https://hollowknight.wiki/w/Craw_Summons",
+    "reason": "Six regions contain eligible benches; Craw Lake and Red Memory relate to use or prerequisites, not acquisition."
+  },
+  "silksong-ability-clawline": {
+    "areas": [
+      "Underworks"
+    ],
+    "source": "https://hollowknight.wiki/w/Clawline",
+    "reason": "Obtained in the Cauldron within Underworks; Whiteward is an access route."
   }
 }
