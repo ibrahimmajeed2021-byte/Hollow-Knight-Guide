@@ -265,6 +265,24 @@ for(const [id,entry] of Object.entries(reviewedUnassigned)){
 write("gacha/regional-review-report.json",{schemaVersion:1,reviewedCards:regionalReview,reviewedUnassigned,changes:regionalChanges,legacyRegionalRequirements});
 console.log("REGIONAL_REVIEW_SUMMARY "+JSON.stringify({reviewed:Object.keys(regionalReview).length,changedThemes:regionalChanges.length,added:regionalChanges.reduce((n,t)=>n+t.added.length,0),removed:regionalChanges.reduce((n,t)=>n+t.removed.length,0),unassigned:regionalThemes.audit.unassignedCards.length}));
 console.log("REGIONAL_LEGACY_REQUIREMENTS "+JSON.stringify(legacyRegionalRequirements));
+// Compare this release against the reviewed requirements from the preceding release,
+ // not the original unreviewed candidate catalogue. Keep the v1 report intact.
+const previousReleaseRegionalReview=JSON.parse(readFileSync(join(root,"src/data/gacha-regional-review-v1-snapshot.json"),"utf8"));
+const previousReleaseRegional=buildRegionalThemes([...hollowAreas,...silksongAreas],previewCards,previousReleaseRegionalReview);
+const previousReleaseById=new Map(previousReleaseRegional.themes.map(t=>[t.id,t]));
+if(previousReleaseById.size!==regionalThemes.themes.length)throw Error("Regional release comparison requires identical theme identities.");
+const releaseRegionalChanges=regionalThemes.themes.map(t=>{
+ const prior=previousReleaseById.get(t.id);
+ if(!prior)throw Error("Missing previous release theme "+t.id);
+ const before=prior.requirement.requiredCardIds,after=t.requirement.requiredCardIds;
+ const beforeSet=new Set(before),afterSet=new Set(after);
+ return {themeId:t.id,name:t.name,game:t.game,previousCount:before.length,currentCount:after.length,added:after.filter(id=>!beforeSet.has(id)),removed:before.filter(id=>!afterSet.has(id))};
+});
+const changedRegionalThemes=releaseRegionalChanges.filter(t=>t.added.length||t.removed.length);
+const releaseRegionalSummary={themes:releaseRegionalChanges.length,changedThemes:changedRegionalThemes.length,added:changedRegionalThemes.reduce((n,t)=>n+t.added.length,0),removed:changedRegionalThemes.reduce((n,t)=>n+t.removed.length,0)};
+const previousReleaseRequirements=Object.fromEntries(changedRegionalThemes.filter(t=>t.added.length).map(t=>[t.themeId,previousReleaseById.get(t.themeId).requirement.requiredCardIds]));
+write("gacha/regional-release-diff.json",{schemaVersion:1,baselineCommit:"bb22cf0f8d580a949682473730a12ed12b586175",summary:releaseRegionalSummary,themes:releaseRegionalChanges,previousReleaseRequirements});
+console.log("REGIONAL_RELEASE_DIFF "+JSON.stringify(releaseRegionalSummary));
 const catalogueRevision = validatePlayableCatalogue(catalog,previewCards,rarityConfig.rarities,regionalThemes);
 const counts = cards => Object.fromEntries(rarityConfig.rarities.map(t => [t.id, cards.filter(c => c.rarity === t.id).length]));
 const previewCounts = counts(previewCards);
