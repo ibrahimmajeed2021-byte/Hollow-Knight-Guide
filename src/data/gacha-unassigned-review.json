@@ -187,9 +187,12 @@
     "source": null
   },
   "hollow-music-suspense": {
-    "status": "needs-source-review",
-    "reason": "Available evidence does not yet establish a safe regional requirement.",
-    "source": null
+    "status": "assigned",
+    "areas": [
+      "Temple of the Black Egg"
+    ],
+    "reason": "Suspence segment of Sealed Vessel is used before the Hollow Knight battle; the card is titled Suspense.",
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)"
   },
   "hollow-music-the-grimm-troupe": {
     "status": "assigned",
