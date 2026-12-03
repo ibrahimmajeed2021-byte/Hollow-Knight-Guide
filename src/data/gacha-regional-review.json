@@ -586,5 +586,39 @@
     ],
     "source": "https://hollowknight.wiki/w/Divine",
     "reason": "Upgraded by Divine in Dirtmouth; the separate Fragile card represents the prerequisite from Leg Eater."
+  },
+  "hollow-enemy-fungling": {
+    "areas": [
+      "Fungal Wastes",
+      "Fungal Core",
+      "Junk Pit"
+    ],
+    "source": "https://hollowknight.wiki/w/Fungling",
+    "reason": "Living enemies occur in Fungal Wastes, Fungal Core and Junk Pit; the Fog Canyon reference describes a nearby border."
+  },
+  "hollow-enemy-fungoon": {
+    "areas": [
+      "Fungal Wastes",
+      "Fungal Core"
+    ],
+    "source": "https://hollowknight.wiki/w/Fungoon",
+    "reason": "Actual encounters occur in Fungal Wastes and Fungal Core, excluding Mantis Village. Junk Pit specimens are background scenery."
+  },
+  "hollow-enemy-goam": {
+    "areas": [
+      "Forgotten Crossroads",
+      "Infected Crossroads",
+      "Deepnest"
+    ],
+    "source": "https://hollowknight.wiki/w/Goam",
+    "reason": "Goams inhabit the Crossroads and the Sharp Shadow area of Deepnest. The Fungal Wastes entrance is a landmark for the journal fossil, not a spawn."
+  },
+  "hollow-enemy-husk-guard": {
+    "areas": [
+      "Forgotten Crossroads",
+      "Infected Crossroads"
+    ],
+    "source": "https://hollowknight.wiki/w/Husk_Guard",
+    "reason": "Both living guards are in Crossroads; one survives infection. Fog Canyon has corpses only and Crystal Peak is a nearby entrance."
   }
 }
