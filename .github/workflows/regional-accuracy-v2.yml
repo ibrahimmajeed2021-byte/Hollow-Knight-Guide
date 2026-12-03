@@ -31,6 +31,12 @@ jobs:
             assert.equal(t.currentCount,t.previousCount+t.added.length-t.removed.length,t.themeId);
             console.log('REGION '+JSON.stringify({...t,added:t.added.map(id=>({id,name:byId.get(id)?.name,rarity:byId.get(id)?.rarity})),removed:t.removed.map(id=>({id,name:byId.get(id)?.name,rarity:byId.get(id)?.rarity}))}));
           }
+          for(const t of themes.themes){
+            const next=t.requirement.requiredCardIds,change=diff.themes.find(d=>d.themeId===t.id);
+            const added=new Set(change.added),old=[...next.filter(id=>!added.has(id)),...change.removed].sort();
+            console.log('THEME_REQUIREMENTS '+JSON.stringify({id:t.id,game:t.game,previous:old,current:next}));
+          }
+          for(const c of cards)console.log('CARD_TIER '+JSON.stringify([c.id,c.rarity]));
           console.log('FULL_DIFF_SUMMARY '+JSON.stringify({...diff.summary,cardCount:cards.length,revision:config.catalogueRevision,rarityCounts:config.previewCounts}));
           JS
       - uses: actions/upload-artifact@v4
