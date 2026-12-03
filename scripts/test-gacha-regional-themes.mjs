@@ -238,3 +238,49 @@ test("Silksong melodies, Silkshot variants and keys use their acquisition locati
  const result=buildRegionalThemes(silksongAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
  for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
 });
+
+
+test("Silksong crest and tool acquisitions exclude access routes and unrelated upgrade locations", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const read=p=>readFileSync(new URL("../src/data/"+p,import.meta.url),"utf8");
+ const manifest=JSON.parse(read("gacha-regional-review.json"));
+ const encounters=JSON.parse(read("gacha-encounters.json"));
+ const {silksongAreas}=await import("data:text/javascript;base64,"+Buffer.from(read("areas.js")).toString("base64"));
+ const expected={
+  "silksong-crest-cloakless-crest": [
+    "The Slab"
+  ],
+  "silksong-crest-cursed-crest": [
+    "Chapel of the Witch",
+    "Shellwood"
+  ],
+  "silksong-crest-shaman-crest": [
+    "Ruined Chapel",
+    "Moss Grotto"
+  ],
+  "silksong-crest-hunter-crest": [
+    "Weavenest Atla"
+  ],
+  "silksong-tool-curveclaw": [
+    "Hunter's March"
+  ],
+  "silksong-tool-curvesickle": [
+    "Far Fields"
+  ],
+  "silksong-tool-longpin": [
+    "Shellwood"
+  ],
+  "silksong-tool-flintslate": [
+    "Deep Docks"
+  ],
+  "silksong-item-pale-oil": [
+    "Choral Chambers",
+    "The Citadel",
+    "Putrified Ducts"
+  ]
+};
+ const ids=Object.keys(expected);
+ const fixtures=ids.map(id=>({id,game:"silksong",category:id.split("-")[1],encounterEvidence:encounters[id]}));
+ const result=buildRegionalThemes(silksongAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
+});
