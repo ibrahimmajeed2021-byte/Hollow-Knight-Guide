@@ -76,3 +76,20 @@ test("reviewed shared soundtracks include documented encounters and stay game-sp
  assert.deepEqual(memberships(fixtures[0].id),["hollow-theme-city-of-tears","hollow-theme-forgotten-crossroads","hollow-theme-greenpath","hollow-theme-watchers-spire"]);
  assert.deepEqual(memberships(fixtures[1].id),["silksong-theme-blasted-steps","silksong-theme-bone-bottom","silksong-theme-the-abyss"]);
 });
+
+
+test("reviewed boss and NPC mappings exclude lore, access prerequisites and nearby regions", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const manifest=JSON.parse(readFileSync(new URL("../src/data/gacha-regional-review.json",import.meta.url),"utf8"));
+ const areaSource=readFileSync(new URL("../src/data/areas.js",import.meta.url),"utf8");
+ const {hollowAreas}=await import("data:text/javascript;base64,"+Buffer.from(areaSource).toString("base64"));
+ const ids=["hollow-boss-elder-hu","hollow-boss-grey-prince-zote","hollow-npc-cornifer","hollow-npc-quirrel"];
+ const encounters=JSON.parse(readFileSync(new URL("../src/data/gacha-encounters.json",import.meta.url),"utf8"));
+ const fixtures=ids.map(id=>({id,game:"hollow",category:id.split("-")[1],encounterEvidence:encounters[id]}));
+ const result=buildRegionalThemes(hollowAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ const membership=id=>result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort();
+ assert.deepEqual(membership(ids[0]),["Fungal Wastes","Godhome"]);
+ assert.deepEqual(membership(ids[1]),["Dirtmouth","Godhome"]);
+ assert.deepEqual(membership(ids[2]),["Ancient Basin","City of Tears","Crystal Peak","Deepnest","Dirtmouth","Fog Canyon","Forgotten Crossroads","Fungal Wastes","Greenpath","Howling Cliffs","Kingdom's Edge","Queen's Gardens","Royal Waterways"].sort());
+ assert.deepEqual(membership(ids[3]),["Temple of the Black Egg","Lake of Unn","Queen's Station","Mantis Village","City of Tears","Deepnest","Crystal Peak","Teacher's Archives","Resting Grounds","Forgotten Crossroads","Greenpath","Fungal Wastes","Fog Canyon"].sort());
+});
