@@ -55,3 +55,24 @@ test("reviewed Suspense soundtrack belongs to the Black Egg, not other regions",
  assert.equal(review[id].status,"assigned");
  assert.deepEqual(review[id].areas,manifest[id].areas);
 });
+
+
+test("reviewed shared soundtracks include documented encounters and stay game-specific", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const manifest=JSON.parse(readFileSync(new URL("../src/data/gacha-regional-review.json",import.meta.url),"utf8"));
+ const fixtures=[
+  {id:"hollow-music-false-knight",name:"False Knight",game:"hollow",category:"music"},
+  {id:"silksong-music-dark-descent",name:"Dark Descent",game:"silksong",category:"music"},
+ ];
+ const extra=[
+  {id:"hollow-area-forgotten-crossroads",name:"Forgotten Crossroads",game:"hollow"},
+  {id:"hollow-area-watchers-spire",name:"Watcher's Spire",game:"hollow",parentArea:"City of Tears"},
+  {id:"hollow-area-greenpath",name:"Greenpath",game:"hollow"},
+  {id:"silksong-area-bone-bottom",name:"Bone Bottom",game:"silksong"},
+  {id:"silksong-area-blasted-steps",name:"Blasted Steps",game:"silksong"},
+ ];
+ const result=buildRegionalThemes([...areas,...extra],fixtures,Object.fromEntries(fixtures.map(c=>[c.id,manifest[c.id]])));
+ const memberships=id=>result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.id).sort();
+ assert.deepEqual(memberships(fixtures[0].id),["hollow-theme-city-of-tears","hollow-theme-forgotten-crossroads","hollow-theme-greenpath","hollow-theme-watchers-spire"]);
+ assert.deepEqual(memberships(fixtures[1].id),["silksong-theme-blasted-steps","silksong-theme-bone-bottom","silksong-theme-the-abyss"]);
+});
