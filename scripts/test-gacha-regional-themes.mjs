@@ -183,3 +183,58 @@ test("Silksong shared enemy requirements exclude unrelated spawn triggers and ad
  const result=buildRegionalThemes(silksongAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
  for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
 });
+
+
+test("Silksong melodies, Silkshot variants and keys use their acquisition locations", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const read=p=>readFileSync(new URL("../src/data/"+p,import.meta.url),"utf8");
+ const manifest=JSON.parse(read("gacha-regional-review.json"));
+ const encounters=JSON.parse(read("gacha-encounters.json"));
+ const {silksongAreas}=await import("data:text/javascript;base64,"+Buffer.from(read("areas.js")).toString("base64"));
+ const expected={
+  "silksong-ability-architects-melody": [
+    "Cogwork Core",
+    "The Citadel"
+  ],
+  "silksong-ability-conductors-melody": [
+    "High Halls",
+    "The Citadel"
+  ],
+  "silksong-ability-vaultkeepers-melody": [
+    "The Citadel",
+    "Whispering Vaults"
+  ],
+  "silksong-tool-silkshot-original": [
+    "Mount Fay"
+  ],
+  "silksong-tool-silkshot-forge-daughter": [
+    "Deep Docks"
+  ],
+  "silksong-tool-silkshot-twelfth-architect": [
+    "Underworks"
+  ],
+  "silksong-key-item-diving-bell-key": [
+    "Deep Docks"
+  ],
+  "silksong-key-item-white-key": [
+    "Choral Chambers",
+    "Songclave",
+    "The Citadel"
+  ],
+  "silksong-key-item-craw-summons": [
+    "Bellhart",
+    "Bilewater",
+    "Far Fields",
+    "Shellwood",
+    "Sinner's Road",
+    "Wisp Thicket"
+  ],
+  "silksong-ability-clawline": [
+    "Underworks"
+  ]
+};
+ const ids=Object.keys(expected);
+ const fixtures=ids.map(id=>({id,game:"silksong",category:id.split("-")[1],encounterEvidence:encounters[id]}));
+ const result=buildRegionalThemes(silksongAreas,fixtures,Object.fromEntries(ids.map(id=>[id,manifest[id]])));
+ for(const id of ids)assert.deepEqual(result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.name).sort(),expected[id].sort(),id);
+});
