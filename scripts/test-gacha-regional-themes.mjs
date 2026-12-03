@@ -40,3 +40,18 @@ test("reviewed associations replace polluted shared article locations, inherit p
  assert.throws(()=>buildRegionalThemes(areas,cards,{boss:{...rule.boss,areas:["Nonexistent area"]}}),/Reviewed area/);
  assert.throws(()=>buildRegionalThemes(areas,cards,{absent:rule.boss}),/missing/);
 });
+
+
+test("reviewed Suspense soundtrack belongs to the Black Egg, not other regions", async()=>{
+ const {readFileSync}=await import("node:fs");
+ const manifest=JSON.parse(readFileSync(new URL("../src/data/gacha-regional-review.json",import.meta.url),"utf8"));
+ const review=JSON.parse(readFileSync(new URL("../src/data/gacha-unassigned-review.json",import.meta.url),"utf8"));
+ const id="hollow-music-suspense";
+ const temple={id:"hollow-area-temple-of-the-black-egg",name:"Temple of the Black Egg",game:"hollow",kind:"subarea",parentArea:"Forgotten Crossroads"};
+ const crossroads={id:"hollow-area-forgotten-crossroads",name:"Forgotten Crossroads",game:"hollow",kind:"area",parentArea:null};
+ const result=buildRegionalThemes([...areas,temple,crossroads],[{id,name:"Suspense",game:"hollow",category:"music"}],{[id]:manifest[id]});
+ const matched=result.themes.filter(t=>t.requirement.requiredCardIds.includes(id)).map(t=>t.id).sort();
+ assert.deepEqual(matched,["hollow-theme-forgotten-crossroads","hollow-theme-temple-of-the-black-egg"]);
+ assert.equal(review[id].status,"assigned");
+ assert.deepEqual(review[id].areas,manifest[id].areas);
+});
