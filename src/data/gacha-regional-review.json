@@ -723,5 +723,33 @@
     ],
     "source": "https://hollowknight.wiki/w/Rhinogrund",
     "reason": "Three live individuals: Pilgrim's Rest encounter, Memorium and the Far Fields tunnel in Act 3. Entering the Citadel is an event condition; Deep Docks is the adjacent region, not the mapped spawn."
+  },
+  "silksong-npc-flea-caravan": {
+    "areas": [
+      "The Marrow",
+      "Greymoor",
+      "Blasted Steps",
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Flea_Caravan",
+    "reason": "Four actual caravan stops. Opening Grand Gate is a prerequisite to moving, not a caravan camp."
+  },
+  "silksong-npc-fleamaster-mooshka": {
+    "areas": [
+      "The Marrow",
+      "Greymoor",
+      "Blasted Steps",
+      "Putrified Ducts"
+    ],
+    "source": "https://hollowknight.wiki/w/Fleamaster_Mooshka",
+    "reason": "Four documented caravan camps. Bellhart and Bone Bottom are not Mooshka encounter locations."
+  },
+  "silksong-boss-savage-beastfly": {
+    "areas": [
+      "Hunter's March",
+      "Far Fields"
+    ],
+    "source": "https://hollowknight.wiki/w/Savage_Beastfly",
+    "reason": "First encounter at Chapel of the Beast within Hunter's March, second in Far Fields. Chapel of the Beast has no separate registered theme. Bellhart is the wish location and Memorium has a corpse only."
   }
 }
