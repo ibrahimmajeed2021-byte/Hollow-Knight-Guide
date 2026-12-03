@@ -247,10 +247,11 @@
   "silksong-music-dark-descent": {
     "areas": [
       "The Abyss",
-      "Bone Bottom"
+      "Bone Bottom",
+      "Blasted Steps"
     ],
     "source": "https://hollowknight.wiki/w/Soundtrack_(Silksong)",
-    "reason": "Abyss theme and Summoned Saviour use; also used in other Act 3 fights."
+    "reason": "Abyss ambient track and named boss fights Summoned Saviour (Bone Bottom) and Lost Garmond (Blasted Steps). Other unspecified Act 3 arenas are not assigned automatically."
   },
   "silksong-music-fleatopia": {
     "areas": [
@@ -456,5 +457,14 @@
     ],
     "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
     "reason": "Suspence segment of Sealed Vessel is used before the Hollow Knight battle; the card is titled Suspense."
+  },
+  "hollow-music-false-knight": {
+    "areas": [
+      "Forgotten Crossroads",
+      "Watcher's Spire",
+      "Greenpath"
+    ],
+    "source": "https://hollowknight.wiki/w/Soundtrack_(Hollow_Knight)",
+    "reason": "False Knight and Failed Champion in Forgotten Crossroads, Watcher Knights in Watcher's Spire, and the scripted brief Hunter encounter in Greenpath. City of Tears inherits Watcher's Spire."
   }
 }
